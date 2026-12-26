@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forbice D'Oro – Friseur in Vaterstetten | Bahnhofstraße 10</title>
+<meta name="description" content="Forbice D'Oro in Vaterstetten: Schnitt, Coloration, Balayage und Styling. Bahnhofstraße 10, 85591 Vaterstetten.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-weight='700' font-size='40' text-anchor='middle' fill='%23d4b06a'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#080808;
+  --ink:#0d0d0c;
+  --panel:#10100e;
+  --gold:#d4b06a;
+  --gold-2:#e8cd96;
+  --gold-deep:#a9863f;
+  --cream:#efe9dc;
+  --dim:#cfc8ba;
+  --muted:#98917f;
+  --line:rgba(212,176,106,.26);
+  --line-soft:rgba(239,233,220,.11);
+  --band:#d3af68;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Montserrat','Helvetica Neue',Arial,sans-serif;font-weight:400;font-size:1rem;line-height:1.75;
+  color:var(--cream);background:var(--black);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--gold);color:var(--black)}
+
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo ---------- */
+.label{
+  display:inline-flex;align-items:center;gap:12px;
+  font-family:'Montserrat',sans-serif;font-size:.64rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);
+}
+.label::before{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.label.center::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.label.on-gold{color:var(--black)}
+.h2{
+  font-family:'Cinzel',Georgia,'Times New Roman',serif;font-weight:500;
+  font-size:clamp(2.1rem,4.5vw,4rem);line-height:1.08;letter-spacing:.03em;
+  margin-top:16px;text-wrap:balance;
+}
+.h2 .g{color:var(--gold)}
+.lead{margin-top:14px;color:var(--muted);font-size:1rem;font-weight:300;line-height:1.85;max-width:48ch}
+.sec{padding:clamp(72px,8.6vw,124px) 0;position:relative}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:50px;padding:0 26px;border-radius:0;
+  font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease);
+}
+.btn svg{width:15px;height:15px;flex:none}
+.btn-gold{background:var(--gold);color:var(--black);border:1px solid var(--gold)}
+.btn-gold:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px)}
+.btn-outline{background:rgba(8,8,8,.3);color:var(--cream);border:1px solid rgba(212,176,106,.55)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn-black{background:var(--black);color:var(--gold);border:1px solid var(--black)}
+.btn-black:hover{background:#1a1a17;transform:translateY(-2px)}
+.btn-line-black{background:transparent;color:var(--black);border:1px solid rgba(8,8,8,.55)}
+.btn-line-black:hover{background:rgba(8,8,8,.1);border-color:var(--black);transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.nav-wrap{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(8,8,8,.84);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(212,176,106,.2);
+}
+.nav-in{max-width:1320px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:clamp(12px,3vw,40px)}
+.brand{display:inline-flex;align-items:center;gap:12px;margin-right:auto;line-height:1;white-space:nowrap}
+.brand svg{width:18px;height:18px;color:var(--gold);flex:none}
+.brand b{font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:1.02rem;letter-spacing:.2em;color:var(--gold)}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,32px)}
+.nav-links a{position:relative;padding:6px 0;font-size:.66rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 17px;
+  border:1px solid var(--gold);color:var(--gold);
+  font-size:.68rem;font-weight:600;letter-spacing:.16em;white-space:nowrap;
+  transition:background .25s,color .25s;
+}
+.nav-call:hover{background:var(--gold);color:var(--black)}
+.nav-call svg{width:13px;height:13px;flex:none}
+
+/* ---------- Hero (Magazin-Cover) ---------- */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:108px 0 52px;background:#0a0a09;
+}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;z-index:-3;filter:grayscale(1) contrast(1.08) brightness(.82);transform:scale(1.05);animation:heroZoom 2.8s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-veil{
+  position:absolute;inset:0;z-index:-2;
+  background:
+    linear-gradient(180deg,rgba(8,8,8,.9) 0%,rgba(8,8,8,.62) 20%,rgba(8,8,8,.28) 44%,rgba(8,8,8,.78) 76%,var(--black) 100%),
+    radial-gradient(70% 60% at 50% 42%,rgba(8,8,8,0) 0%,rgba(8,8,8,.45) 100%);
+}
+.hero-top{width:100%;max-width:1320px;margin:0 auto;padding:0 var(--pad);text-align:center}
+.hero-kicker{justify-content:center;animation:rise .9s var(--ease) .08s both}
+.hero-kicker::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.hero-masthead{
+  font-family:'Cinzel',Georgia,'Times New Roman',serif;font-weight:600;text-transform:uppercase;
+  font-size:clamp(2.4rem,7.4vw,7.1rem);line-height:1;letter-spacing:.085em;color:var(--gold);
+  margin-top:16px;text-shadow:0 10px 40px rgba(0,0,0,.45);
+  animation:rise 1.15s var(--ease) .16s both;
+}
+.hero-subline{
+  margin-top:16px;display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;
+  font-size:.64rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);
+  animation:rise 1s var(--ease) .3s both;
+}
+.hero-subline i{width:3px;height:3px;border-radius:50%;background:var(--gold);font-style:normal}
+.hero-foot{width:100%;max-width:1320px;margin:0 auto;padding:0 var(--pad);display:flex;flex-direction:column;align-items:center;text-align:center;animation:rise 1s var(--ease) .42s both}
+.hero-foot .hero-tag{margin:0;font-weight:300;font-size:clamp(1.02rem,1.4vw,1.2rem);line-height:1.6;color:var(--cream);max-width:36ch}
+.hero-ratings{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px;margin-top:18px}
+.rchip{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;
+  border:1px solid rgba(212,176,106,.42);background:rgba(8,8,8,.45);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.rchip .src{font-size:.6rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.rchip strong{font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:1.05rem;line-height:1;color:var(--gold)}
+.rchip .cnt{font-size:.7rem;color:var(--muted);font-weight:400}
+.stars{--pct:96%;position:relative;display:inline-flex;font-size:15px;line-height:0;color:var(--gold)}
+.stars .bg{display:flex;gap:.16em;color:rgba(239,233,220,.22)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.hero-addr{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.hero-addr svg{width:13px;height:13px;color:var(--gold);flex:none}
+.hero-addr b{color:var(--dim);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* ---------- Leistungen ---------- */
+.offer-head{text-align:center;max-width:760px;margin:0 auto}
+.offer-head .lead{margin-left:auto;margin-right:auto}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin-top:clamp(36px,4.6vw,58px)}
+.card{
+  position:relative;text-align:center;padding:clamp(28px,2.8vw,40px) clamp(16px,1.8vw,26px) clamp(26px,2.6vw,36px);
+  background:linear-gradient(180deg,#10100e 0%,#0b0b0a 100%);
+  border:1px solid var(--line);
+  transition:transform .4s var(--ease),border-color .4s,box-shadow .4s;
+}
+.card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(212,176,106,.13);pointer-events:none;transition:border-color .4s}
+.card:hover{transform:translateY(-6px);border-color:rgba(212,176,106,.65);box-shadow:0 30px 50px -34px rgba(0,0,0,.9)}
+.card:hover::before{border-color:rgba(212,176,106,.4)}
+.roman{display:block;font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:.92rem;letter-spacing:.3em;color:var(--gold);padding-left:.3em}
+.card-ico{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;margin-top:18px;border:1px solid rgba(212,176,106,.4);border-radius:50%;color:var(--gold)}
+.card-ico svg{width:26px;height:26px}
+.card h3{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:clamp(1.3rem,1.9vw,1.62rem);letter-spacing:.06em;line-height:1.2;margin-top:18px;color:var(--cream)}
+.card .rule{display:block;width:26px;height:1px;background:var(--gold);margin:14px auto 0;opacity:.7}
+.card p{margin-top:12px;color:var(--muted);font-size:.92rem;font-weight:300;line-height:1.75}
+.card-link{display:inline-block;margin-top:14px;font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid rgba(212,176,106,.4);padding-bottom:2px;transition:border-color .25s}
+.card-link:hover{border-color:var(--gold)}
+
+/* ---------- Lookbook ---------- */
+.look{background:#0b0b0a;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.look-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px}
+.look-head .lead{padding-bottom:6px;max-width:34ch}
+.look-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);margin-top:clamp(36px,4.4vw,56px);padding:0 12px 12px 0}
+.look figure{margin:0}
+.look .frame{
+  position:relative;overflow:hidden;background:#111;border:1px solid rgba(212,176,106,.3);
+  aspect-ratio:3/4.15;
+  box-shadow:12px 12px 0 -1px #0b0b0a,13px 13px 0 0 rgba(212,176,106,.45);
+  transition:box-shadow .4s;
+}
+.look figure:hover .frame{box-shadow:12px 12px 0 -1px #0b0b0a,13px 13px 0 0 var(--gold)}
+.look img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.94);transition:transform 1.4s var(--ease),filter 1s}
+.look figure:hover img{transform:scale(1.045);filter:grayscale(0) contrast(1.02) brightness(.98)}
+.look figcaption{margin-top:22px;display:flex;align-items:baseline;gap:12px}
+.look figcaption b{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:.8rem;letter-spacing:.22em;color:var(--gold);white-space:nowrap}
+.look figcaption span{font-size:.68rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--cream)}
+.look figcaption small{display:block;margin-top:4px;font-size:.8rem;font-weight:300;color:var(--muted);letter-spacing:.01em;line-height:1.6}
+
+/* ---------- Bewertungen ---------- */
+.rates{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rates-inner{display:flex;flex-direction:column;align-items:center;text-align:center}
+.rates-inner .lead{margin-left:auto;margin-right:auto;max-width:52ch}
+.rate-cols{position:relative;display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:980px;margin-top:clamp(34px,4.4vw,54px)}
+.rate-cols::before{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,transparent,var(--line) 18%,var(--line) 82%,transparent)}
+.rate-col{padding:6px clamp(16px,3.4vw,52px)}
+.rate-src{
+  display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid rgba(212,176,106,.5);
+  font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+}
+.rate-src i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+.rate-num{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:clamp(4.2rem,8.4vw,7.4rem);line-height:.95;letter-spacing:.01em;color:var(--cream);margin-top:18px}
+.rate-num small{display:block;font-family:'Montserrat',sans-serif;font-size:.62rem;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.rate-col .stars{margin-top:14px;font-size:18px}
+.rate-count{margin-top:12px;font-size:.94rem;color:var(--dim);font-weight:400}
+.rate-count b{color:var(--cream);font-weight:600}
+.rate-note{margin-top:22px;font-size:.78rem;font-weight:300;color:var(--muted);letter-spacing:.02em}
+.rate-link{
+  display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding-bottom:5px;
+  font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);
+  border-bottom:1px solid rgba(212,176,106,.45);transition:border-color .25s,gap .3s var(--ease);
+}
+.rate-link:hover{border-color:var(--gold);gap:15px}
+
+/* ---------- Besuch (Goldseite) ---------- */
+.visit{background:var(--band);color:var(--black);position:relative;overflow:hidden}
+.visit::before{
+  content:"";position:absolute;left:-140px;top:-160px;width:440px;height:440px;border-radius:50%;
+  border:1px solid rgba(8,8,8,.14);pointer-events:none;
+}
+.visit-head{position:relative}
+.visit .h2{color:var(--black)}
+.visit .h2 .g{color:#5d431a}
+.visit .lead{color:#2c2415}
+.visit-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,80px);margin-top:clamp(30px,3.8vw,48px);align-items:start}
+.v-title{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:clamp(1.5rem,2.2vw,1.95rem);letter-spacing:.05em;line-height:1.15}
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 14px;
+  border:1px solid rgba(8,8,8,.5);color:#2b2313;font-size:.78rem;font-weight:500;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:7px;height:7px;border-radius:50%;background:#4b3a1b;flex:none;transition:background .3s}
+.status.is-open{background:var(--black);border-color:var(--black);color:var(--gold)}
+.status.is-open .dot{background:var(--gold);animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(212,176,106,.55)}50%{box-shadow:0 0 0 5px rgba(212,176,106,0)}}
+.hours-list{margin-top:20px;border-top:1px solid rgba(8,8,8,.35)}
+.hours-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 8px;margin:0 -8px;border-bottom:1px solid rgba(8,8,8,.22);transition:background .3s,box-shadow .3s}
+.hours-row .day{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;font-weight:500;letter-spacing:.02em;white-space:nowrap}
+.hours-row .time{font-size:.94rem;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours-row.closed .day,.hours-row.closed .time{color:#5c4a29;font-weight:400}
+.hours-row .badge{
+  display:none;padding:3px 8px;background:var(--black);color:var(--gold);
+  font-size:.5rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.6;
+}
+.hours-row.today{background:rgba(8,8,8,.1);box-shadow:inset 3px 0 0 var(--black)}
+.hours-row.today .badge{display:inline-block}
+.hours-row.today .day,.hours-row.today .time{font-weight:600}
+.visit-note{margin-top:16px;font-size:.78rem;font-weight:300;color:#3a2f1b;line-height:1.6}
+.v-contact{border-left:1px solid rgba(8,8,8,.3);padding-left:clamp(22px,3.6vw,56px)}
+.c-addr{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:clamp(1.35rem,2.1vw,1.75rem);line-height:1.35;letter-spacing:.03em;margin-top:14px}
+.c-phone{display:inline-block;margin-top:22px;font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:clamp(1.6rem,2.8vw,2.35rem);line-height:1.1;letter-spacing:.03em;color:var(--black);border-bottom:2px solid rgba(8,8,8,.55);padding-bottom:3px;transition:border-color .25s}
+.c-phone:hover{border-color:var(--black)}
+.c-mail{display:inline-block;margin-top:16px;font-size:.95rem;color:#1f190d;border-bottom:1px solid rgba(8,8,8,.4);transition:border-color .25s;overflow-wrap:anywhere}
+.c-mail:hover{border-color:var(--black)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+/* ---------- Abschluss ---------- */
+.closing{background:var(--black);text-align:center;padding:clamp(66px,8.4vw,120px) 0;position:relative;overflow:hidden}
+.closing::before,.closing::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:min(320px,50vw);height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.closing::before{top:clamp(30px,4vw,52px)}
+.closing::after{bottom:clamp(30px,4vw,52px)}
+.closing-in{position:relative;max-width:760px;margin:0 auto}
+.closing .label{justify-content:center}
+.closing .label::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.closing h2{font-family:'Cinzel',Georgia,serif;font-weight:500;font-size:clamp(2.7rem,6.8vw,5.8rem);line-height:1.02;letter-spacing:.05em;margin-top:16px;color:var(--gold)}
+.closing p{margin:16px auto 0;max-width:42ch;color:var(--dim);font-weight:300;font-size:1.02rem;line-height:1.8}
+.closing-phone{
+  display:inline-flex;align-items:center;gap:14px;margin-top:24px;
+  font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:clamp(1.7rem,3.9vw,3.2rem);line-height:1;letter-spacing:.04em;color:var(--cream);
+  padding-bottom:8px;border-bottom:2px solid rgba(212,176,106,.5);transition:border-color .25s,color .25s;
+}
+.closing-phone:hover{border-color:var(--gold);color:var(--gold)}
+.closing-phone svg{width:clamp(22px,2.6vw,34px);height:clamp(22px,2.6vw,34px);flex:none;color:var(--gold)}
+.closing-meta{display:block;margin-top:16px;font-size:.7rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+footer{background:#050505;color:var(--muted);padding:clamp(36px,4.8vw,54px) 0 clamp(32px,3.8vw,44px);border-top:1px solid rgba(212,176,106,.16)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:flex-end}
+.foot-brand{font-family:'Cinzel',Georgia,serif;font-weight:600;font-size:1rem;letter-spacing:.22em;color:var(--gold);line-height:1}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:.8rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--gold)}
+.disclaimer{margin-top:24px;padding-top:18px;border-top:1px solid rgba(239,233,220,.08);font-size:.76rem;line-height:1.7;color:#77705f;max-width:760px;font-weight:300}
+
+/* ---------- Sticky-Leiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .visit-grid{grid-template-columns:1fr;gap:34px}
+  .v-contact{border-left:0;padding-left:0;border-top:1px solid rgba(8,8,8,.3);padding-top:26px}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:76px}
+  .nav-in{height:62px}
+  .nav-links{display:none}
+  .hero{padding:94px 0 72px}
+  .hero-masthead{letter-spacing:.07em}
+  body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(58px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--black);color:var(--gold);border-top:1px solid rgba(212,176,106,.55);
+    font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+    box-shadow:0 -10px 30px rgba(0,0,0,.6);
+    transition:background .22s,color .22s;
+  }
+  .callbar:active{background:var(--gold);color:var(--black)}
+  .callbar svg{width:16px;height:16px;flex:none}
+  .callbar span{white-space:nowrap}
+  .look-grid{grid-template-columns:1fr 1fr;padding:0 12px 12px 0}
+  .look figure:last-child{grid-column:1 / -1;max-width:calc(50% - 10px)}
+}
+@media (max-width:640px){
+  .brand b{font-size:.8rem;letter-spacing:.14em}
+  .brand{gap:9px}
+  .nav-call{padding:0 12px;font-size:.62rem;letter-spacing:.1em;gap:6px}
+  .hero-subline{gap:4px 10px;font-size:.58rem;letter-spacing:.22em}
+  .hero-subline i{width:2px;height:2px}
+  .hero-ratings{gap:6px;margin-top:12px;flex-wrap:nowrap}
+  .rchip{padding:6px 8px;gap:5px}
+  .rchip .src{font-size:.48rem;letter-spacing:.1em}
+  .rchip strong{font-size:.88rem}
+  .rchip .cnt{font-size:.58rem;white-space:nowrap}
+  .rchip .stars{font-size:13px}
+  .hero-addr{font-size:.62rem;letter-spacing:.07em;gap:6px;white-space:nowrap}
+  .hero-cta{width:100%;gap:9px;margin-top:16px}
+  .hero-cta .btn{flex:1 1 0;min-width:0;padding:0 8px;letter-spacing:.16em}
+  .rate-cols{grid-template-columns:1fr;gap:30px}
+  .rate-cols::before{left:12%;right:12%;top:auto;bottom:auto;width:auto;height:1px;top:auto;transform:none;background:var(--line);position:absolute;top:50%;margin-top:-15px;background:transparent}
+  .rate-cols::before{display:none}
+  .rate-col{padding:0 6px}
+  .rate-col + .rate-col{padding-top:28px;border-top:1px solid var(--line)}
+  .look-grid{grid-template-columns:1fr;padding:0 10px 10px 0;gap:30px}
+  .look figure:last-child{grid-column:auto;max-width:none}
+  .look .frame{aspect-ratio:3/3.7}
+  .visit-actions .btn{flex:1 1 0;min-width:0;padding:0 8px}
+  .cards{gap:10px}
+  .card{padding:24px 12px 22px}
+  .card::before{inset:5px}
+  .card-ico{width:46px;height:46px;margin-top:14px}
+  .card-ico svg{width:21px;height:21px}
+}
+@media (max-width:380px){
+  .nav-in{height:58px;padding:0 14px}
+  .brand{gap:8px}
+  .brand svg{width:15px;height:15px}
+  .brand b{font-size:.76rem;letter-spacing:.14em}
+  .nav-call{padding:0 10px;min-height:38px;font-size:.62rem;letter-spacing:.08em;gap:6px}
+  .nav-call svg{width:12px;height:12px}
+  .hero{padding:80px 0 72px}
+  .hero-kicker{font-size:.54rem;letter-spacing:.24em;gap:9px}
+  .hero-kicker::after{width:20px}
+  .hero-masthead{font-size:12.4vw;letter-spacing:.06em;margin-top:8px}
+  .hero-subline{display:none}
+  .hero-foot .hero-tag{font-size:.96rem;line-height:1.5}
+  .hero-ratings{gap:5px;margin-top:8px;flex-wrap:nowrap}
+  .rchip{padding:5px 6px;gap:3px}
+  .rchip .src{font-size:.4rem;letter-spacing:.04em}
+  .rchip strong{font-size:.74rem}
+  .rchip .cnt{font-size:.5rem;letter-spacing:0;white-space:nowrap}
+  .rchip .stars{font-size:11px}
+  .hero-cta{gap:8px;margin-top:10px}
+  .btn{min-height:44px;padding:0 12px;font-size:.64rem;letter-spacing:.14em}
+  .hero-addr{margin-top:8px;font-size:.58rem;letter-spacing:.04em;gap:5px}
+  .hero-addr svg{width:11px;height:11px}
+  .h2{font-size:1.9rem}
+  .cards{grid-template-columns:1fr}
+  .card h3{font-size:1.45rem}
+  .card p{max-width:30ch;margin-left:auto;margin-right:auto}
+  .rate-num{font-size:4.2rem}
+  .hours-row{padding:11px 6px;margin:0 -6px;gap:8px}
+  .hours-row .day{font-size:.82rem;gap:7px}
+  .hours-row .time{font-size:.8rem}
+  .hours-row .badge{font-size:.46rem;padding:2px 6px;letter-spacing:.14em}
+  .status{font-size:.72rem;padding:7px 11px;gap:8px}
+  .c-phone{font-size:1.5rem}
+  .c-addr{font-size:1.25rem}
+  .closing-phone{font-size:1.5rem;gap:10px}
+  .closing-meta{letter-spacing:.16em;font-size:.62rem}
+  .callbar{font-size:.62rem;letter-spacing:.14em;padding:0 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero-bg{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav-wrap">
+  <div class="nav-in">
+    <a class="brand" href="#start" aria-label="Forbice D'Oro – zum Seitenanfang">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.7"/><circle cx="6" cy="18" r="2.7"/><path d="M8.3 7.6L20.5 19"/><path d="M8.3 16.4L20.5 5"/></svg>
+      <b>FORBICE D'ORO</b>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#bewertung">Bewertungen</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="nav-call" href="tel:+4981069973166">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08106 9973166
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2400&auto=format&fit=crop" alt="Friseursalon mit Spiegeln, Ledersesseln und großen Fenstern in Schwarz-Weiß" fetchpriority="high">
+  <div class="hero-veil"></div>
+  <div class="hero-top">
+    <span class="label hero-kicker">Friseur · Vaterstetten</span>
+    <h1 class="hero-masthead">Forbice D'Oro</h1>
+    <p class="hero-subline">
+      <span>Schnitt</span><i aria-hidden="true"></i>
+      <span>Coloration</span><i aria-hidden="true"></i>
+      <span>Balayage</span><i aria-hidden="true"></i>
+      <span>Styling</span>
+    </p>
+  </div>
+  <div class="hero-foot">
+    <p class="hero-tag">Schnitt, Coloration, Balayage und Styling – in Vaterstetten.</p>
+    <div class="hero-ratings">
+      <span class="rchip">
+        <span class="src">Google</span>
+        <strong>4,4</strong>
+        <span class="cnt">176 Bewertungen</span>
+      </span>
+      <span class="rchip">
+        <span class="src">Planity</span>
+        <strong>4,8</strong>
+        <span class="cnt">782 Bewertungen</span>
+      </span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="tel:+4981069973166">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Anrufen
+      </a>
+      <a class="btn btn-outline" href="mailto:friseur@forbice-doro.net">E-Mail</a>
+    </div>
+    <p class="hero-addr">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <span><b>Bahnhofstraße 10</b> · 85591 Vaterstetten</span>
+    </p>
+  </div>
+</section>
+
+<!-- Leistungen -->
+<section class="sec" id="leistungen">
+  <div class="wrap">
+    <div class="offer-head reveal">
+      <span class="label center">Leistungen</span>
+      <h2 class="h2">Schnitt, Farbe, <span class="g">Stil.</span></h2>
+      <p class="lead">Vier Dinge, die wir im Salon für Sie machen – vom neuen Schnitt bis zur letzten Form.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="roman">I</span>
+        <span class="card-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.7"/><circle cx="6" cy="18" r="2.7"/><path d="M8.3 7.6L20.5 19"/><path d="M8.3 16.4L20.5 5"/></svg>
+        </span>
+        <h3>Schnitt</h3>
+        <span class="rule" aria-hidden="true"></span>
+        <p>Sauber geschnitten – auf Ihre Kopfform abgestimmt.</p>
+      </article>
+      <article class="card reveal" style="--d:.06s">
+        <span class="roman">II</span>
+        <span class="card-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c3.2 4 5.4 6.8 5.4 9.8a5.4 5.4 0 0 1-10.8 0c0-3 2.2-5.8 5.4-9.8z"/><path d="M9.6 13.6a2.6 2.6 0 0 0 2.4 2.6"/></svg>
+        </span>
+        <h3>Coloration</h3>
+        <span class="rule" aria-hidden="true"></span>
+        <p>Farbe für Ihr Haar – natürlich oder kräftig.</p>
+      </article>
+      <article class="card reveal" style="--d:.12s">
+        <span class="roman">III</span>
+        <span class="card-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c2.4-6.2 7.2-11 13.5-13.5"/><path d="M14.5 4.5l5 5"/><path d="M16.2 6.2c2 .6 3.3 2 4 4.2-2.2-.4-3.6-.2-5 .8"/><path d="M4 20c-.6-1.6-.4-3 .8-4.2"/></svg>
+        </span>
+        <h3>Balayage</h3>
+        <span class="rule" aria-hidden="true"></span>
+        <p>Weiche Übergänge, von Hand aufgetragen.</p>
+      </article>
+      <article class="card reveal" style="--d:.18s">
+        <span class="roman">IV</span>
+        <span class="card-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l1.9 5.6 5.6 1.9-5.6 1.9L12 17.8l-1.9-5.6-5.6-1.9 5.6-1.9z"/><path d="M18.6 16l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>
+        </span>
+        <h3>Styling</h3>
+        <span class="rule" aria-hidden="true"></span>
+        <p>Die letzte Form – für jeden Tag und jeden Anlass.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Lookbook -->
+<section class="sec look" id="lookbook">
+  <div class="wrap">
+    <div class="look-head">
+      <div class="reveal">
+        <span class="label">Lookbook</span>
+        <h2 class="h2">Haar, <span class="g">in Szene.</span></h2>
+      </div>
+      <p class="lead reveal" style="--d:.08s">Drei Aufnahmen aus dem Salon – Farbe, Verlauf und Form.</p>
+    </div>
+    <div class="look-grid">
+      <figure class="reveal">
+        <div class="frame"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=1100&auto=format&fit=crop" alt="Frau mit langen, lila gefärbten Wellen, Blick nach unten" loading="lazy"></div>
+        <figcaption><div><b>01</b> <span>Coloration</span><small>Farbe in langen Wellen.</small></div></figcaption>
+      </figure>
+      <figure class="reveal" style="--d:.08s">
+        <div class="frame"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=1100&auto=format&fit=crop" alt="Stylistin föhnt strähniges, welliges Haar mit Rundbürste" loading="lazy"></div>
+        <figcaption><div><b>02</b> <span>Balayage</span><small>Weicher Verlauf, Strähne für Strähne.</small></div></figcaption>
+      </figure>
+      <figure class="reveal" style="--d:.16s">
+        <div class="frame"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1100&auto=format&fit=crop" alt="Friseurin föhnt einem sitzenden Kunden den kurzen Bob" loading="lazy"></div>
+        <figcaption><div><b>03</b> <span>Schnitt &amp; Styling</span><small>Kurzer Bob, in Form geföhnt.</small></div></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertungen -->
+<section class="sec rates" id="bewertung">
+  <div class="wrap">
+    <div class="rates-inner reveal">
+      <span class="label center">Bewertungen</span>
+      <h2 class="h2">Zwei Portale. <span class="g">Zwei Zahlen.</span></h2>
+      <p class="lead">Unsere Gäste bewerten uns auf Google und auf Planity. Beide Quellen stehen hier getrennt – ohne Zitate und ohne Zusammenrechnung.</p>
+      <div class="rate-cols">
+        <div class="rate-col">
+          <span class="rate-src"><i aria-hidden="true"></i>Google</span>
+          <div class="rate-num">4,4 <small>von 5 Sternen</small></div>
+          <span class="stars" style="--pct:88%" role="img" aria-label="4,4 von 5 Sternen auf Google">
+            <span class="bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="fg" aria-hidden="true">
+              <span class="row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+            </span>
+          </span>
+          <p class="rate-count"><b>176 Bewertungen</b> auf Google</p>
+          <p class="rate-note">Durchschnitt aus dem Google-Profil von Forbice D&rsquo;Oro.</p>
+        </div>
+        <div class="rate-col">
+          <span class="rate-src"><i aria-hidden="true"></i>Planity</span>
+          <div class="rate-num">4,8 <small>von 5 Sternen</small></div>
+          <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen auf Planity">
+            <span class="bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="fg" aria-hidden="true">
+              <span class="row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+            </span>
+          </span>
+          <p class="rate-count"><b>782 Bewertungen</b> auf Planity</p>
+          <p class="rate-note">Durchschnitt aus dem Planity-Profil von Forbice D&rsquo;Oro.</p>
+        </div>
+      </div>
+      <a class="rate-link" href="https://www.google.com/maps/search/?api=1&amp;query=Forbice%20D%27Oro%2C%20Bahnhofstra%C3%9Fe%2010%2C%2085591%20Vaterstetten" target="_blank" rel="noopener">Bewertungen bei Google ansehen <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="visit-head reveal">
+      <span class="label on-gold">Besuch</span>
+      <h2 class="h2">So finden Sie <span class="g">uns.</span></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="reveal">
+        <h3 class="v-title">Öffnungszeiten</h3>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="statusText">Mo–Fr 9–18:30 Uhr · Sa 9–15 Uhr · Sonntag geschlossen</span>
+        </div>
+        <ul class="hours-list">
+          <li class="hours-row" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">09:00 – 18:30 Uhr</span></li>
+          <li class="hours-row" data-day="2"><span class="day">Dienstag <span class="badge">Heute</span></span><span class="time">09:00 – 18:30 Uhr</span></li>
+          <li class="hours-row" data-day="3"><span class="day">Mittwoch <span class="badge">Heute</span></span><span class="time">09:00 – 18:30 Uhr</span></li>
+          <li class="hours-row" data-day="4"><span class="day">Donnerstag <span class="badge">Heute</span></span><span class="time">09:00 – 18:30 Uhr</span></li>
+          <li class="hours-row" data-day="5"><span class="day">Freitag <span class="badge">Heute</span></span><span class="time">09:00 – 18:30 Uhr</span></li>
+          <li class="hours-row" data-day="6"><span class="day">Samstag <span class="badge">Heute</span></span><span class="time">09:00 – 15:00 Uhr</span></li>
+          <li class="hours-row closed" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+        </ul>
+        <p class="visit-note">Der Status wird automatisch aus Ihrer aktuellen Uhrzeit berechnet.</p>
+      </div>
+      <div class="v-contact reveal" style="--d:.08s">
+        <span class="label on-gold">Kontakt</span>
+        <p class="c-addr">Bahnhofstraße 10<br>85591 Vaterstetten</p>
+        <a class="c-phone" href="tel:+4981069973166">08106 9973166</a><br>
+        <a class="c-mail" href="mailto:friseur@forbice-doro.net">friseur@forbice-doro.net</a>
+        <div class="visit-actions">
+          <a class="btn btn-black" href="tel:+4981069973166">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line-black" href="https://www.google.com/maps/search/?api=1&amp;query=Bahnhofstra%C3%9Fe%2010%2C%2085591%20Vaterstetten" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap closing-in">
+    <span class="label reveal">Forbice D'Oro · Vaterstetten</span>
+    <h2 class="reveal" style="--d:.05s">A presto.</h2>
+    <p class="reveal" style="--d:.1s">Bis bald im Salon an der Bahnhofstraße. Rufen Sie an – wir freuen uns auf Sie.</p>
+    <a class="closing-phone reveal" style="--d:.15s" href="tel:+4981069973166">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08106 9973166
+    </a>
+    <span class="closing-meta reveal" style="--d:.2s">Bahnhofstraße 10 · 85591 Vaterstetten</span>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">FORBICE D'ORO</div>
+      <div class="foot-meta">
+        <span>Bahnhofstraße 10, 85591 Vaterstetten</span>
+        <a href="tel:+4981069973166">08106 9973166</a>
+        <a href="mailto:friseur@forbice-doro.net">friseur@forbice-doro.net</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Leiste (mobil) -->
+<a class="callbar" href="tel:+4981069973166" aria-label="Forbice D'Oro anrufen: 08106 9973166">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Anrufen · 08106 9973166</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Mo–Fr 9–18:30, Sa 9–15, So geschlossen ---------- */
+  var HOURS = {
+    0: null,
+    1: [9 * 60, 18 * 60 + 30],
+    2: [9 * 60, 18 * 60 + 30],
+    3: [9 * 60, 18 * 60 + 30],
+    4: [9 * 60, 18 * 60 + 30],
+    5: [9 * 60, 18 * 60 + 30],
+    6: [9 * 60, 15 * 60]
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 7; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var rows = document.querySelectorAll('.hours-row');
+    for(var j = 0; j < rows.length; j++){
+      rows[j].classList.toggle('today', Number(rows[j].getAttribute('data-day')) === day);
+    }
+  }
+
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

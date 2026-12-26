@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Afitos – Griechisches Restaurant in Zorneding</title>
+<meta name="description" content="Restaurant Afitos in Zorneding: griechische Küche, Grill und Terrasse. Hermann-Haage-Weg 2, 85604 Zorneding. Reservierung telefonisch unter 08106 6861.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4522e'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23fbf3e4'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f3e8d5;
+  --sand-2:#eadbc1;
+  --cream:#fbf3e4;
+  --terra:#b4522e;
+  --terra-2:#c9673f;
+  --terra-deep:#8a3a1d;
+  --terra-dark:#3a1c10;
+  --olive:#6f7544;
+  --olive-deep:#3d4427;
+  --olive-dark:#2c311c;
+  --ink:#31231a;
+  --muted:#7b6754;
+  --gold:#e3a748;
+  --line:rgba(49,35,26,.16);
+  --line-2:rgba(251,243,228,.22);
+  --display:'Marcellus',Georgia,'Times New Roman',serif;
+  --body:'Work Sans','Helvetica Neue',Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);font-weight:400;font-size:1rem;line-height:1.65;
+  color:var(--ink);background:var(--sand);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--terra);color:var(--cream)}
+
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:.7rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--terra);
+}
+.eyebrow::before{content:"";width:32px;height:1px;background:currentColor;flex:none}
+.eyebrow.on-dark{color:#e8b48f}
+.h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2.3rem,4.9vw,4.3rem);line-height:1.04;letter-spacing:.005em;
+  margin-top:16px;text-wrap:balance;
+}
+.h2 em{font-style:normal;color:var(--terra)}
+.h2 .ol{color:var(--olive)}
+.h2.on-dark{color:var(--cream)}
+.h2.on-dark em{color:#f0b58c}
+.lead{margin-top:16px;font-size:1.04rem;line-height:1.75;color:var(--muted);max-width:46ch}
+.sec{padding:clamp(72px,8.6vw,124px) 0;position:relative}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:10px;
+  font-family:var(--body);font-size:.95rem;font-weight:600;letter-spacing:.01em;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-terra{background:var(--terra);color:var(--cream);border:1px solid var(--terra);box-shadow:0 16px 30px -18px rgba(60,25,10,.8)}
+.btn-terra:hover{background:var(--terra-2);border-color:var(--terra-2);transform:translateY(-2px)}
+.btn-cream{background:var(--cream);color:var(--ink);border:1px solid var(--cream)}
+.btn-cream:hover{background:#fff;transform:translateY(-2px)}
+.btn-outline{background:rgba(38,22,12,.25);color:var(--cream);border:1px solid rgba(251,243,228,.55)}
+.btn-outline:hover{background:rgba(251,243,228,.14);border-color:var(--cream);transform:translateY(-2px)}
+.btn-outline-cream{background:transparent;color:var(--cream);border:1px solid rgba(251,243,228,.55)}
+.btn-outline-cream:hover{background:rgba(251,243,228,.14);border-color:var(--cream);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid rgba(49,35,26,.4)}
+.btn-line:hover{background:rgba(49,35,26,.07);border-color:var(--ink);transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.nav-wrap{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(34,19,11,.8);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(251,243,228,.12);
+}
+.nav-in{max-width:1320px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:clamp(12px,3vw,38px)}
+.brand{display:inline-flex;align-items:baseline;gap:9px;margin-right:auto;line-height:1;white-space:nowrap}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:.02em;color:var(--cream)}
+.brand i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--terra-2);align-self:center;flex:none}
+.brand span{font-size:.62rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#dcbfa3}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,30px);font-size:.88rem;font-weight:500;color:#ecdcc8}
+.nav-links a{position:relative;padding:6px 0;transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--terra-2);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:#fff}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 17px;border-radius:10px;
+  background:var(--terra);color:var(--cream);font-size:.86rem;font-weight:600;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-call:hover{background:var(--terra-2);transform:translateY(-1px)}
+.nav-call svg{width:15px;height:15px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:100vh;min-height:100svh;
+  display:flex;align-items:flex-end;
+  background:#2a180e;
+}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-2;transform:scale(1.06);animation:heroZoom 2.8s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-veil{
+  position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(33,19,11,.62) 0%,rgba(33,19,11,.2) 28%,rgba(33,19,11,.5) 56%,rgba(33,19,11,.93) 100%),
+    linear-gradient(90deg,rgba(33,19,11,.84) 0%,rgba(33,19,11,.5) 36%,rgba(33,19,11,.06) 72%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:120px var(--pad) clamp(70px,9vh,104px)}
+.hero-content{max-width:840px}
+.hero-eyebrow{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px 14px;animation:rise .9s var(--ease) .1s both}
+.hero-eyebrow .gr{font-family:Georgia,'Times New Roman',serif;font-size:1.08rem;letter-spacing:.04em;color:#f0b58c}
+.hero-eyebrow .rule{width:30px;height:1px;background:rgba(251,243,228,.5)}
+.hero-eyebrow .de{font-size:.7rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#ead8c4}
+.hero-title{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(4.6rem,14vw,12.6rem);line-height:.88;letter-spacing:.005em;color:var(--cream);
+  margin-top:10px;text-shadow:0 20px 50px rgba(20,10,5,.45);
+  animation:rise 1.1s var(--ease) .2s both;
+}
+.hero-rule{display:block;width:70px;height:4px;border-radius:3px;background:var(--terra-2);margin-top:20px;animation:rise 1s var(--ease) .34s both}
+.hero-sub{
+  margin-top:20px;max-width:36ch;
+  font-size:clamp(1.08rem,1.6vw,1.32rem);font-weight:400;line-height:1.5;color:#f6e9d7;
+  animation:rise 1s var(--ease) .44s both;
+}
+.hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:24px;animation:rise 1s var(--ease) .56s both}
+.rating-chip{
+  display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 12px;
+  padding:10px 18px;border-radius:12px;
+  background:rgba(28,16,9,.6);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(251,243,228,.24);
+}
+.rating-chip strong{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1;color:var(--cream)}
+.rating-chip .cnt{font-size:.84rem;font-weight:500;color:#e9d8c4}
+.stars{--pct:96%;position:relative;display:inline-flex;font-size:17px;line-height:0;color:var(--gold)}
+.stars .bg{display:flex;gap:.16em;color:rgba(251,243,228,.28)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-addr{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;font-weight:500;letter-spacing:.02em;color:#e2cfb8}
+.hero-addr svg{width:15px;height:15px;color:#f0b58c;flex:none}
+.hero-addr b{color:#fbf3e4;font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* ---------- Küche ---------- */
+.kueche-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px 48px;align-items:end}
+.kueche-head .lead{padding-bottom:6px;max-width:40ch}
+.kueche-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(20px,2.6vw,38px);
+  margin-top:clamp(36px,4.6vw,58px);
+}
+.kcol{border-top:2px solid rgba(49,35,26,.18);padding-top:22px;transition:border-color .35s}
+.kcol:hover{border-top-color:var(--terra)}
+.kcol-top{display:flex;align-items:center;justify-content:space-between}
+.kcol-idx{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:50%;border:1px solid rgba(111,117,68,.6);
+  font-family:var(--display);font-size:1.25rem;color:var(--terra);line-height:1;
+}
+.kcol-ico{width:34px;height:34px;color:var(--olive)}
+.kcol-ico svg{width:100%;height:100%}
+.kcol h3{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,2vw,1.85rem);line-height:1.1;margin-top:26px;letter-spacing:.005em}
+.kcol p{margin-top:10px;color:var(--muted);font-size:.97rem;line-height:1.68}
+.kcol a.tel-inline{color:var(--terra);font-weight:600;border-bottom:1px solid rgba(180,82,46,.4);transition:border-color .25s}
+.kcol a.tel-inline:hover{border-color:var(--terra)}
+.kueche-foot{
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:clamp(30px,3.6vw,46px);
+  padding-top:22px;border-top:1px solid var(--line);
+  font-size:.95rem;color:var(--muted);
+}
+.kueche-foot svg{width:18px;height:18px;color:var(--terra);flex:none}
+.kueche-foot b{color:var(--ink);font-weight:600}
+
+/* ---------- Bildband ---------- */
+.band{background:var(--terra);color:var(--cream);position:relative;overflow:hidden}
+.band::before{
+  content:"";position:absolute;left:-120px;top:-140px;width:420px;height:420px;border-radius:50%;
+  background:rgba(61,68,39,.32);pointer-events:none;
+}
+.band-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,76px);align-items:center;position:relative}
+.band-copy .h2{color:var(--cream)}
+.band-copy .h2 em{color:#ffd9b8}
+.band-copy .lead{color:#f6dfcb}
+.band-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.collage{position:relative;padding:0 0 clamp(40px,5vw,64px) 0}
+.c-big{
+  width:82%;margin-left:18%;aspect-ratio:4/3;overflow:hidden;border-radius:16px;
+  border:8px solid var(--sand);box-shadow:0 34px 60px -34px rgba(30,12,4,.7);background:#3a1c10;
+}
+.c-big img,.c-small img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.c-big:hover img,.c-small:hover img{transform:scale(1.05)}
+.c-small{
+  position:absolute;left:0;bottom:0;width:45%;aspect-ratio:3/3.7;overflow:hidden;border-radius:16px;z-index:2;
+  border:8px solid var(--olive-deep);box-shadow:0 30px 50px -30px rgba(30,12,4,.75);background:#3a1c10;
+}
+.cap{
+  position:absolute;z-index:3;display:inline-flex;align-items:center;gap:8px;
+  padding:7px 12px;border-radius:8px;background:rgba(28,15,8,.78);color:var(--cream);
+  font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+}
+.cap-big{right:calc(18% + 22px);top:22px}
+.cap-small{left:22px;bottom:22px}
+.cap::before{content:"";width:14px;height:2px;background:var(--gold);flex:none}
+
+/* ---------- Bewertung ---------- */
+.rate-panel{
+  position:relative;overflow:hidden;border-radius:22px;
+  background:var(--olive-deep);color:var(--cream);
+  padding:clamp(28px,4.4vw,62px);
+  display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;
+}
+.rate-panel::after{
+  content:"";position:absolute;right:-110px;bottom:-150px;width:340px;height:340px;border-radius:50%;
+  background:var(--terra);opacity:.9;pointer-events:none;
+}
+.rate-left{position:relative;z-index:1}
+.rate-src{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:8px;
+  border:1px solid rgba(251,243,228,.4);color:var(--cream);
+  font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
+}
+.rate-src i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.rate-num{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin-top:20px;font-family:var(--display);font-size:clamp(5rem,10vw,9rem);line-height:.86;color:var(--cream)}
+.rate-num small{font-family:var(--body);font-size:.82rem;font-weight:500;letter-spacing:.04em;color:#e4d9bf}
+.rate-left .stars{margin-top:14px}
+.rate-count{margin-top:14px;font-size:1.02rem;color:#f0e8d2}
+.rate-count b{color:var(--cream);font-weight:600}
+.rate-right{position:relative;z-index:1}
+.rate-right .h2{font-size:clamp(1.9rem,3.2vw,2.9rem);color:var(--cream)}
+.rate-right .h2 em{color:#f0b58c}
+.rate-right p{margin-top:14px;color:#e6dcc4;font-size:1rem;line-height:1.75;max-width:44ch}
+.rate-link{
+  display:inline-flex;align-items:center;gap:9px;margin-top:22px;min-height:48px;padding:0 20px;border-radius:10px;
+  background:var(--cream);color:var(--ink);font-size:.9rem;font-weight:600;
+  transition:background .25s,transform .25s var(--ease);
+}
+.rate-link:hover{background:#fff;transform:translateY(-2px)}
+.rate-link span{transition:transform .3s var(--ease)}
+.rate-link:hover span{transform:translateX(3px)}
+
+/* ---------- Besuch ---------- */
+.visit{background:var(--sand-2)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4.4vw,66px);margin-top:clamp(30px,3.8vw,48px);align-items:start}
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 15px;border-radius:10px;
+  border:1px solid rgba(49,35,26,.3);background:transparent;color:var(--muted);
+  font-size:.82rem;font-weight:600;letter-spacing:.01em;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none;transition:background .3s}
+.status.is-open{background:var(--olive-deep);border-color:var(--olive-deep);color:var(--cream)}
+.status.is-open .dot{background:#c9d48c;animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,212,140,.5)}50%{box-shadow:0 0 0 5px rgba(201,212,140,0)}}
+.hours-list{margin-top:22px;border-top:1px solid var(--line)}
+.hours-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 0;border-bottom:1px dashed rgba(49,35,26,.28);
+}
+.hours-row .day{display:inline-flex;align-items:center;gap:11px;font-family:var(--display);font-size:clamp(1.12rem,1.5vw,1.32rem);line-height:1.2;color:var(--ink);white-space:nowrap}
+.hours-row .time{font-size:.98rem;font-weight:500;color:#5d4a3b;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours-row.closed .day,.hours-row.closed .time{color:#9a8571}
+.hours-row .badge{
+  display:none;padding:3px 9px;border-radius:6px;background:var(--olive);color:var(--cream);
+  font-family:var(--body);font-size:.56rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;
+}
+.hours-row.today .badge{display:inline-block}
+.hours-row.today .day{color:var(--terra-deep)}
+.hours-row.today .time{color:var(--terra-deep);font-weight:600}
+.visit-note{margin-top:18px;font-size:.84rem;color:var(--muted);line-height:1.6}
+
+.reserve{
+  position:relative;overflow:hidden;border-radius:22px;background:var(--terra);color:var(--cream);
+  padding:clamp(24px,3vw,40px);
+  box-shadow:0 30px 60px -40px rgba(90,35,10,.7);
+}
+.reserve::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  border:1px solid rgba(251,243,228,.3);pointer-events:none;
+}
+.reserve h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,2.4vw,2.15rem);line-height:1.1;position:relative}
+.reserve .hint{position:relative;margin-top:10px;font-size:.95rem;line-height:1.6;color:#fbeadb;max-width:34ch}
+.reserve-phone{
+  position:relative;display:inline-flex;align-items:center;gap:12px;margin-top:18px;
+  font-family:var(--display);font-size:clamp(2rem,3.6vw,2.9rem);line-height:1;color:var(--cream);
+  padding-bottom:6px;border-bottom:2px solid rgba(251,243,228,.45);transition:border-color .25s;
+}
+.reserve-phone:hover{border-color:var(--cream)}
+.reserve-phone svg{width:clamp(22px,2.4vw,30px);height:clamp(22px,2.4vw,30px);flex:none}
+.reserve-list{margin-top:22px;padding-top:20px;border-top:1px solid rgba(251,243,228,.3);display:grid;gap:14px;position:relative}
+.r-item small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#f4d3bd;margin-bottom:2px}
+.r-item p,.r-item a{font-size:1.02rem;font-weight:500;line-height:1.45;color:var(--cream);overflow-wrap:anywhere}
+.r-item a{border-bottom:1px solid transparent;transition:border-color .25s}
+.r-item a:hover{border-color:rgba(251,243,228,.7)}
+.reserve-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;position:relative}
+
+/* ---------- Abschluss ---------- */
+.closing{background:var(--olive-deep);color:var(--cream);position:relative;overflow:hidden;padding:clamp(64px,8vw,116px) 0}
+.closing::before{
+  content:"";position:absolute;right:-140px;top:-170px;width:460px;height:460px;border-radius:50%;
+  background:var(--terra);opacity:.92;pointer-events:none;
+}
+.closing::after{
+  content:"";position:absolute;right:70px;top:110px;width:120px;height:120px;border-radius:50%;
+  border:1px solid rgba(251,243,228,.35);pointer-events:none;
+}
+.closing-in{position:relative;z-index:1;max-width:760px}
+.closing .h2{font-size:clamp(2.5rem,5.6vw,5rem);color:var(--cream)}
+.closing .h2 em{color:#f0b58c}
+.closing p{margin-top:18px;color:#e7dfc8;font-size:1.04rem;line-height:1.75;max-width:44ch}
+.closing-phone{
+  display:inline-flex;align-items:center;gap:14px;margin-top:26px;
+  font-family:var(--display);font-size:clamp(2.1rem,4.6vw,3.8rem);line-height:1;color:var(--cream);
+  padding-bottom:8px;border-bottom:3px solid var(--terra-2);transition:border-color .25s;
+}
+.closing-phone:hover{border-color:#f0b58c}
+.closing-phone svg{width:clamp(26px,3vw,40px);height:clamp(26px,3vw,40px);flex:none}
+.closing-meta{display:block;margin-top:14px;font-size:.86rem;color:#cfc9b0}
+
+/* ---------- Footer ---------- */
+footer{background:var(--terra-dark);color:#d7c3b0;padding:clamp(38px,5vw,58px) 0 clamp(34px,4vw,48px)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end}
+.foot-brand{font-family:var(--display);font-size:1.6rem;color:var(--cream);line-height:1;display:inline-flex;align-items:baseline;gap:9px}
+.foot-brand i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--terra-2);flex:none;align-self:center}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:.86rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--cream)}
+.disclaimer{margin-top:26px;padding-top:20px;border-top:1px solid rgba(251,243,228,.13);font-size:.78rem;line-height:1.7;color:#b39b87;max-width:760px}
+
+/* ---------- Sticky-Anrufleiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .kueche-head{grid-template-columns:1fr;align-items:start}
+  .kueche-head .lead{max-width:52ch}
+  .kueche-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 28px}
+  .band-grid{grid-template-columns:1fr;gap:36px}
+  .rate-panel{grid-template-columns:1fr;gap:26px}
+  .rate-panel::after{width:220px;height:220px;right:-90px;bottom:-110px}
+  .visit-grid{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:76px}
+  .nav-in{height:64px}
+  .nav-links{display:none}
+  .brand span{display:none}
+  .hero-inner{padding:96px 20px 104px}
+  .hero-title{font-size:clamp(4.6rem,17vw,7.5rem)}
+  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    min-height:58px;padding:0 18px;border-radius:14px;
+    background:var(--terra);color:var(--cream);
+    font-size:.92rem;font-weight:600;letter-spacing:.01em;
+    box-shadow:0 18px 40px -14px rgba(40,15,5,.75);
+    transition:transform .25s var(--ease),background .25s;
+  }
+  .callbar:active{transform:scale(.985);background:var(--terra-deep)}
+  .callbar svg{width:18px;height:18px;flex:none}
+  .callbar span{white-space:nowrap}
+  .closing::before{width:300px;height:300px;right:-130px;top:-140px}
+  .closing::after{display:none}
+}
+@media (max-width:640px){
+  .kueche-grid{grid-template-columns:1fr;gap:26px}
+  .hero-eyebrow .gr,.hero-eyebrow .rule{display:none}
+  .hero-cta{width:100%;flex-direction:column;align-items:stretch}
+  .hero-cta .btn{width:100%}
+  .band-actions .btn{flex:1 1 auto}
+  .reserve-actions .btn{flex:1 1 auto}
+  .c-big{width:100%;margin-left:0;aspect-ratio:4/3.2;border-width:6px}
+  .c-small{width:52%;aspect-ratio:3/3.5;border-width:6px;bottom:-6px}
+  .collage{padding-bottom:34px}
+  .cap-big{right:12px;top:12px}
+  .cap-small{left:12px;bottom:8px}
+  .hours-row .day{font-size:1.1rem}
+  .rate-link{width:100%;justify-content:center}
+}
+@media (max-width:380px){
+  .nav-in{height:58px;padding:0 14px}
+  .brand b{font-size:1.34rem}
+  .brand span{display:none}
+  .nav-call{padding:0 12px;min-height:40px;font-size:.78rem}
+  .nav-call svg{width:13px;height:13px}
+  .hero-inner{padding:80px 16px 80px}
+  .hero-title{font-size:16.5vw;margin-top:6px}
+  .hero-eyebrow .de{font-size:.58rem;letter-spacing:.14em}
+  .hero-rule{width:52px;height:3px;margin-top:12px}
+  .hero-sub{margin-top:12px;font-size:1rem;max-width:30ch}
+  .hero-row{margin-top:14px;gap:12px}
+  .rating-chip{padding:8px 13px;gap:4px 9px}
+  .rating-chip strong{font-size:1.3rem}
+  .rating-chip .cnt{font-size:.76rem}
+  .stars{font-size:15px}
+  .hero-cta{gap:9px}
+  .btn{min-height:46px;padding:0 20px;font-size:.9rem}
+  .hero-addr{font-size:.72rem;letter-spacing:0;gap:7px}
+  .hero-addr svg{width:13px;height:13px}
+  .h2{font-size:2.1rem}
+  .hours-row{padding:12px 0;gap:8px}
+  .hours-row .day{font-size:1rem;gap:8px}
+  .hours-row .time{font-size:.86rem}
+  .hours-row .badge{font-size:.5rem;padding:2px 6px;letter-spacing:.1em}
+  .status{font-size:.74rem;padding:8px 11px;gap:8px}
+  .reserve{padding:22px 18px}
+  .reserve .hint{font-size:.9rem}
+  .reserve-phone{font-size:1.95rem;gap:9px}
+  .r-item p,.r-item a{font-size:.95rem}
+  .rate-panel{padding:24px 18px}
+  .rate-num{font-size:4.5rem}
+  .closing-phone{font-size:1.95rem;gap:10px}
+  .callbar{font-size:.82rem;padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero-bg{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav-wrap">
+  <div class="nav-in">
+    <a class="brand" href="#start" aria-label="Restaurant Afitos – zum Seitenanfang">
+      <b>Afitos</b><i aria-hidden="true"></i><span>Griechisch · Zorneding</span>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#kueche">Küche</a>
+      <a href="#eindruck">Eindruck</a>
+      <a href="#bewertung">Bewertung</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="nav-call" href="tel:+4981066861">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08106 6861
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=2400&auto=format&fit=crop" alt="Griechischer Salat mit Feta, Oliven, Tomaten und Garnelen in weißen Schalen" fetchpriority="high">
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="gr" lang="el">Καλώς ήρθατε</span>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="de">Griechisches Restaurant · Zorneding</span>
+      </p>
+      <h1 class="hero-title">Afitos</h1>
+      <span class="hero-rule" aria-hidden="true"></span>
+      <p class="hero-sub">Griechische Küche, Grill und Terrasse – mitten in Zorneding.</p>
+      <div class="hero-row">
+        <div class="rating-chip">
+          <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+            <span class="bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="fg" aria-hidden="true">
+              <span class="row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+            </span>
+          </span>
+          <strong>4,8</strong>
+          <span class="cnt">106 Bewertungen bei Google</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-terra" href="tel:+4981066861">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Tisch reservieren · 08106 6861
+          </a>
+          <a class="btn btn-outline" href="mailto:afitos.tennis@gmx.de">E-Mail schreiben</a>
+        </div>
+        <p class="hero-addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span><b>Hermann-Haage-Weg 2</b> · 85604 Zorneding</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Küche -->
+<section class="sec" id="kueche">
+  <div class="wrap">
+    <div class="kueche-head">
+      <div class="reveal">
+        <span class="eyebrow">Bei Afitos</span>
+        <h2 class="h2">Vier Gründe für einen <em>Besuch.</em></h2>
+      </div>
+      <p class="lead reveal" style="--d:.08s">Griechische Küche, Grill, Terrasse und eine Reservierung, die noch persönlich geht. Mehr braucht ein Abend nicht.</p>
+    </div>
+    <div class="kueche-grid">
+      <article class="kcol reveal">
+        <div class="kcol-top">
+          <span class="kcol-idx" aria-hidden="true">Α</span>
+          <span class="kcol-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5h17a8.5 8.5 0 0 1-17 0z"/><path d="M8 11.5c0-2.6 1.8-4.6 4-4.6s4 2 4 4.6"/><path d="M12 6.9V5.2"/><path d="M5.5 20h13"/></svg>
+          </span>
+        </div>
+        <h3>Griechische Küche</h3>
+        <p>Griechische Gerichte für jeden Geschmack – von herzhaft bis leicht.</p>
+      </article>
+      <article class="kcol reveal" style="--d:.06s">
+        <div class="kcol-top">
+          <span class="kcol-idx" aria-hidden="true">Β</span>
+          <span class="kcol-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c1.7 2.2 1.4 3.8 1.4 3.8s1.6-.5 2.6-1.9c.9 2.4.4 4.2-.6 5.4 1 .2 2.2-.2 3-1 .3 3.6-1.7 7.2-5.3 8.2v3.1h-2.2v-3.1c-3.6-1-5.6-4.6-5.3-8.2.8.8 2 1.2 3 1-1-1.2-1.5-3-.6-5.4 1 1.4 2.6 1.9 2.6 1.9s-.3-1.6 1.4-3.8z"/></svg>
+          </span>
+        </div>
+        <h3>Grill</h3>
+        <p>Vom Grill – heiß auf den Teller.</p>
+      </article>
+      <article class="kcol reveal" style="--d:.12s">
+        <div class="kcol-top">
+          <span class="kcol-idx" aria-hidden="true">Γ</span>
+          <span class="kcol-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 11c0-3.8-2.6-6.6-6.6-6.8.2 4 2.8 6.6 6.6 6.8z"/><path d="M12 11c0-3.8 2.6-6.6 6.6-6.8-.2 4-2.8 6.6-6.6 6.8z"/><path d="M12 15c0-2.4 1.8-4.2 4.6-4.4-.1 2.6-1.9 4.3-4.6 4.4z"/><path d="M12 15c0-2.4-1.8-4.2-4.6-4.4.1 2.6 1.9 4.3 4.6 4.4z"/><path d="M8 21h8"/></svg>
+          </span>
+        </div>
+        <h3>Terrasse</h3>
+        <p>Draußen sitzen, wenn das Wetter mitspielt.</p>
+      </article>
+      <article class="kcol reveal" style="--d:.18s">
+        <div class="kcol-top">
+          <span class="kcol-idx" aria-hidden="true">Δ</span>
+          <span class="kcol-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.2 3.6a1.6 1.6 0 0 1-.6 1.8l-1.2.8a13 13 0 0 0 6.4 6.4l.8-1.2a1.6 1.6 0 0 1 1.8-.6l3.6 1.2v3a1.8 1.8 0 0 1-2 1.8A16.8 16.8 0 0 1 4.7 5.5a1.8 1.8 0 0 1 1.8-2z"/></svg>
+          </span>
+        </div>
+        <h3>Reservierung</h3>
+        <p>Nur per Anruf: <a class="tel-inline" href="tel:+4981066861">08106 6861</a>. Eine Online-Buchung gibt es nicht.</p>
+      </article>
+    </div>
+    <p class="kueche-foot reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3 2"/></svg>
+      <span><b>Montag ist Ruhetag.</b> Dienstag bis Freitag öffnen wir um 16 Uhr, Samstag und Sonntag schon um 11:30 Uhr.</span>
+    </p>
+  </div>
+</section>
+
+<!-- Bildband -->
+<section class="sec band" id="eindruck">
+  <div class="wrap band-grid">
+    <div class="band-copy">
+      <div class="reveal">
+        <span class="eyebrow on-dark">Ein Eindruck</span>
+        <h2 class="h2 on-dark">Küche, Grill und <em>Terrasse.</em></h2>
+      </div>
+      <p class="lead reveal" style="--d:.08s">Griechische Küche, Grill und Terrasse: Das ist das Angebot von Afitos. Und der Weg zu Ihrem Tisch ist so persönlich wie das Essen – ein Anruf genügt.</p>
+      <div class="band-actions reveal" style="--d:.14s">
+        <a class="btn btn-cream" href="tel:+4981066861">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          08106 6861
+        </a>
+        <a class="btn btn-outline-cream" href="mailto:afitos.tennis@gmx.de">E-Mail schreiben</a>
+      </div>
+    </div>
+    <div class="collage reveal" style="--d:.1s">
+      <div class="c-big">
+        <img src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?q=80&w=1600&auto=format&fit=crop" alt="Gastraum mit Holztischen, grünen Stühlen und vielen Pflanzen am Fenster" loading="lazy">
+      </div>
+      <span class="cap cap-big">Gastraum</span>
+      <div class="c-small">
+        <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?q=80&w=900&auto=format&fit=crop" alt="Gegrillte Fleischbällchen auf Rucola mit Zitronenspalte" loading="lazy">
+      </div>
+      <span class="cap cap-small">Vom Grill</span>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertung -->
+<section class="sec" id="bewertung">
+  <div class="wrap">
+    <div class="rate-panel reveal">
+      <div class="rate-left">
+        <span class="rate-src"><i aria-hidden="true"></i>Google</span>
+        <div class="rate-num">4,8 <small>von 5 Sternen</small></div>
+        <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <p class="rate-count"><b>106 Bewertungen</b> auf Google</p>
+      </div>
+      <div class="rate-right">
+        <h2 class="h2">106 Gäste haben <em>bewertet.</em></h2>
+        <p>Auf Google kommen unsere Gäste auf 4,8 von 5 Sternen. Wir freuen uns über jede Bewertung – und über jeden, der danach den Tisch bei uns reserviert.</p>
+        <a class="rate-link" href="https://www.google.com/maps/search/?api=1&amp;query=Afitos%2C%20Hermann-Haage-Weg%202%2C%2085604%20Zorneding" target="_blank" rel="noopener">Bewertungen auf Google ansehen <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Besuch</span>
+      <h2 class="h2">Öffnungszeiten und <em>Reservierung.</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="reveal">
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="statusText">Di–Fr 16–22 Uhr · Sa &amp; So 11:30–22 Uhr · Montag Ruhetag</span>
+        </div>
+        <ul class="hours-list">
+          <li class="hours-row closed" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+          <li class="hours-row" data-day="2"><span class="day">Dienstag <span class="badge">Heute</span></span><span class="time">16:00 – 22:00 Uhr</span></li>
+          <li class="hours-row" data-day="3"><span class="day">Mittwoch <span class="badge">Heute</span></span><span class="time">16:00 – 22:00 Uhr</span></li>
+          <li class="hours-row" data-day="4"><span class="day">Donnerstag <span class="badge">Heute</span></span><span class="time">16:00 – 22:00 Uhr</span></li>
+          <li class="hours-row" data-day="5"><span class="day">Freitag <span class="badge">Heute</span></span><span class="time">16:00 – 22:00 Uhr</span></li>
+          <li class="hours-row" data-day="6"><span class="day">Samstag <span class="badge">Heute</span></span><span class="time">11:30 – 22:00 Uhr</span></li>
+          <li class="hours-row" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">11:30 – 22:00 Uhr</span></li>
+        </ul>
+        <p class="visit-note">Der Status wird automatisch aus Ihrer aktuellen Uhrzeit berechnet.</p>
+      </div>
+      <div class="reserve reveal" style="--d:.08s">
+        <h3>Tisch reservieren</h3>
+        <p class="hint">Reservierung nur telefonisch – eine Online-Buchung gibt es bei uns nicht.</p>
+        <a class="reserve-phone" href="tel:+4981066861">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          08106 6861
+        </a>
+        <div class="reserve-list">
+          <div class="r-item">
+            <small>Adresse</small>
+            <p>Hermann-Haage-Weg 2<br>85604 Zorneding</p>
+          </div>
+          <div class="r-item">
+            <small>E-Mail</small>
+            <a href="mailto:afitos.tennis@gmx.de">afitos.tennis@gmx.de</a>
+          </div>
+        </div>
+        <div class="reserve-actions">
+          <a class="btn btn-cream" href="tel:+4981066861">Anrufen</a>
+          <a class="btn btn-outline-cream" href="https://www.google.com/maps/search/?api=1&amp;query=Hermann-Haage-Weg%202%2C%2085604%20Zorneding" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap closing-in">
+    <span class="eyebrow on-dark reveal">Kalispera</span>
+    <h2 class="h2 reveal" style="--d:.05s">Wir freuen uns auf <em>Ihren Besuch.</em></h2>
+    <p class="reveal" style="--d:.1s">Reservieren ist ganz einfach: Rufen Sie an, wir kümmern uns um den Rest. Montags bleibt die Küche kalt.</p>
+    <a class="closing-phone reveal" style="--d:.15s" href="tel:+4981066861">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08106 6861
+    </a>
+    <span class="closing-meta reveal" style="--d:.2s">Hermann-Haage-Weg 2 · 85604 Zorneding</span>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">Afitos <i aria-hidden="true"></i></div>
+      <div class="foot-meta">
+        <span>Hermann-Haage-Weg 2, 85604 Zorneding</span>
+        <a href="tel:+4981066861">08106 6861</a>
+        <a href="mailto:afitos.tennis@gmx.de">afitos.tennis@gmx.de</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Anrufleiste (mobil) -->
+<a class="callbar" href="tel:+4981066861" aria-label="Restaurant Afitos anrufen: 08106 6861">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Tisch reservieren · 08106 6861</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Di–Fr 16–22, Sa/So 11:30–22, Montag Ruhetag ---------- */
+  var HOURS = {
+    0: [11 * 60 + 30, 22 * 60],
+    1: null,
+    2: [16 * 60, 22 * 60],
+    3: [16 * 60, 22 * 60],
+    4: [16 * 60, 22 * 60],
+    5: [16 * 60, 22 * 60],
+    6: [11 * 60 + 30, 22 * 60]
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 7; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var rows = document.querySelectorAll('.hours-row');
+    for(var j = 0; j < rows.length; j++){
+      rows[j].classList.toggle('today', Number(rows[j].getAttribute('data-day')) === day);
+    }
+  }
+
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

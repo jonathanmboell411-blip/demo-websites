@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Kugelmann – Installateur &amp; Heizung in Vaterstetten</title>
+<meta name="description" content="Martin Kugelmann, Installateur und Heizungsbetrieb in Vaterstetten: Heizung, Sanitär, Reparaturen und Wartung. Heinrich-Marschner-Straße 53, 85591 Vaterstetten. Öffnungszeiten auf Anfrage.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6ab5'/%3E%3Cpath d='M32 12c8 10 13.5 17 13.5 25.5a13.5 13.5 0 0 1-27 0C18.5 29 24 22 32 12z' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6fafd;
+  --white:#ffffff;
+  --tint:#eaf3fb;
+  --tint-2:#e3eef9;
+  --blue:#0f6ab5;
+  --blue-2:#0c5c9f;
+  --blue-deep:#0b4a82;
+  --blue-navy:#0a3558;
+  --blue-foot:#072d52;
+  --blue-soft:#e2eef9;
+  --ink:#12212f;
+  --muted:#56687a;
+  --line:#d8e3ee;
+  --line-2:rgba(18,33,47,.12);
+  --signal:#e2572e;
+  --signal-2:#c8481f;
+  --amber:#f0a632;
+  --ease:cubic-bezier(.25,.7,.2,1);
+  --pad:clamp(18px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:126px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Source Sans 3','Segoe UI',Arial,sans-serif;font-weight:400;font-size:1.04rem;line-height:1.7;
+  color:var(--ink);background:var(--bg);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--blue);color:#fff}
+
+.wrap{width:100%;max-width:1220px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo ---------- */
+.chip{
+  display:inline-flex;align-items:center;gap:8px;padding:6px 13px 6px 11px;border-radius:9px;
+  background:var(--blue-soft);color:var(--blue-deep);
+  font-family:'Manrope',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--blue);flex:none}
+.chip.on-blue{background:rgba(255,255,255,.14);color:#fff}
+.chip.on-blue i{background:#9fd0ff}
+.h2{
+  font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.95rem,4.1vw,3.5rem);line-height:1.08;letter-spacing:-.03em;
+  margin-top:16px;text-wrap:balance;
+}
+.h2 span{color:var(--blue)}
+.lead{margin-top:14px;color:var(--muted);font-size:1.04rem;line-height:1.75;max-width:52ch}
+.sec{padding:clamp(62px,7.4vw,108px) 0;position:relative}
+.sec-head{max-width:780px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .lead{margin-left:auto;margin-right:auto}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 26px;border-radius:12px;
+  font-family:'Manrope',sans-serif;font-size:.9rem;font-weight:700;letter-spacing:.005em;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 22px rgba(15,106,181,.26)}
+.btn-blue:hover{background:var(--blue-2);transform:translateY(-2px)}
+.btn-line{background:#fff;color:var(--ink);border:1.5px solid rgba(18,33,47,.22)}
+.btn-line:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--blue-deep);box-shadow:0 10px 24px rgba(6,40,74,.2)}
+.btn-white:hover{background:#f2f8ff;transform:translateY(-2px)}
+.btn-signal{background:var(--signal);color:#fff;box-shadow:0 10px 24px rgba(200,72,31,.3)}
+.btn-signal:hover{background:var(--signal-2);transform:translateY(-2px)}
+
+/* ---------- Kopf: Notfall-Leiste + Navigation ---------- */
+.site-head{position:fixed;top:0;left:0;right:0;z-index:80}
+.topbar{background:var(--blue-navy);color:#cfe3f5;font-size:.84rem;font-weight:500}
+.topbar-in{max-width:1220px;margin:0 auto;padding:0 var(--pad);height:38px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar .tb-left{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.topbar .tb-left svg{width:14px;height:14px;color:#8fc4ef;flex:none}
+.topbar .sos-link{
+  display:inline-flex;align-items:center;gap:8px;height:28px;padding:0 13px;border-radius:8px;
+  background:var(--signal);color:#fff;font-family:'Manrope',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.01em;white-space:nowrap;
+  transition:background .25s;
+}
+.topbar .sos-link:hover{background:var(--signal-2)}
+.topbar .sos-link svg{width:13px;height:13px;flex:none}
+.topbar .sos-link b{font-weight:800}
+.nav{background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.site-head.scrolled .nav{box-shadow:0 10px 28px rgba(10,53,88,.1)}
+.nav-in{max-width:1220px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:clamp(10px,2.2vw,30px)}
+.brand{display:inline-flex;align-items:center;gap:11px;margin-right:auto;white-space:nowrap;line-height:1.1}
+.brand .logo{width:40px;height:40px;border-radius:12px;background:var(--blue);display:grid;place-items:center;color:#fff;flex:none;box-shadow:0 6px 14px rgba(15,106,181,.28)}
+.brand .logo svg{width:22px;height:22px}
+.brand .bt{display:flex;flex-direction:column;gap:3px}
+.brand b{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:-.02em;color:var(--ink)}
+.brand small{font-size:.72rem;font-weight:600;letter-spacing:.04em;color:var(--muted)}
+.nav-links{display:flex;gap:clamp(10px,1.9vw,26px)}
+.nav-links a{position:relative;padding:6px 0;font-family:'Manrope',sans-serif;font-size:.86rem;font-weight:600;color:var(--ink);opacity:.82;transition:opacity .25s,color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{opacity:1;color:var(--blue)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-tel{display:inline-flex;align-items:center;gap:7px;font-family:'Manrope',sans-serif;font-weight:700;font-size:.9rem;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;transition:color .25s}
+.nav-tel svg{width:15px;height:15px;color:var(--blue);flex:none}
+.nav-tel:hover{color:var(--blue)}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 19px;border-radius:11px;
+  background:var(--blue);color:#fff;font-family:'Manrope',sans-serif;font-size:.88rem;font-weight:700;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-cta:hover{background:var(--blue-2);transform:translateY(-1px)}
+.nav-cta svg{width:15px;height:15px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;padding:152px 0 clamp(48px,5vw,76px);overflow:hidden;
+  background:
+    radial-gradient(52% 60% at 88% 8%,rgba(15,106,181,.13) 0%,rgba(15,106,181,0) 70%),
+    radial-gradient(46% 46% at 4% 96%,rgba(15,106,181,.08) 0%,rgba(15,106,181,0) 70%),
+    linear-gradient(180deg,#edf5fc 0%,#f6fafd 62%,#ffffff 100%);
+}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center;gap:clamp(20px,3.4vw,52px)}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start}
+.hero-title{
+  font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(2.7rem,6.1vw,5.5rem);line-height:1.0;letter-spacing:-.045em;color:var(--ink);
+  margin-top:18px;animation:rise .95s var(--ease) .08s both;
+}
+.hero-title span{display:block}
+.hero-title .t2{color:var(--blue)}
+.hero-slogan{
+  font-family:'Manrope',sans-serif;font-weight:700;font-size:clamp(1.12rem,1.7vw,1.42rem);line-height:1.4;letter-spacing:-.01em;color:var(--ink);
+  margin-top:16px;max-width:28ch;animation:rise .95s var(--ease) .2s both;
+}
+.hero-sub{margin-top:10px;max-width:44ch;color:var(--muted);font-size:1.03rem;line-height:1.7;animation:rise .95s var(--ease) .28s both}
+.hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin-top:22px;animation:rise .95s var(--ease) .4s both}
+.rating-line{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.rating-line strong{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.5rem;line-height:1;letter-spacing:-.02em;color:var(--ink)}
+.rating-line .cnt{font-size:.9rem;font-weight:500;color:var(--muted)}
+.stars{--pct:96%;position:relative;display:inline-flex;font-size:17px;line-height:0;color:var(--amber)}
+.stars .bg{display:flex;gap:.16em;color:rgba(18,33,47,.15)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-addr{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:500;color:var(--muted)}
+.hero-addr svg{width:15px;height:15px;flex:none;color:var(--blue)}
+.hero-addr b{color:var(--ink);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.hero-stage{position:relative;padding:8px 0 8px 30px;animation:rise 1.05s var(--ease) .22s both}
+.shot{position:relative}
+.shot::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:30px;background:linear-gradient(160deg,#cfe4f6,#e8f2fb);z-index:0}
+.shot .ph{position:relative;z-index:1;aspect-ratio:4/3.3;border-radius:26px;overflow:hidden;border:1px solid rgba(15,106,181,.18);background:#dbe8f3;box-shadow:0 26px 50px rgba(10,53,88,.16)}
+.shot .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform:scale(1.05);animation:heroZoom 2.6s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.sos{
+  position:absolute;left:-14px;bottom:26px;z-index:3;display:flex;align-items:center;gap:13px;
+  max-width:330px;padding:14px 20px 14px 14px;border-radius:18px;
+  background:var(--signal);color:#fff;box-shadow:0 18px 36px rgba(160,52,16,.34);
+  transition:background .25s,transform .25s var(--ease);
+  animation:rise .95s var(--ease) .75s both;
+}
+.sos:hover{background:var(--signal-2);transform:translateY(-2px)}
+.sos .ic{width:44px;height:44px;border-radius:13px;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:none}
+.sos .ic svg{width:21px;height:21px}
+.sos b{display:block;font-family:'Manrope',sans-serif;font-weight:800;font-size:1rem;line-height:1.25;letter-spacing:-.005em}
+.sos span{display:block;margin-top:2px;font-size:.86rem;line-height:1.4;color:rgba(255,255,255,.92)}
+
+/* ---------- Info-Leiste ---------- */
+.band{background:var(--blue);color:#fff}
+.band-in{max-width:1220px;margin:0 auto;padding:clamp(20px,2.6vw,28px) var(--pad);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px}
+.band-l{display:flex;align-items:center;gap:15px;min-width:0}
+.band-ic{width:46px;height:46px;border-radius:13px;background:rgba(255,255,255,.15);display:grid;place-items:center;flex:none}
+.band-ic svg{width:23px;height:23px}
+.band b{display:block;font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.1rem,1.7vw,1.32rem);line-height:1.25;letter-spacing:-.01em}
+.band span{display:block;margin-top:2px;font-size:.94rem;color:#d5e8fa;line-height:1.5}
+
+/* ---------- Leistungen ---------- */
+.offer{background:var(--bg)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.7vw,20px);margin-top:clamp(32px,4vw,50px)}
+.tile{
+  display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:clamp(20px,2.4vw,30px);
+  transition:transform .4s var(--ease),box-shadow .4s,border-color .4s;
+}
+.tile:hover{transform:translateY(-4px);border-color:rgba(15,106,181,.45);box-shadow:0 18px 38px rgba(10,53,88,.1)}
+.tile .ic{width:54px;height:54px;border-radius:16px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.tile .ic svg{width:28px;height:28px}
+.tile h3{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.32rem;line-height:1.2;letter-spacing:-.015em}
+.tile p{margin-top:7px;color:var(--muted);font-size:.99rem;line-height:1.7;max-width:42ch}
+
+/* ---------- Persönlich ---------- */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center}
+.about-media{position:relative;padding:0 0 38px 0}
+.about-big{aspect-ratio:4/3.4;border-radius:26px;overflow:hidden;background:#dbe8f3;box-shadow:0 22px 46px rgba(10,53,88,.14)}
+.about-big img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.about-media:hover .about-big img{transform:scale(1.03)}
+.about-small{
+  position:absolute;right:0;bottom:0;width:38%;aspect-ratio:1/1.15;border-radius:20px;overflow:hidden;
+  border:6px solid #fff;box-shadow:0 18px 36px rgba(10,53,88,.22);background:#dfe6ec;
+}
+.about-small img{width:100%;height:100%;object-fit:cover}
+.about-copy p{margin-top:15px;color:var(--muted);font-size:1.02rem;line-height:1.8;max-width:48ch}
+.about-sign{display:flex;align-items:center;gap:12px;margin-top:22px}
+.about-sign .av{width:44px;height:44px;border-radius:12px;background:var(--blue-soft);color:var(--blue-deep);display:grid;place-items:center;font-family:'Manrope',sans-serif;font-weight:800;font-size:.95rem;flex:none}
+.about-sign b{display:block;font-family:'Manrope',sans-serif;font-weight:800;font-size:1rem;line-height:1.3}
+.about-sign span{display:block;font-size:.84rem;color:var(--muted);line-height:1.4}
+.about-copy .btn{margin-top:24px}
+
+/* ---------- Bewertung ---------- */
+.rate{background:var(--tint)}
+.rev{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3.4vw,42px);
+  box-shadow:0 18px 40px rgba(10,53,88,.07);
+}
+.rev-left{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-right:clamp(22px,4vw,56px);border-right:1px solid var(--line)}
+.rev-num{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(3.6rem,7vw,5.6rem);line-height:.9;letter-spacing:-.05em;color:var(--ink)}
+.rev-left .stars{font-size:21px}
+.rev-left .cnt{font-size:.94rem;font-weight:500;color:var(--muted)}
+.rev-right .chip{margin-bottom:12px}
+.rev-right h3{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.35rem,2.2vw,1.9rem);line-height:1.25;letter-spacing:-.02em}
+.rev-right p{margin-top:8px;color:var(--muted);font-size:.99rem;line-height:1.75;max-width:46ch}
+.rev-right .btn{margin-top:18px}
+
+/* ---------- Kontakt ---------- */
+.contact{background:var(--bg)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:clamp(16px,2.2vw,26px);margin-top:clamp(28px,3.6vw,44px);align-items:stretch}
+.c-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;align-items:flex-start}
+.c-addr{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.35rem,2.1vw,1.75rem);line-height:1.28;letter-spacing:-.02em;margin-top:14px}
+.c-phone{display:inline-block;margin-top:14px;font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.8rem,2.9vw,2.45rem);line-height:1.1;letter-spacing:-.035em;color:var(--blue);padding-bottom:3px;border-bottom:2px solid rgba(15,106,181,.35);transition:border-color .25s}
+.c-phone:hover{border-color:var(--blue)}
+.c-mail{display:inline-block;margin-top:14px;font-size:1rem;font-weight:600;color:var(--ink);border-bottom:1px solid var(--line-2);overflow-wrap:anywhere;transition:border-color .25s,color .25s}
+.c-mail:hover{border-color:var(--blue);color:var(--blue)}
+.c-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:24px}
+
+.hours-panel{
+  position:relative;overflow:hidden;border-radius:26px;padding:clamp(24px,3.2vw,40px);color:#fff;
+  background:linear-gradient(150deg,#1470bd 0%,var(--blue-deep) 100%);
+  display:flex;flex-direction:column;align-items:flex-start;
+}
+  .hours-panel::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;border:36px solid rgba(255,255,255,.07);pointer-events:none}
+  .hours-panel::before{content:"";position:absolute;left:-60px;bottom:-80px;width:200px;height:200px;border-radius:50%;border:30px solid rgba(255,255,255,.05);pointer-events:none}
+.hours-panel h3{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.7rem,2.9vw,2.4rem);line-height:1.08;letter-spacing:-.03em;margin-top:14px;position:relative}
+.hours-panel > p{margin-top:12px;color:#d6e8f9;font-size:1rem;line-height:1.75;max-width:44ch;position:relative}
+.hours-panel .sos{
+  position:relative;left:auto;bottom:auto;margin-top:24px;max-width:none;width:100%;animation:none;
+  background:var(--signal);box-shadow:0 14px 30px rgba(140,44,12,.35);
+}
+.hours-panel .sos:hover{background:var(--signal-2)}
+.hours-panel .hint{margin-top:14px;font-size:.84rem;color:#c3dcf3;line-height:1.6;position:relative}
+
+/* ---------- Abschluss ---------- */
+.closing{background:linear-gradient(160deg,#0d5796 0%,var(--blue-navy) 100%);color:#fff;text-align:center;padding:clamp(60px,7.6vw,108px) 0;position:relative;overflow:hidden}
+.closing::before{content:"";position:absolute;left:50%;top:-160px;width:520px;height:520px;margin-left:-260px;border-radius:50%;border:60px solid rgba(255,255,255,.05);pointer-events:none}
+.closing-in{position:relative;max-width:760px;margin:0 auto}
+.closing h2{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:1.04;letter-spacing:-.04em;margin-top:16px;color:#fff}
+.closing h2 span{color:#9fd0ff}
+.closing p{margin:14px auto 0;max-width:44ch;color:#cfe3f6;font-size:1.02rem;line-height:1.8}
+.closing-phone{
+  display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:13px 32px;border-radius:14px;
+  background:#fff;color:var(--blue-deep);font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(1.35rem,2.7vw,1.9rem);line-height:1.2;letter-spacing:-.02em;
+  box-shadow:0 16px 34px rgba(4,28,54,.35);transition:transform .25s var(--ease),background .25s;
+}
+.closing-phone:hover{transform:translateY(-2px);background:#f2f8ff}
+.closing-phone svg{width:clamp(20px,2.3vw,26px);height:clamp(20px,2.3vw,26px);flex:none}
+.closing-meta{display:block;margin-top:20px;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#a9c9e6}
+
+/* ---------- Footer ---------- */
+footer{background:var(--blue-foot);color:#a9c2d9;padding:clamp(28px,3.8vw,42px) 0}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;align-items:center}
+.foot-brand{display:inline-flex;align-items:center;gap:9px;font-family:'Manrope',sans-serif;font-weight:800;font-size:1.02rem;color:#fff;line-height:1}
+.foot-brand svg{width:18px;height:18px;color:#6fb5ee;flex:none}
+.foot-meta{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.86rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:#fff}
+.disclaimer{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:.78rem;line-height:1.7;color:#86a3be;max-width:780px}
+
+/* ---------- Sticky-Leiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-stage{padding:8px 8px 0 0;max-width:620px}
+  .about-grid{grid-template-columns:1fr;gap:34px}
+  .about-media{max-width:620px}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:110px}
+  .topbar-in{height:36px}
+  .nav-in{height:62px}
+  .nav-tel{display:none}
+  .nav-links{display:none}
+  .brand .logo{width:36px;height:36px;border-radius:10px}
+  .brand .logo svg{width:20px;height:20px}
+  .brand b{font-size:1.02rem}
+  .nav-cta{min-height:42px;padding:0 15px;font-size:.84rem}
+  .hero{padding:118px 0 40px}
+  .hero-stage{padding:6px 0 0;max-width:none}
+  .sos{position:relative;left:auto;bottom:auto;max-width:none;margin-top:16px;animation:none;width:100%}
+  .rev{grid-template-columns:1fr;gap:20px}
+  .rev-left{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:0 0 18px;border-right:0;border-bottom:1px solid var(--line)}
+  .rev-left .cnt{width:100%}
+  .tiles{grid-template-columns:1fr}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(56px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--blue-navy);color:#fff;border-radius:16px 16px 0 0;
+    font-family:'Manrope',sans-serif;font-size:.9rem;font-weight:700;letter-spacing:.005em;
+    box-shadow:0 -10px 26px rgba(8,38,66,.34);
+    transition:background .22s;
+  }
+  .callbar:active{background:var(--blue-deep)}
+  .callbar svg{width:17px;height:17px;flex:none;color:#9fd0ff}
+  .callbar span{white-space:nowrap}
+}
+@media (max-width:640px){
+  .topbar .tb-left{display:none}
+  .topbar-in{justify-content:center}
+  .hero{padding:112px 0 36px}
+  .hero-title{font-size:clamp(2.6rem,12vw,4.6rem);margin-top:14px}
+  .hero-slogan{font-size:1.14rem;margin-top:12px;max-width:30ch}
+  .hero-sub{margin-top:8px;font-size:.98rem;line-height:1.6}
+  .hero-row{margin-top:16px;gap:12px}
+  .hero-cta{display:grid;grid-template-columns:1.1fr 1fr;width:100%;gap:9px}
+  .hero-cta .btn{width:100%;min-width:0;padding:0 8px;font-size:.78rem;gap:6px}
+  .band-in{flex-direction:column;align-items:flex-start}
+  .band .btn{width:100%}
+}
+@media (max-width:380px){
+  html{scroll-padding-top:102px}
+  .topbar-in{height:34px}
+  .topbar .sos-link{height:26px;padding:0 10px;font-size:.74rem;gap:6px}
+  .topbar .sos-link svg{width:12px;height:12px}
+  .nav-in{height:58px;padding:0 14px;gap:8px}
+  .brand{gap:8px}
+  .brand .logo{width:32px;height:32px;border-radius:9px}
+  .brand .logo svg{width:18px;height:18px}
+  .brand b{font-size:.94rem}
+  .nav-cta{min-height:38px;padding:0 11px;font-size:.78rem;gap:6px}
+  .nav-cta svg{width:13px;height:13px}
+  .hero{padding:98px 0 32px}
+  .chip{font-size:.58rem;padding:5px 10px 5px 9px;letter-spacing:.1em;gap:7px}
+  .chip i{width:6px;height:6px}
+  .hero-title{font-size:12.4vw;margin-top:12px}
+  .hero-slogan{font-size:1.02rem;margin-top:8px;line-height:1.38;max-width:30ch}
+  .hero-sub{font-size:.92rem;margin-top:6px;line-height:1.55;max-width:33ch}
+  .hero-row{margin-top:10px;gap:8px}
+  .rating-line{gap:4px 8px}
+  .rating-line strong{font-size:1.32rem}
+  .rating-line .cnt{font-size:.76rem}
+  .stars{font-size:14px}
+  .btn{min-height:46px;padding:0 14px;font-size:.82rem}
+  .hero-cta{gap:8px}
+  .hero-cta .btn{min-height:48px;padding:0 4px;font-size:.78rem;gap:6px;letter-spacing:-.01em}
+  .hero-cta .btn svg{width:14px;height:14px}
+  .hero-cta .xnum{display:none}
+  .hero-addr{font-size:.76rem;gap:6px}
+  .hero-addr svg{width:13px;height:13px}
+  .sos{padding:12px 14px 12px 12px;gap:10px;border-radius:16px;margin-top:14px}
+  .sos .ic{width:38px;height:38px;border-radius:11px}
+  .sos .ic svg{width:18px;height:18px}
+  .sos b{font-size:.94rem}
+  .sos span{font-size:.8rem}
+  .band-in{padding:18px 16px;gap:14px}
+  .band-ic{width:40px;height:40px;border-radius:11px}
+  .band-ic svg{width:20px;height:20px}
+  .band span{font-size:.86rem}
+  .h2{font-size:1.72rem}
+  .lead{font-size:.94rem}
+  .tile{flex-direction:column;gap:14px;padding:18px 16px 20px;border-radius:18px}
+  .tile .ic{width:46px;height:46px;border-radius:13px}
+  .tile .ic svg{width:24px;height:24px}
+  .tile h3{font-size:1.2rem}
+  .tile p{font-size:.93rem}
+  .about-big{border-radius:20px}
+  .about-small{border-width:5px;border-radius:16px}
+  .about-copy p{font-size:.95rem}
+  .rev{padding:20px 16px;border-radius:20px}
+  .rev-num{font-size:3.4rem}
+  .rev-left .stars{font-size:18px}
+  .rev-right p{font-size:.93rem}
+  .c-card,.hours-panel{padding:20px 16px;border-radius:20px}
+  .c-addr{font-size:1.34rem}
+  .c-phone{font-size:1.7rem}
+  .c-mail{font-size:.88rem}
+  .c-actions{width:100%}
+  .c-actions .btn{flex:1 1 0;min-width:0;padding:0 8px}
+  .hours-panel h3{font-size:1.62rem}
+  .hours-panel > p{font-size:.94rem}
+  .closing-phone{font-size:1.36rem;padding:12px 22px;gap:9px}
+  .closing-meta{font-size:.66rem;letter-spacing:.06em}
+  .callbar{font-size:.84rem;height:calc(52px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .shot .ph img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Fester Kopf: Notfall-Leiste + Navigation -->
+<div class="site-head" id="siteHead">
+  <div class="topbar">
+    <div class="topbar-in">
+      <span class="tb-left">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        Installateur &amp; Heizung · Heinrich-Marschner-Straße 53 · Vaterstetten
+      </span>
+      <a class="sos-link" href="tel:+498106997462">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Im Notfall anrufen: <b>08106 997462</b>
+      </a>
+    </div>
+  </div>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="#start" aria-label="Martin Kugelmann – zum Seitenanfang">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c3.6 4.6 6 7.6 6 11.2a6 6 0 0 1-12 0C6 10.6 8.4 7.6 12 3z"/></svg>
+        </span>
+        <span class="bt"><b>Martin Kugelmann</b><small>Installateur &amp; Heizung</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ueber">Persönlich</a>
+        <a href="#bewertung">Bewertung</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="nav-tel" href="tel:+498106997462">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        08106 997462
+      </a>
+      <a class="nav-cta" href="tel:+498106997462">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Anrufen
+      </a>
+    </div>
+  </header>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="chip"><i aria-hidden="true"></i>Installateur &amp; Heizung · Vaterstetten</span>
+      <h1 class="hero-title">
+        <span class="t1">Martin</span>
+        <span class="t2">Kugelmann</span>
+      </h1>
+      <p class="hero-slogan">Heizung, Sanitär, Reparaturen und Wartung – verlässlich aus einer Hand.</p>
+      <p class="hero-sub">Ihr Installateur in Vaterstetten. Rufen Sie an und schildern Sie kurz, worum es geht.</p>
+      <div class="hero-row">
+        <div class="rating-line">
+          <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+            <span class="bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="fg" aria-hidden="true">
+              <span class="row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+            </span>
+          </span>
+          <strong>4,8</strong>
+          <span class="cnt">8 Bewertungen bei Google</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-blue" href="tel:+498106997462">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span>Anrufen<span class="xnum">: 08106 997462</span></span>
+          </a>
+          <a class="btn btn-line" href="mailto:martin-kugelmann@t-online.de">E-Mail schreiben</a>
+        </div>
+        <p class="hero-addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span><b>Heinrich-Marschner-Straße 53</b> · 85591 Vaterstetten</span>
+        </p>
+      </div>
+    </div>
+    <div class="hero-stage">
+      <div class="shot">
+        <div class="ph">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1300&auto=format&fit=crop" alt="Helles Badezimmer mit Glasdusche, Waschbecken und Handtuch" fetchpriority="high">
+        </div>
+      </div>
+      <a class="sos" href="tel:+498106997462">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        </span>
+        <span>
+          <b>Im Notfall anrufen</b>
+          <span>08106 997462 – schildern Sie kurz, was los ist.</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Info-Leiste: Öffnungszeiten auf Anfrage -->
+<div class="band">
+  <div class="band-in">
+    <div class="band-l">
+      <span class="band-ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.1 2"/></svg>
+      </span>
+      <span>
+        <b>Öffnungszeiten auf Anfrage</b>
+        <span>Die genauen Zeiten erfahren Sie telefonisch – rufen Sie einfach an.</span>
+      </span>
+    </div>
+    <a class="btn btn-white" href="tel:+498106997462">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08106 997462 anrufen
+    </a>
+  </div>
+</div>
+
+<!-- Leistungen -->
+<section class="sec offer" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="chip"><i aria-hidden="true"></i>Leistungen</span>
+      <h2 class="h2">Vier Bereiche, <span>ein Ansprechpartner.</span></h2>
+      <p class="lead">Heizung, Sanitär, Reparaturen und Wartung – für Haus und Wohnung in Vaterstetten.</p>
+    </div>
+    <div class="tiles">
+      <article class="tile reveal">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.2 4 6 6.6 6 10.6a6 6 0 0 1-12 0C6 9.6 8.8 7 12 3z"/><path d="M12 12.2c1.3 1.4 2 2.4 2 3.6a2 2 0 0 1-4 0c0-1.2.7-2.2 2-3.6z"/></svg>
+        </span>
+        <div>
+          <h3>Heizung</h3>
+          <p>Wenn die Heizung streikt oder eine Anlage erneuert werden soll – wir sehen es uns an.</p>
+        </div>
+      </article>
+      <article class="tile reveal" style="--d:.07s">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4c3.3 4.2 5.6 7.2 5.6 10.5a5.6 5.6 0 0 1-11.2 0C6.4 10.6 8.7 7.6 12 3.4z"/><path d="M9.4 14.4a2.8 2.8 0 0 0 2.6 2.8"/></svg>
+        </span>
+        <div>
+          <h3>Sanitär</h3>
+          <p>Sanitär rund ums Wasser – von der Armatur bis zum Abfluss.</p>
+        </div>
+      </article>
+      <article class="tile reveal" style="--d:.14s">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.8 6.6a4.4 4.4 0 0 0-5.9 5.5l-5 5a1.9 1.9 0 0 0 2.7 2.7l5-5a4.4 4.4 0 0 0 5.5-5.9l-2.6 2.6-2.4-.5-.5-2.4z"/></svg>
+        </span>
+        <div>
+          <h3>Reparaturen</h3>
+          <p>Kleine und große Reparaturen rund um Haus und Technik.</p>
+        </div>
+      </article>
+      <article class="tile reveal" style="--d:.21s">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.5h8a1.6 1.6 0 0 1 1.6 1.6V20a1 1 0 0 1-1 1H7.4a1 1 0 0 1-1-1V6.1A1.6 1.6 0 0 1 8 4.5z"/><path d="M9.4 3h5.2v3H9.4z"/><path d="M9.2 12.4l2 2 3.6-3.8"/><path d="M9.4 17.6h5.2"/></svg>
+        </span>
+        <div>
+          <h3>Wartung</h3>
+          <p>Regelmäßige Wartung hält Ihre Anlage zuverlässig.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Persönlich -->
+<section class="sec about" id="ueber">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <div class="about-big">
+        <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?q=80&w=1300&auto=format&fit=crop" alt="Rohrleitungen und Ventile an einer Ziegelwand" loading="lazy">
+      </div>
+      <div class="about-small">
+        <img src="https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?q=80&w=600&auto=format&fit=crop" alt="Schwarweiß-Aufnahme eines Wasserhahns mit fallendem Tropfen" loading="lazy">
+      </div>
+    </div>
+    <div class="about-copy reveal" style="--d:.1s">
+      <span class="chip"><i aria-hidden="true"></i>Persönlich</span>
+      <h2 class="h2">Ein Anruf, ein Termin – <span>und die Sache läuft.</span></h2>
+      <p>Martin Kugelmann ist Ihr Installateur und Heizungsbetrieb in Vaterstetten. Ob Heizung, Sanitär, eine Reparatur oder die nächste Wartung: Schildern Sie kurz, worum es geht – Sie erfahren direkt, was zu tun ist.</p>
+      <div class="about-sign">
+        <span class="av" aria-hidden="true">MK</span>
+        <span>
+          <b>Martin Kugelmann</b>
+          <span>Installateur &amp; Heizung · Heinrich-Marschner-Straße 53</span>
+        </span>
+      </div>
+      <a class="btn btn-blue" href="tel:+498106997462">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Jetzt anrufen
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertung -->
+<section class="sec rate" id="bewertung">
+  <div class="wrap">
+    <div class="rev reveal">
+      <div class="rev-left">
+        <div class="rev-num">4,8</div>
+        <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <span class="cnt">8 Bewertungen bei Google</span>
+      </div>
+      <div class="rev-right">
+        <span class="chip"><i aria-hidden="true"></i>Google Bewertungen</span>
+        <h3>4,8 aus 8 Bewertungen – darüber freuen wir uns.</h3>
+        <p>Danke an alle Kundinnen und Kunden, die sich die Zeit für eine Bewertung genommen haben.</p>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Martin%20Kugelmann%2C%20Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten" target="_blank" rel="noopener">Bei Google ansehen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section class="sec contact" id="kontakt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="chip"><i aria-hidden="true"></i>Kontakt</span>
+      <h2 class="h2">So erreichen <span>Sie uns.</span></h2>
+      <p class="lead">Rufen Sie an oder schreiben Sie eine E-Mail – der schnellste Weg ist das Telefon.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card reveal">
+        <span class="chip"><i aria-hidden="true"></i>Martin Kugelmann</span>
+        <p class="c-addr">Heinrich-Marschner-Straße 53<br>85591 Vaterstetten</p>
+        <a class="c-phone" href="tel:+498106997462">08106 997462</a><br>
+        <a class="c-mail" href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a>
+        <div class="c-actions">
+          <a class="btn btn-blue" href="tel:+498106997462">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+      <div class="hours-panel reveal" style="--d:.08s">
+        <span class="chip on-blue"><i aria-hidden="true"></i>Zeiten</span>
+        <h3>Öffnungszeiten auf Anfrage</h3>
+        <p>Feste Zeiten nennen wir Ihnen gern am Telefon. Rufen Sie an – wir stimmen einen Termin mit Ihnen ab.</p>
+        <a class="sos" href="tel:+498106997462">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          </span>
+          <span>
+            <b>Im Notfall anrufen</b>
+            <span>08106 997462 – schildern Sie kurz, was los ist.</span>
+          </span>
+        </a>
+        <p class="hint">Ein Anruf ist der direkte Weg zu uns – ob es schnell gehen muss oder Sie einfach eine Frage haben.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap">
+    <div class="closing-in">
+      <span class="chip on-blue reveal"><i aria-hidden="true"></i>Martin Kugelmann · Installateur &amp; Heizung</span>
+      <h2 class="reveal" style="--d:.05s">Ihr Anruf ist <span>der erste Schritt.</span></h2>
+      <p class="reveal" style="--d:.1s">Öffnungszeiten auf Anfrage – die genauen Zeiten erfahren Sie telefonisch. Wir freuen uns auf Ihren Anruf.</p>
+      <a class="closing-phone reveal" style="--d:.15s" href="tel:+498106997462">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        08106 997462
+      </a>
+      <span class="closing-meta reveal" style="--d:.2s">Heinrich-Marschner-Straße 53 · 85591 Vaterstetten</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c3.6 4.6 6 7.6 6 11.2a6 6 0 0 1-12 0C6 10.6 8.4 7.6 12 3z"/></svg>
+        Martin Kugelmann · Installateur &amp; Heizung
+      </div>
+      <div class="foot-meta">
+        <span>Heinrich-Marschner-Straße 53, 85591 Vaterstetten</span>
+        <a href="tel:+498106997462">08106 997462</a>
+        <a href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Leiste (mobil) -->
+<a class="callbar" href="tel:+498106997462" aria-label="Martin Kugelmann anrufen: 08106 997462">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Anrufen · 08106 997462</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Kopf: Schatten nach dem Scrollen ---------- */
+  var head = document.getElementById('siteHead');
+  function onScroll(){ head.classList.toggle('scrolled', window.scrollY > 10); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive: true});
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InBalance Massagen – Wellnessmassage, Hot Stone und Entspannung in Putzbrunn</title>
+<meta name="description" content="InBalance Massagen in Putzbrunn: Wellnessmassage, Hot Stone und Entspannung. Ottobrunner Str. 24, 85640 Putzbrunn.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%234a6150'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23f3ede1' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23f3ede1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --linen:#f3ede1;
+  --linen-2:#ece4d5;
+  --sand:#e8e0d0;
+  --card:#faf6ee;
+  --sage:#93a892;
+  --sage-2:#7d957e;
+  --sage-soft:#dde6da;
+  --sage-deep:#4a6150;
+  --sage-foot:#33463a;
+  --ink:#333d35;
+  --muted:#6c756a;
+  --ochre:#c09a55;
+  --ease:cubic-bezier(.25,.7,.2,1);
+  --pad:clamp(18px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Figtree','Segoe UI',Arial,sans-serif;font-weight:400;font-size:1rem;line-height:1.75;
+  color:var(--ink);background:var(--linen);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--sage-deep);color:var(--linen)}
+
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.serif{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400}
+
+/* ---------- Typo ---------- */
+.over{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.68rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--sage-deep);
+}
+.over::before{content:"";width:26px;height:1px;background:currentColor;flex:none}
+.over.center::after{content:"";width:26px;height:1px;background:currentColor;flex:none}
+.over.light{color:#c9d5c2}
+.h2{
+  font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400;
+  font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.02;letter-spacing:-.005em;
+  margin-top:14px;text-wrap:balance;
+}
+.h2 em{font-style:italic;color:var(--sage-deep)}
+.lead{margin-top:14px;color:var(--muted);font-size:1.04rem;line-height:1.8;max-width:46ch}
+.sec{padding:clamp(64px,7.8vw,116px) 0;position:relative}
+.sec-head{text-align:center;max-width:740px;margin:0 auto}
+.sec-head .lead{margin-left:auto;margin-right:auto}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 28px;border-radius:999px;
+  font-family:'Figtree',sans-serif;font-size:.84rem;font-weight:600;letter-spacing:.03em;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-sage{background:var(--sage-deep);color:var(--linen);border:1.5px solid var(--sage-deep);box-shadow:0 8px 20px rgba(52,70,58,.2)}
+.btn-sage:hover{background:#3e5344;transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid rgba(51,61,53,.4)}
+.btn-line:hover{background:rgba(74,97,80,.08);border-color:var(--sage-deep);transform:translateY(-2px)}
+.btn-cream{background:var(--linen);color:var(--sage-deep);border:1.5px solid var(--linen)}
+.btn-cream:hover{background:#fff;transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  transition:background .35s,box-shadow .35s,-webkit-backdrop-filter .35s,backdrop-filter .35s;
+}
+.nav.scrolled{
+  background:rgba(250,246,238,.86);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 rgba(51,61,53,.1),0 10px 30px rgba(52,70,58,.07);
+}
+.nav-in{max-width:1240px;margin:0 auto;padding:0 var(--pad);height:82px;display:flex;align-items:center;gap:clamp(10px,2.4vw,34px)}
+.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;white-space:nowrap;line-height:1}
+.brand .mark{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--sage-deep);display:grid;place-items:center;flex:none}
+.brand .mark i{width:9px;height:9px;border-radius:50%;background:var(--sage-deep);display:block}
+.brand b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:1.6rem;color:var(--ink);letter-spacing:.005em}
+.brand small{font-size:.6rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-left:2px}
+.nav-links{display:flex;gap:clamp(12px,2.2vw,30px)}
+.nav-links a{position:relative;padding:6px 0;font-size:.86rem;font-weight:500;color:var(--ink);opacity:.78;transition:opacity .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:1px;height:1px;background:var(--sage-deep);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{opacity:1}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;
+  background:var(--sage-deep);color:var(--linen);
+  font-size:.84rem;font-weight:600;letter-spacing:.02em;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-call:hover{background:#3e5344;transform:translateY(-1px)}
+.nav-call svg{width:14px;height:14px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100vh;min-height:100svh;
+  display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center;
+  gap:clamp(10px,2vw,30px);padding:118px 0 46px;overflow:hidden;
+  background:
+    radial-gradient(60% 70% at 82% 46%,rgba(147,168,146,.24) 0%,rgba(147,168,146,0) 70%),
+    radial-gradient(46% 52% at 8% 96%,rgba(232,224,208,.9) 0%,rgba(232,224,208,0) 70%),
+    var(--linen);
+}
+.hero-copy{
+  display:flex;flex-direction:column;align-items:flex-start;
+  padding-left:max(var(--pad),calc((100vw - 1240px)/2 + var(--pad)));
+  padding-right:8px;
+}
+.hero-title{
+  font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-weight:400;
+  font-size:clamp(3.3rem,8.4vw,8.2rem);line-height:.95;letter-spacing:-.015em;color:var(--ink);
+  margin-top:20px;animation:rise 1s var(--ease) .1s both;
+}
+.hero-title em{font-style:italic;color:var(--sage-deep)}
+.hero-slogan{
+  font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;
+  font-size:clamp(1.5rem,2.5vw,2.25rem);line-height:1.2;color:var(--sage-deep);
+  margin-top:12px;animation:rise 1s var(--ease) .24s both;
+}
+.hero-sub{
+  margin-top:16px;max-width:40ch;font-size:1.04rem;line-height:1.75;color:var(--muted);font-weight:400;
+  animation:rise 1s var(--ease) .34s both;
+}
+.hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:26px;animation:rise 1s var(--ease) .46s both}
+.rating-line{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.rating-line strong{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:1.9rem;line-height:1;color:var(--ink)}
+.rating-line .cnt{font-size:.9rem;font-weight:500;color:var(--muted)}
+.stars{--pct:100%;position:relative;display:inline-flex;font-size:17px;line-height:0;color:var(--ochre)}
+.stars .bg{display:flex;gap:.16em;color:rgba(51,61,53,.16)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+.link-quiet{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;
+  font-size:.9rem;font-weight:600;color:var(--ink);
+  border-bottom:1.5px solid rgba(51,61,53,.35);padding:0 2px 3px;
+  transition:border-color .25s,color .25s;
+}
+.link-quiet:hover{border-color:var(--sage-deep);color:var(--sage-deep)}
+.hero-addr{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:500;color:var(--muted)}
+.hero-addr svg{width:15px;height:15px;flex:none;color:var(--sage-deep)}
+.hero-addr b{color:var(--ink);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+.hero-stage{position:relative;display:grid;place-items:center;padding:10px clamp(14px,3vw,40px) 10px clamp(4px,1.6vw,20px)}
+.stage{position:relative;width:min(100%,500px);aspect-ratio:1;animation:rise 1.2s var(--ease) .2s both}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(74,97,80,.32);pointer-events:none}
+.ring.r1{inset:-6%}
+.ring.r2{inset:2%}
+.ring.r3{inset:-15%;border-color:rgba(74,97,80,.18)}
+@media (prefers-reduced-motion:no-preference){
+  .ring{animation:breathe 7s ease-in-out infinite alternate}
+  .ring.r2{animation-delay:1.2s}
+  .ring.r3{animation-delay:2.2s}
+}
+@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+.stage .pic{
+  position:absolute;inset:11%;border-radius:50%;overflow:hidden;background:#cfd6c8;
+  box-shadow:0 30px 60px rgba(52,70,58,.2);
+}
+.stage .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 32%;transform:scale(1.06);animation:heroZoom 2.6s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.stage-tag{
+  position:absolute;left:-4%;bottom:11%;z-index:3;padding:11px 20px;border-radius:999px;
+  background:var(--card);color:var(--sage-deep);box-shadow:0 12px 26px rgba(52,70,58,.16);
+  font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:1.18rem;line-height:1.2;white-space:nowrap;
+  animation:rise 1s var(--ease) .75s both;
+}
+
+/* ---------- Ablauf ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3.2vw,46px);margin-top:clamp(40px,5vw,64px);align-items:start}
+.step{padding-top:22px;border-top:1px solid rgba(51,61,53,.22);position:relative}
+.step:nth-child(2){margin-top:38px}
+.step:nth-child(3){margin-top:76px}
+.step .num{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:2.1rem;line-height:1;color:var(--sage-2)}
+.step h3{font-size:1.14rem;font-weight:600;letter-spacing:.01em;margin-top:16px}
+.step p{margin-top:8px;color:var(--muted);font-size:.97rem;line-height:1.8;max-width:34ch}
+
+/* ---------- Banner ---------- */
+.banner-wrap{padding-bottom:clamp(10px,2vw,24px)}
+.banner{position:relative;border-radius:38px;overflow:hidden;aspect-ratio:21/8.4;background:#d9d2c2;box-shadow:0 24px 50px rgba(52,70,58,.14)}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.banner .chip{
+  position:absolute;left:clamp(14px,2.4vw,30px);bottom:clamp(14px,2.4vw,30px);
+  display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;
+  background:rgba(250,246,238,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);
+}
+.banner .chip i{width:7px;height:7px;border-radius:50%;background:var(--sage-2);display:block}
+
+/* ---------- Leistungen ---------- */
+.offer{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);margin-top:clamp(38px,4.6vw,58px);align-items:stretch}
+.card{
+  display:flex;flex-direction:column;background:var(--card);border-radius:32px;padding:clamp(20px,2.2vw,30px);
+  border:1px solid rgba(51,61,53,.06);box-shadow:0 14px 34px rgba(52,70,58,.07);
+  transition:transform .45s var(--ease),box-shadow .45s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 44px rgba(52,70,58,.12)}
+.card .photo{border-radius:22px;overflow:hidden;aspect-ratio:16/10.5;margin-bottom:22px;background:#d9d2c2}
+.card .photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.card:hover .photo img{transform:scale(1.035)}
+.card .ico{width:54px;height:54px;border-radius:50%;background:var(--sage-soft);color:var(--sage-deep);display:grid;place-items:center;flex:none}
+.card .ico svg{width:28px;height:28px}
+.card h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(1.9rem,2.6vw,2.5rem);line-height:1.05;margin-top:20px}
+.card p{margin-top:10px;color:var(--muted);font-size:.98rem;line-height:1.8;max-width:34ch}
+.offer-note{margin-top:26px;text-align:center;font-size:.88rem;color:var(--muted)}
+.offer-note a{color:var(--sage-deep);font-weight:600;border-bottom:1px solid rgba(74,97,80,.4);transition:border-color .25s}
+.offer-note a:hover{border-color:var(--sage-deep)}
+
+/* ---------- Bewertung ---------- */
+.rev-card{
+  display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:0;
+  background:var(--sage-soft);border-radius:38px;overflow:hidden;
+}
+.rev-photo{position:relative;min-height:100%}
+.rev-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rev-body{padding:clamp(24px,3.6vw,46px) clamp(22px,4vw,58px);display:flex;flex-direction:column;align-items:flex-start}
+.rev-top{display:flex;align-items:flex-end;flex-wrap:wrap;gap:8px 18px}
+.rev-num{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(4.6rem,8.6vw,7.4rem);line-height:.82;color:var(--sage-deep)}
+.rev-stars{display:flex;flex-direction:column;gap:6px;padding-bottom:6px}
+.rev-stars .stars{font-size:22px;color:#b38a45}
+.rev-stars .cnt{font-size:.92rem;font-weight:500;color:var(--ink)}
+.rev-text{margin-top:18px;font-size:1.05rem;line-height:1.8;color:var(--ink);max-width:44ch}
+.rev-card .btn{margin-top:22px}
+
+/* ---------- Besuch ---------- */
+.visit{background:var(--linen)}
+.visit-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px 30px}
+.visit-head .h2{max-width:15em}
+.status{
+  display:inline-flex;align-items:center;gap:9px;padding:11px 19px;border-radius:999px;
+  font-size:.88rem;font-weight:500;line-height:1.35;
+  background:var(--card);border:1px solid rgba(51,61,53,.14);color:var(--ink);
+  box-shadow:0 8px 20px rgba(52,70,58,.07);
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--sage-2);flex:none;transition:background .3s}
+.status.is-open{background:var(--sage-deep);border-color:var(--sage-deep);color:var(--linen)}
+.status.is-open .dot{background:#cfe0c6;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(207,224,198,.5)}50%{box-shadow:0 0 0 6px rgba(207,224,198,0)}}
+
+.week-card{
+  margin-top:clamp(26px,3.2vw,40px);background:var(--card);border-radius:36px;
+  padding:clamp(16px,2.4vw,30px) clamp(12px,2.2vw,26px);border:1px solid rgba(51,61,53,.07);
+  box-shadow:0 16px 40px rgba(52,70,58,.08);
+}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(4px,1vw,14px)}
+.day{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:18px 6px 16px;border-radius:24px;min-width:0;
+  transition:background .35s;
+}
+.dl{display:flex;flex-direction:column;align-items:center;gap:7px}
+.dname{font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.hbadge{
+  display:none;padding:2px 10px;border-radius:999px;background:var(--sage-deep);color:var(--linen);
+  font-size:.58rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1.8;
+}
+.day.today .hbadge{display:inline-block}
+.track{
+  position:relative;width:12px;height:118px;border-radius:999px;
+  background:rgba(74,97,80,.13);margin:16px 0 14px;flex:none;
+}
+.fill{position:absolute;left:0;right:0;top:var(--sy,0%);height:calc(var(--ey,0%) - var(--sy,0%));border-radius:999px;background:var(--sage-2);transition:background .35s}
+.nowline{display:none;position:absolute;left:50%;width:30px;height:2px;margin-left:-15px;top:var(--ny,0%);background:var(--ink);border-radius:2px;z-index:2;transition:top .5s var(--ease)}
+.nowline::after{content:"";position:absolute;right:-5px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.day.today.has-now .nowline{display:block}
+.dtime{font-size:.88rem;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.4}
+.day.closed .dtime{color:var(--muted);font-style:italic;font-weight:400}
+.day.today{background:var(--sage-soft)}
+.day.today .dname{color:var(--sage-deep)}
+.day.today .fill{background:var(--sage-deep)}
+.week-foot{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;padding:16px clamp(6px,1vw,12px) 4px;border-top:1px solid rgba(51,61,53,.1)}
+.week-foot li{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;color:var(--muted)}
+.week-foot .lg-bar{width:24px;height:8px;border-radius:999px;background:var(--sage-2);flex:none}
+.week-foot .lg-now{width:22px;height:2px;background:var(--ink);border-radius:2px;position:relative;flex:none}
+.week-foot .lg-now::after{content:"";position:absolute;right:-4px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+
+.visit-cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,64px);margin-top:clamp(34px,4.2vw,58px);align-items:start}
+.c-addr{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1.2;margin-top:12px}
+.c-phone{display:inline-block;margin-top:14px;font-family:'Instrument Serif',Georgia,serif;font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;color:var(--sage-deep);border-bottom:1.5px solid rgba(74,97,80,.4);padding-bottom:3px;transition:border-color .25s}
+.c-phone:hover{border-color:var(--sage-deep)}
+.c-mail{display:inline-block;margin-top:14px;font-size:.98rem;font-weight:500;color:var(--ink);border-bottom:1px solid rgba(51,61,53,.3);transition:border-color .25s;overflow-wrap:anywhere}
+.c-mail:hover{border-color:var(--sage-deep)}
+.c-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.notes{background:var(--card);border-radius:30px;padding:clamp(20px,2.6vw,32px);border:1px solid rgba(51,61,53,.07);box-shadow:0 12px 30px rgba(52,70,58,.06)}
+.note{display:flex;gap:16px;align-items:flex-start}
+.note + .note{margin-top:20px;padding-top:20px;border-top:1px solid rgba(51,61,53,.1)}
+.note .ico{width:44px;height:44px;border-radius:50%;background:var(--sage-soft);color:var(--sage-deep);display:grid;place-items:center;flex:none}
+.note .ico svg{width:22px;height:22px}
+.note h4{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:1.45rem;line-height:1.15}
+.note p{margin-top:4px;font-size:.93rem;line-height:1.75;color:var(--muted)}
+
+/* ---------- Abschluss ---------- */
+.closing{background:var(--sage-deep);color:var(--linen);text-align:center;padding:clamp(64px,8vw,116px) 0;position:relative;overflow:hidden}
+.closing::before,.closing::after{content:"";position:absolute;top:50%;width:min(38vw,460px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(243,237,225,.14);transform:translateY(-50%)}
+.closing::before{left:calc(min(38vw,460px) * -0.55)}
+.closing::after{right:calc(min(38vw,460px) * -0.55)}
+.closing-in{position:relative;max-width:740px;margin:0 auto}
+.closing h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(2.5rem,6vw,5rem);line-height:1.02;margin-top:16px;color:var(--linen)}
+.closing h2 em{font-style:italic;color:#cdd9c4}
+.closing p{margin:14px auto 0;max-width:42ch;color:#cfdac7;font-size:1.02rem;line-height:1.8}
+.closing-phone{
+  display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:11px 30px 13px;border-radius:999px;
+  background:var(--linen);color:var(--sage-deep);font-family:'Instrument Serif',Georgia,serif;font-size:clamp(1.5rem,2.9vw,2.1rem);line-height:1.2;
+  transition:background .25s,transform .25s var(--ease);
+}
+.closing-phone:hover{background:#fff;transform:translateY(-2px)}
+.closing-phone svg{width:clamp(20px,2.3vw,26px);height:clamp(20px,2.3vw,26px);flex:none}
+.closing-meta{display:block;margin-top:20px;font-size:.74rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#b9c8b2}
+
+/* ---------- Footer ---------- */
+footer{background:var(--sage-foot);color:#b7c4b0;padding:clamp(30px,4vw,44px) 0}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.foot-brand{display:inline-flex;align-items:center;gap:9px;font-family:'Instrument Serif',Georgia,serif;font-size:1.5rem;color:var(--linen);line-height:1}
+.foot-brand i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--linen);display:block}
+.foot-meta{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:.84rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--linen)}
+.disclaimer{margin-top:20px;padding-top:16px;border-top:1px solid rgba(243,237,225,.14);font-size:.78rem;line-height:1.7;color:#95a591;max-width:760px}
+
+/* ---------- Sticky-Leiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .cards{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}
+  .card p{max-width:44ch}
+  .rev-card{grid-template-columns:1fr}
+  .rev-photo{aspect-ratio:16/8.5;min-height:0}
+  .visit-cols{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:80px}
+  .nav-in{height:64px}
+  .nav-links{display:none}
+  .brand b{font-size:1.42rem}
+  .nav-call{min-height:44px;padding:0 16px;font-size:.8rem}
+  .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:88px 0 8px;gap:0}
+  .hero-copy{padding:0 20px}
+  .hero-title{margin-top:14px;font-size:clamp(3.2rem,15vw,5.6rem)}
+  .hero-slogan{margin-top:8px;font-size:clamp(1.45rem,4.6vw,2rem)}
+  .hero-sub{margin-top:12px;font-size:1rem;line-height:1.65;max-width:36ch}
+  .hero-row{margin-top:16px;gap:13px}
+  .hero-stage{padding:18px 20px 30px}
+  .stage{width:min(74%,330px)}
+  .stage-tag{left:2%;bottom:6%;font-size:1rem;padding:9px 16px}
+  .steps{grid-template-columns:1fr;gap:26px;max-width:560px;margin-left:auto;margin-right:90px}
+  .step:nth-child(2),.step:nth-child(3){margin-top:0}
+  .banner{border-radius:28px;aspect-ratio:4/2.7}
+  .week{grid-template-columns:1fr;gap:8px}
+  .day{
+    display:grid;grid-template-columns:1fr auto;row-gap:10px;align-items:center;text-align:left;
+    padding:13px 14px 14px;border-radius:18px;
+  }
+  .dl{grid-column:1;grid-row:1;flex-direction:row;align-items:center;gap:9px}
+  .dtime{grid-column:2;grid-row:1;text-align:right;font-size:.86rem}
+  .track{grid-column:1 / -1;grid-row:2;width:100%;height:9px;margin:0}
+  .fill{top:0;bottom:0;left:var(--sy,0%);width:calc(var(--ey,0%) - var(--sy,0%));height:auto;right:auto}
+  .nowline{left:var(--ny,0%);top:50%;width:2px;height:22px;margin:-11px 0 0 0}
+  .nowline::after{right:auto;left:-3px;top:50%;margin-top:-4px}
+  .week-foot{padding:14px 4px 2px}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(58px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--sage-deep);color:var(--linen);border-radius:20px 20px 0 0;
+    font-size:.82rem;font-weight:600;letter-spacing:.04em;
+    box-shadow:0 -12px 28px rgba(35,50,40,.3);
+    transition:background .22s;
+  }
+  .callbar:active{background:#3e5344}
+  .callbar svg{width:16px;height:16px;flex:none}
+  .callbar span{white-space:nowrap}
+}
+@media (max-width:640px){
+  .brand small{display:none}
+  .brand b{font-size:1.36rem}
+  .hero-copy{padding:0 18px}
+  .hero-title{font-size:clamp(3.1rem,15.5vw,5rem)}
+  .hero-cta{width:100%;gap:10px}
+  .hero-cta .btn{flex:1 1 0;min-width:0;padding:0 10px}
+  .steps{margin-right:0}
+  .banner{border-radius:24px;aspect-ratio:4/3}
+  .rev-body{padding:26px 22px 30px}
+  .closing-meta{letter-spacing:.08em;line-height:1.7}
+}
+@media (max-width:380px){
+  .nav-in{height:60px;padding:0 14px;gap:8px}
+  .brand{gap:8px}
+  .brand .mark{width:22px;height:22px}
+  .brand .mark i{width:7px;height:7px}
+  .brand b{font-size:1.18rem}
+  .nav-call{min-height:40px;padding:0 12px;font-size:.74rem;gap:6px}
+  .nav-call svg{width:12px;height:12px}
+  .hero{padding-top:82px}
+  .hero-copy{padding:0 16px}
+  .over{font-size:.58rem;letter-spacing:.22em;gap:8px}
+  .over::before,.over.center::after{width:18px}
+  .hero-title{font-size:16vw;margin-top:11px}
+  .hero-slogan{font-size:1.36rem;margin-top:6px}
+  .hero-sub{font-size:.94rem;margin-top:10px;line-height:1.55;max-width:31ch}
+  .hero-row{margin-top:12px;gap:11px}
+  .rating-line{gap:4px 8px}
+  .rating-line strong{font-size:1.6rem}
+  .rating-line .cnt{font-size:.76rem}
+  .stars{font-size:14px}
+  .btn{min-height:46px;padding:0 14px;font-size:.78rem}
+  .link-quiet{font-size:.82rem;min-height:40px}
+  .hero-addr{font-size:.76rem;gap:6px}
+  .hero-addr svg{width:13px;height:13px}
+  .hero-stage{padding:14px 10px 26px}
+  .stage{width:min(84%,300px)}
+  .stage-tag{font-size:.9rem;padding:8px 14px;left:2%;bottom:3%}
+  .h2{font-size:2rem}
+  .step .num{font-size:1.8rem}
+  .step h3{font-size:1.06rem}
+  .step p{font-size:.92rem}
+  .banner .chip{font-size:.56rem;letter-spacing:.14em;padding:7px 12px;gap:6px}
+  .card{padding:18px 16px 22px;border-radius:26px}
+  .card h3{font-size:1.8rem;margin-top:16px}
+  .card p{font-size:.93rem}
+  .rev-card{border-radius:28px}
+  .rev-num{font-size:4.4rem}
+  .rev-stars .stars{font-size:18px}
+  .rev-text{font-size:.96rem}
+  .week-card{border-radius:26px;padding:12px 10px}
+  .day{padding:11px 10px 12px}
+  .dname{font-size:.6rem;letter-spacing:.13em}
+  .hbadge{font-size:.5rem;padding:2px 7px;letter-spacing:.1em}
+  .dtime{font-size:.78rem}
+  .week-foot li{font-size:.72rem;gap:7px}
+  .status{font-size:.74rem;padding:9px 13px;gap:8px;width:100%;justify-content:flex-start}
+  .c-addr{font-size:1.55rem}
+  .c-phone{font-size:1.75rem}
+  .c-actions .btn{flex:1 1 0;min-width:0;padding:0 8px}
+  .notes{padding:18px 15px;border-radius:24px}
+  .note{gap:12px}
+  .note .ico{width:38px;height:38px}
+  .note h4{font-size:1.28rem}
+  .note p{font-size:.86rem}
+  .closing-phone{font-size:1.42rem;padding:10px 22px 12px;gap:9px}
+  .closing-meta{font-size:.62rem}
+  .callbar{font-size:.76rem;letter-spacing:.02em;height:calc(54px + env(safe-area-inset-bottom))}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .stage .pic img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#start" aria-label="InBalance Massagen – zum Seitenanfang">
+      <span class="mark" aria-hidden="true"><i></i></span>
+      <b>InBalance</b><small>Massagen</small>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#ablauf">Ablauf</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#bewertung">Bewertung</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="nav-call" href="tel:+49896011185">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      089 6011185
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <div class="hero-copy">
+    <span class="over">Massagepraxis · Putzbrunn</span>
+    <h1 class="hero-title">In<em>Balance</em></h1>
+    <p class="hero-slogan">Ankommen. Ausatmen. Loslassen.</p>
+    <p class="hero-sub">Wellnessmassage, Hot Stone und Entspannung – ein ruhiger Ort für eine Pause vom Alltag.</p>
+    <div class="hero-row">
+      <div class="rating-line">
+        <span class="stars" style="--pct:100%" role="img" aria-label="5,0 von 5 Sternen bei Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <strong>5,0</strong>
+        <span class="cnt">30 Bewertungen bei Google</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-sage" href="tel:+49896011185">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          Anrufen
+        </a>
+        <a class="link-quiet" href="mailto:josy.scarlet.adler@gmail.com">
+          E-Mail schreiben
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <p class="hero-addr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span><b>Ottobrunner Str. 24</b> · 85640 Putzbrunn</span>
+      </p>
+    </div>
+  </div>
+  <div class="hero-stage">
+    <div class="stage">
+      <span class="ring r3" aria-hidden="true"></span>
+      <span class="ring r1" aria-hidden="true"></span>
+      <span class="ring r2" aria-hidden="true"></span>
+      <div class="pic">
+        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1000&auto=format&fit=crop" alt="Hände einer Masseurin liegen sanft auf dem Rücken einer Person" fetchpriority="high">
+      </div>
+      <span class="stage-tag">Eine Pause nur für Sie.</span>
+    </div>
+  </div>
+</section>
+
+<!-- Ablauf -->
+<section class="sec" id="ablauf">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="over center">Ablauf</span>
+      <h2 class="h2">Drei Schritte zu <em>mehr Ruhe.</em></h2>
+    </div>
+    <div class="steps">
+      <article class="step reveal">
+        <div class="num" aria-hidden="true">01</div>
+        <h3>Termin ausmachen</h3>
+        <p>Rufen Sie an oder schreiben Sie uns eine E-Mail. Wir finden einen Zeitpunkt, der in Ihren Tag passt.</p>
+      </article>
+      <article class="step reveal" style="--d:.08s">
+        <div class="num" aria-hidden="true">02</div>
+        <h3>Ankommen</h3>
+        <p>Vor Ort nehmen wir uns kurz Zeit für Sie und Ihre Wünsche.</p>
+      </article>
+      <article class="step reveal" style="--d:.16s">
+        <div class="num" aria-hidden="true">03</div>
+        <h3>Loslassen</h3>
+        <p>Sie lehnen sich zurück – und wir kümmern uns um den Rest.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Banner -->
+<div class="banner-wrap">
+  <div class="wrap">
+    <div class="banner reveal">
+      <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?q=80&w=1800&auto=format&fit=crop" alt="Ruhiger Wellnessraum mit Badewanne, Palme und warmen Beige-Tönen" loading="lazy">
+      <span class="chip"><i aria-hidden="true"></i>Massagepraxis in Putzbrunn</span>
+    </div>
+  </div>
+</div>
+
+<!-- Leistungen -->
+<section class="sec offer" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="over center">Leistungen</span>
+      <h2 class="h2">Drei Wege <em>zur Ruhe.</em></h2>
+      <p class="lead">Wellnessmassage, Hot Stone und Entspannung – abgestimmt auf das, was Sie gerade brauchen.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5c1.7 2.1 2.7 3.9 2.7 5.7 0 2-1.2 3.4-2.7 3.4s-2.7-1.4-2.7-3.4c0-1.8 1-3.6 2.7-5.7z"/><path d="M5.2 11.3c2.1.2 3.9 1.2 5 2.8"/><path d="M18.8 11.3c-2.1.2-3.9 1.2-5 2.8"/><path d="M4 16.3c2.4 1.6 5.1 2.4 8 2.4s5.6-.8 8-2.4"/></svg>
+        </span>
+        <h3>Wellnessmassage</h3>
+        <p>Sanfte, warme Griffe lösen Verspannungen und beruhigen Körper und Geist.</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="photo">
+          <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=900&auto=format&fit=crop" alt="Warme Massagesteine liegen auf dem Rücken, daneben weiße Orchideen" loading="lazy">
+        </div>
+        <h3>Hot Stone</h3>
+        <p>Warme Steine liegen auf und gleiten über den Rücken – wohltuend und tiefenentspannend.</p>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4c-1.6 2.2 1.6 4.3 0 6.5S8.6 14.7 7 17"/><path d="M12 3.5c-1.6 2.2 1.6 4.3 0 6.5s1.6 4.2 0 6.5"/><path d="M17 4c-1.6 2.2 1.6 4.3 0 6.5s1.6 4.2 0 6.5"/><path d="M5 20h14"/></svg>
+        </span>
+        <h3>Entspannung</h3>
+        <p>Eine Pause nur für Sie: zur Ruhe kommen, durchatmen und den Alltag vergessen.</p>
+      </article>
+    </div>
+    <p class="offer-note reveal">Preise und Behandlungsdauer erfragen Sie bitte telefonisch unter <a href="tel:+49896011185">089 6011185</a>.</p>
+  </div>
+</section>
+
+<!-- Bewertung -->
+<section class="sec" id="bewertung">
+  <div class="wrap">
+    <div class="rev-card reveal">
+      <div class="rev-photo">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1000&auto=format&fit=crop" alt="Gefaltete Handtücher, eine Duftkerze und Blüten in warmem Beige" loading="lazy">
+      </div>
+      <div class="rev-body">
+        <span class="over">Google Bewertungen</span>
+        <div class="rev-top">
+          <div class="rev-num">5,0</div>
+          <div class="rev-stars">
+            <span class="stars" style="--pct:100%" role="img" aria-label="5,0 von 5 Sternen bei Google">
+              <span class="bg" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+              <span class="fg" aria-hidden="true">
+                <span class="row">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                </span>
+              </span>
+            </span>
+            <span class="cnt">30 Bewertungen bei Google</span>
+          </div>
+        </div>
+        <p class="rev-text">Ein Schnitt von 5,0 aus 30 Bewertungen – über dieses Echo freuen wir uns sehr. Danke an alle, die uns weiterempfehlen.</p>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=InBalance%20Massagen%2C%20Ottobrunner%20Str.%2024%2C%2085640%20Putzbrunn" target="_blank" rel="noopener">Bei Google ansehen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="visit-head reveal">
+      <div>
+        <span class="over">Besuch</span>
+        <h2 class="h2">Wann wir <em>für Sie da sind.</em></h2>
+      </div>
+      <div class="status" id="status" role="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="statusText">Mo/Mi/Fr 14–20 Uhr · Di/Do 9:30–20 Uhr · Sa &amp; So geschlossen</span>
+      </div>
+    </div>
+
+    <div class="week-card reveal" style="--d:.06s">
+      <div class="week">
+        <div class="day" data-day="1" data-s="840" data-e="1200">
+          <div class="dl"><span class="dname">Montag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">14 – 20 Uhr</span>
+        </div>
+        <div class="day" data-day="2" data-s="570" data-e="1200">
+          <div class="dl"><span class="dname">Dienstag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">9:30 – 20 Uhr</span>
+        </div>
+        <div class="day" data-day="3" data-s="840" data-e="1200">
+          <div class="dl"><span class="dname">Mittwoch</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">14 – 20 Uhr</span>
+        </div>
+        <div class="day" data-day="4" data-s="570" data-e="1200">
+          <div class="dl"><span class="dname">Donnerstag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">9:30 – 20 Uhr</span>
+        </div>
+        <div class="day" data-day="5" data-s="840" data-e="1200">
+          <div class="dl"><span class="dname">Freitag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">14 – 20 Uhr</span>
+        </div>
+        <div class="day closed" data-day="6">
+          <div class="dl"><span class="dname">Samstag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">geschlossen</span>
+        </div>
+        <div class="day closed" data-day="0">
+          <div class="dl"><span class="dname">Sonntag</span><span class="hbadge">Heute</span></div>
+          <div class="track"><span class="fill"></span><span class="nowline"></span></div>
+          <span class="dtime">geschlossen</span>
+        </div>
+      </div>
+      <ul class="week-foot">
+        <li><span class="lg-bar" aria-hidden="true"></span>Zeiten von 8 bis 20:30 Uhr</li>
+        <li><span class="lg-now" aria-hidden="true"></span>Jetzt – nur am heutigen Tag</li>
+        <li>Alle Angaben in Uhrzeit</li>
+      </ul>
+    </div>
+
+    <div class="visit-cols">
+      <div class="reveal">
+        <span class="over">Kontakt</span>
+        <p class="c-addr">Ottobrunner Str. 24<br>85640 Putzbrunn</p>
+        <a class="c-phone" href="tel:+49896011185">089 6011185</a><br>
+        <a class="c-mail" href="mailto:josy.scarlet.adler@gmail.com">josy.scarlet.adler@gmail.com</a>
+        <div class="c-actions">
+          <a class="btn btn-sage" href="tel:+49896011185">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Ottobrunner%20Str.%2024%2C%2085640%20Putzbrunn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+      <div class="notes reveal" style="--d:.08s">
+        <div class="note">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          </span>
+          <div>
+            <h4>Termin</h4>
+            <p>Bitte vereinbaren Sie Ihren Termin telefonisch oder per E-Mail – wir stimmen die Zeit mit Ihnen ab.</p>
+          </div>
+        </div>
+        <div class="note">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </span>
+          <div>
+            <h4>Absage</h4>
+            <p>Sie schaffen es nicht? Sagen Sie bitte rechtzeitig ab, dann kann jemand anderes den Termin nutzen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap">
+    <div class="closing-in">
+      <span class="over light center reveal">InBalance Massagen</span>
+      <h2 class="reveal" style="--d:.05s">Wir freuen uns <em>auf Sie.</em></h2>
+      <p class="reveal" style="--d:.1s">Gönnen Sie sich eine Pause – rufen Sie an, wir finden einen Termin, der zu Ihrem Tag passt.</p>
+      <a class="closing-phone reveal" style="--d:.15s" href="tel:+49896011185">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        089 6011185
+      </a>
+      <span class="closing-meta reveal" style="--d:.2s">Ottobrunner Str. 24 · 85640 Putzbrunn</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand"><i aria-hidden="true"></i>InBalance Massagen</div>
+      <div class="foot-meta">
+        <span>Ottobrunner Str. 24, 85640 Putzbrunn</span>
+        <a href="tel:+49896011185">089 6011185</a>
+        <a href="mailto:josy.scarlet.adler@gmail.com">josy.scarlet.adler@gmail.com</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Leiste (mobil) -->
+<a class="callbar" href="tel:+49896011185" aria-label="InBalance Massagen anrufen: 089 6011185">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Anrufen · 089 6011185</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Mo/Mi/Fr 14–20, Di/Do 9:30–20, Sa & So geschlossen ---------- */
+  var HOURS = {
+    0: null,
+    1: [14 * 60, 20 * 60],
+    2: [9 * 60 + 30, 20 * 60],
+    3: [14 * 60, 20 * 60],
+    4: [9 * 60 + 30, 20 * 60],
+    5: [14 * 60, 20 * 60],
+    6: null
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+  var AXIS_START = 8 * 60;      /* 8:00 */
+  var AXIS_END = 20 * 60 + 30;  /* 20:30 */
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 8; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var nowPct = Math.max(0, Math.min(100, (mins - AXIS_START) / (AXIS_END - AXIS_START) * 100));
+    var inAxis = mins >= AXIS_START && mins <= AXIS_END;
+
+    var cols = document.querySelectorAll('.day');
+    for(var j = 0; j < cols.length; j++){
+      var col = cols[j];
+      var isToday = Number(col.getAttribute('data-day')) === day;
+      col.classList.toggle('today', isToday);
+      col.style.setProperty('--ny', nowPct.toFixed(2) + '%');
+      col.classList.toggle('has-now', isToday && !!today && inAxis);
+    }
+  }
+
+  function initWeek(){
+    var cols = document.querySelectorAll('.day[data-s]');
+    for(var i = 0; i < cols.length; i++){
+      var s = Number(cols[i].getAttribute('data-s'));
+      var e = Number(cols[i].getAttribute('data-e'));
+      cols[i].style.setProperty('--sy', ((s - AXIS_START) / (AXIS_END - AXIS_START) * 100).toFixed(2) + '%');
+      cols[i].style.setProperty('--ey', ((e - AXIS_START) / (AXIS_END - AXIS_START) * 100).toFixed(2) + '%');
+    }
+  }
+
+  initWeek();
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Navigation: Hintergrund nach dem Scrollen ---------- */
+  var nav = document.getElementById('nav');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 24); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive: true});
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

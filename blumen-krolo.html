@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blumen Krolo – Floristik in Trudering | Schmuckerweg 2, München</title>
+<meta name="description" content="Blumen Krolo in Trudering: Sträuße, Hochzeitsfloristik, Trauerfloristik, Pflanzen und Saisonblumen. Schmuckerweg 2, 81825 München.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231f3a2e'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%23f5f1e6'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f1e6;
+  --paper-2:#ede7d8;
+  --paper-3:#faf8f2;
+  --ink:#1c2a22;
+  --muted:#5c6a5f;
+  --fir:#1f3a2e;
+  --fir-2:#2e5140;
+  --fir-dark:#13241c;
+  --moss:#6f8465;
+  --brass:#a9853a;
+  --line:rgba(28,42,34,.16);
+  --line-2:rgba(28,42,34,.38);
+  --line-l:rgba(245,241,230,.22);
+  --display:'Libre Caslon Display',Georgia,'Times New Roman',serif;
+  --body:'Lora',Georgia,'Times New Roman',serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);font-weight:400;font-size:1rem;line-height:1.72;
+  color:var(--ink);background:var(--paper);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--fir);color:var(--paper)}
+
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo ---------- */
+.label{
+  display:inline-flex;align-items:center;gap:12px;
+  font-family:var(--body);font-size:.68rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--fir-2);
+}
+.label::before{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.label.on-dark{color:#c9d6c6}
+.h2{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(2.4rem,4.8vw,4.2rem);line-height:1.02;letter-spacing:.002em;
+  margin-top:14px;text-wrap:balance;
+}
+.h2 em{font-style:italic;font-family:var(--body);font-weight:400;font-size:.86em;color:var(--fir-2);letter-spacing:0}
+.h2.on-dark{color:var(--paper)}
+.h2.on-dark em{color:#cfdccb}
+.lead{margin-top:16px;color:var(--muted);font-size:1.04rem;line-height:1.78;max-width:46ch}
+.sec{padding:clamp(70px,8.4vw,122px) 0;position:relative}
+.rule-full{border:0;border-top:1px solid var(--line)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 26px;border-radius:2px;
+  font-family:var(--body);font-size:.92rem;font-weight:600;letter-spacing:.02em;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease);
+}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-fir{background:var(--fir);color:var(--paper);border:1px solid var(--fir)}
+.btn-fir:hover{background:var(--fir-2);border-color:var(--fir-2);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
+.btn-line:hover{background:rgba(31,58,46,.07);border-color:var(--ink);transform:translateY(-2px)}
+.btn-paper{background:var(--paper);color:var(--fir);border:1px solid var(--paper)}
+.btn-paper:hover{background:#fff;transform:translateY(-2px)}
+.btn-outline-paper{background:transparent;color:var(--paper);border:1px solid rgba(245,241,230,.5)}
+.btn-outline-paper:hover{background:rgba(245,241,230,.12);border-color:var(--paper);transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.nav-wrap{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(245,241,230,.93);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:1320px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:clamp(12px,3vw,38px)}
+.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;line-height:1;white-space:nowrap}
+.brand svg{width:20px;height:20px;color:var(--fir-2);flex:none}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.55rem;letter-spacing:.02em;color:var(--ink)}
+.brand i{font-style:normal;font-family:var(--body);font-size:.58rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,32px);font-size:.86rem;font-weight:500;color:var(--ink)}
+.nav-links a{position:relative;padding:6px 0;transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--fir);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:var(--fir-2)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:2px;
+  background:var(--fir);color:var(--paper);font-size:.84rem;font-weight:600;letter-spacing:.02em;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-call:hover{background:var(--fir-2);transform:translateY(-1px)}
+.nav-call svg{width:14px;height:14px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--paper)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:0;transform:scale(1.05);animation:heroZoom 2.8s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-veil{
+  position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,var(--paper) 0%,var(--paper) 20%,rgba(245,241,230,.95) 34%,rgba(245,241,230,.7) 51%,rgba(245,241,230,.2) 71%,rgba(245,241,230,0) 86%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:118px var(--pad) 56px}
+.hero-content{max-width:640px}
+.hero-label{animation:rise .9s var(--ease) .08s both}
+.hero-title{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(4.2rem,8.4vw,8.4rem);line-height:.94;letter-spacing:.004em;color:var(--ink);
+  margin-top:14px;
+  animation:rise 1.05s var(--ease) .16s both;
+}
+.hero-title span{display:block}
+.hero-title .t2{color:var(--fir)}
+.hero-rule{display:block;width:64px;height:2px;background:var(--brass);margin-top:22px;animation:rise 1s var(--ease) .3s both}
+.hero-sub{
+  margin-top:18px;max-width:34ch;
+  font-style:italic;font-size:clamp(1.1rem,1.6vw,1.32rem);line-height:1.55;color:var(--ink);
+  animation:rise 1s var(--ease) .38s both;
+}
+.hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:22px;animation:rise 1s var(--ease) .5s both}
+.rating-line{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.rating-line strong{font-family:var(--display);font-weight:400;font-size:1.62rem;line-height:1;color:var(--ink)}
+.rating-line .cnt{font-size:.88rem;color:var(--muted)}
+.stars{--pct:96%;position:relative;display:inline-flex;font-size:16px;line-height:0;color:var(--brass)}
+.stars .bg{display:flex;gap:.16em;color:rgba(28,42,34,.2)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-addr{display:inline-flex;align-items:center;gap:9px;font-size:.86rem;color:var(--muted);letter-spacing:.01em}
+.hero-addr svg{width:15px;height:15px;color:var(--fir-2);flex:none}
+.hero-addr b{color:var(--ink);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* ---------- Inhalt ---------- */
+.toc-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px 48px;align-items:end}
+.toc-head .lead{padding-bottom:6px;max-width:40ch}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,5vw,76px);margin-top:clamp(32px,4vw,52px)}
+.toc-item{
+  display:grid;grid-template-columns:52px minmax(0,1fr);
+  padding:clamp(16px,2vw,22px) 0;border-top:1px solid var(--line);
+  transition:background .3s;
+}
+.toc-num{font-family:var(--body);font-size:.7rem;font-weight:600;letter-spacing:.16em;color:var(--fir-2);padding-top:10px}
+.toc-item h3{font-family:var(--display);font-weight:400;font-size:clamp(1.55rem,2.3vw,2.05rem);line-height:1.12;letter-spacing:.004em;transition:color .25s}
+.toc-item:hover h3{color:var(--fir-2)}
+.toc-item p{grid-column:2;margin-top:6px;color:var(--muted);font-size:.97rem;line-height:1.7;max-width:40ch}
+.toc-note{margin-top:clamp(26px,3vw,38px);padding-top:20px;border-top:1px solid var(--line);font-style:italic;color:var(--muted);font-size:.96rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.toc-note svg{width:18px;height:18px;color:var(--fir-2);flex:none}
+
+/* ---------- Magazin ---------- */
+.mag{background:var(--paper-2)}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--moss);margin-bottom:6px}
+.orn::before,.orn::after{content:"";width:46px;height:1px;background:currentColor;opacity:.6}
+.orn svg{width:20px;height:20px}
+.mag-head{text-align:center;max-width:720px;margin:0 auto}
+.mag-head .h2{margin-top:10px}
+.spread{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:26px clamp(24px,4.5vw,64px);align-items:center;margin-top:clamp(38px,5vw,66px)}
+.spread + .spread{margin-top:clamp(46px,6vw,86px)}
+.spread-txt{grid-column:1 / 6}
+.spread-img{grid-column:7 / 13}
+.spread.rev .spread-txt{grid-column:8 / 13}
+.spread.rev .spread-img{grid-column:1 / 7}
+.spread h3{font-family:var(--display);font-weight:400;font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.04;letter-spacing:.003em;margin-top:12px}
+.spread p{margin-top:16px;color:#3d4b41;font-size:1.02rem;line-height:1.82}
+.spread p + p{margin-top:12px}
+.dropcap::first-letter{font-family:var(--display);font-size:3.3em;float:left;line-height:.8;padding:7px 12px 0 0;color:var(--fir)}
+.fig{margin:0}
+.fig img{width:100%;height:100%;object-fit:cover;background:#d9d2c2;transition:transform 1.4s var(--ease)}
+.fig .frame{overflow:hidden}
+.fig:hover img{transform:scale(1.04)}
+.spread-img .fig .frame{aspect-ratio:4/3.1}
+.spread.rev .fig .frame{aspect-ratio:4/4.7}
+.fig figcaption{margin-top:12px;font-style:italic;font-size:.86rem;color:var(--muted);line-height:1.5;display:flex;gap:10px;align-items:baseline}
+.fig figcaption b{font-style:normal;font-weight:600;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--fir-2);white-space:nowrap}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3.2vw,44px);margin-top:clamp(46px,6vw,86px)}
+.strip .fig .frame{aspect-ratio:4/3}
+
+/* ---------- Bewertung ---------- */
+.review{
+  border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+  padding:clamp(30px,4vw,52px) 0;
+  display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4.5vw,70px);align-items:center;
+}
+.rev-left .label{margin-bottom:14px}
+.rev-num{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;font-family:var(--display);font-size:clamp(5rem,10vw,8.8rem);line-height:.86;color:var(--ink)}
+.rev-num small{font-family:var(--body);font-style:italic;font-size:.9rem;color:var(--muted);line-height:1.4}
+.rev-left .stars{margin-top:12px}
+.rev-count{margin-top:10px;font-size:.98rem;color:var(--ink)}
+.rev-count b{font-weight:600}
+.rev-right .h2{font-size:clamp(1.9rem,3.2vw,2.8rem);margin-top:0}
+.rev-right p{margin-top:14px;color:#3d4b41;font-size:1.02rem;line-height:1.8;max-width:46ch}
+.rev-link{
+  display:inline-flex;align-items:center;gap:9px;margin-top:20px;
+  font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--fir);
+  padding-bottom:5px;border-bottom:1px solid var(--line-2);transition:border-color .25s,gap .3s var(--ease);
+}
+.rev-link:hover{border-color:var(--fir);gap:14px}
+
+/* ---------- Besuch ---------- */
+.visit{background:var(--paper-2)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(26px,5vw,84px);margin-top:clamp(28px,3.6vw,46px);align-items:start}
+.visit-left h3,.visit-right h3{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,2.3vw,2.05rem);line-height:1.1}
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 14px;border-radius:2px;
+  border:1px solid var(--line-2);background:transparent;color:var(--muted);
+  font-size:.84rem;font-weight:500;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:7px;height:7px;border-radius:50%;background:var(--muted);flex:none;transition:background .3s}
+.status.is-open{background:var(--fir);border-color:var(--fir);color:var(--paper)}
+.status.is-open .dot{background:#d7e3c1;animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(215,227,193,.5)}50%{box-shadow:0 0 0 5px rgba(215,227,193,0)}}
+.hours-list{margin-top:20px;border-top:1px solid var(--line-2)}
+.hours-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.hours-row .day{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:clamp(1.14rem,1.5vw,1.3rem);line-height:1.25;white-space:nowrap}
+.hours-row .time{font-size:.96rem;color:#4a584e;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours-row.closed .day,.hours-row.closed .time{color:#97a096;font-style:italic}
+.hours-row .badge{
+  display:none;padding:3px 8px;border-radius:2px;background:var(--fir);color:var(--paper);
+  font-family:var(--body);font-size:.54rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;line-height:1.6;font-style:normal;
+}
+.hours-row.today .badge{display:inline-block}
+.hours-row.today .day{color:var(--fir)}
+.hours-row.today .time{color:var(--fir);font-weight:600}
+.visit-note{margin-top:16px;font-style:italic;font-size:.86rem;color:var(--muted)}
+.visit-right{border-left:1px solid var(--line-2);padding-left:clamp(22px,3.6vw,56px)}
+.visit-right .label{margin-bottom:14px}
+.c-addr{font-family:var(--display);font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.28}
+.c-block{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.c-block small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.c-phone{display:inline-block;font-family:var(--display);font-size:clamp(1.7rem,2.9vw,2.5rem);line-height:1.1;color:var(--ink);border-bottom:1px solid var(--line-2);padding-bottom:3px;transition:border-color .25s,color .25s}
+.c-phone:hover{border-color:var(--fir);color:var(--fir)}
+.c-mail{font-size:1.05rem;color:var(--ink);border-bottom:1px solid var(--line-2);transition:border-color .25s;overflow-wrap:anywhere}
+.c-mail:hover{border-color:var(--fir)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+/* ---------- Abschluss ---------- */
+.closing{background:var(--fir);color:var(--paper);position:relative;overflow:hidden;padding:clamp(64px,8vw,116px) 0;text-align:center}
+.closing::before{
+  content:"";position:absolute;left:-160px;bottom:-220px;width:460px;height:460px;border-radius:50%;
+  border:1px solid rgba(245,241,230,.12);pointer-events:none;
+}
+.closing::after{
+  content:"";position:absolute;right:-120px;top:-160px;width:380px;height:380px;border-radius:50%;
+  border:1px solid rgba(245,241,230,.1);pointer-events:none;
+}
+.closing-in{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.closing .orn{color:#a9bda6}
+.closing .h2{font-size:clamp(2.5rem,5.6vw,5rem);color:var(--paper);margin-top:10px}
+.closing .h2 em{color:#cfdccb}
+.closing p{margin:18px auto 0;color:#cfd9cb;font-size:1.03rem;line-height:1.8;max-width:44ch}
+.closing-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin-top:28px}
+.closing-meta{display:block;margin-top:22px;font-style:italic;font-size:.9rem;color:#a9bda6}
+
+/* ---------- Footer ---------- */
+footer{background:var(--fir-dark);color:#b7c3b2;padding:clamp(36px,4.8vw,54px) 0 clamp(32px,3.8vw,44px)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:flex-end}
+.foot-brand{font-family:var(--display);font-size:1.5rem;color:var(--paper);line-height:1}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:.85rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--paper)}
+.disclaimer{margin-top:24px;padding-top:18px;border-top:1px solid rgba(245,241,230,.12);font-size:.78rem;line-height:1.7;color:#8c9a87;max-width:760px}
+
+/* ---------- Sticky-Leiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .toc-head{grid-template-columns:1fr;align-items:start}
+  .toc-head .lead{max-width:52ch}
+  .spread{grid-template-columns:1fr;gap:22px}
+  .spread-txt,.spread-img,.spread.rev .spread-txt,.spread.rev .spread-img{grid-column:1 / -1}
+  .spread-txt{order:1}
+  .spread-img{order:2}
+  .spread-img .fig .frame,.spread.rev .fig .frame{aspect-ratio:4/3}
+  .review{grid-template-columns:1fr;gap:24px}
+  .visit-grid{grid-template-columns:1fr;gap:34px}
+  .visit-right{border-left:0;padding-left:0;border-top:1px solid var(--line-2);padding-top:26px}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:74px}
+  .nav-in{height:64px}
+  .nav-links{display:none}
+  .brand i{display:none}
+  /* Hero: Bildband oben, Papierfläche unten */
+  .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+  .hero-bg{position:relative;inset:auto;width:100%;height:36svh;flex:none;order:-1;object-position:center 36%}
+  .hero-veil{display:none}
+  .hero-inner{padding:26px 20px 20px}
+  .hero-content{max-width:none}
+  .hero-title{font-size:clamp(3.3rem,9.4vw,6rem);margin-top:10px}
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(60px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--fir);color:var(--paper);
+    font-size:.86rem;font-weight:600;letter-spacing:.03em;
+    box-shadow:0 -8px 26px rgba(10,20,15,.35);
+    transition:background .25s;
+  }
+  .callbar:active{background:var(--fir-2)}
+  .callbar svg{width:17px;height:17px;flex:none}
+  .callbar span{white-space:nowrap}
+}
+@media (max-width:640px){
+  .toc{grid-template-columns:1fr}
+  .hero-bg{height:31svh}
+  .hero-title{font-size:15.5vw}
+  .hero-sub{font-size:1.06rem;margin-top:12px}
+  .hero-row{margin-top:16px;gap:12px}
+  .hero-rule{margin-top:14px}
+  .hero-cta{width:100%;gap:9px}
+  .hero-cta .btn{flex:1 1 0;padding:0 10px;font-size:.88rem}
+  .hide-m{display:none}
+  .strip{grid-template-columns:1fr}
+  .strip .fig .frame{aspect-ratio:4/3}
+  .visit-actions .btn{flex:1 1 auto}
+  .closing-cta .btn{flex:1 1 auto}
+  .closing-cta{width:100%}
+  .closing-cta{flex-direction:column;align-items:stretch}
+}
+@media (max-width:380px){
+  .nav-in{height:58px;padding:0 14px}
+  .brand b{font-size:1.28rem}
+  .brand svg{width:17px;height:17px}
+  .nav-call{padding:0 12px;min-height:40px;font-size:.78rem}
+  .nav-call svg{width:13px;height:13px}
+  .hero-bg{height:26svh}
+  .hero-inner{padding:16px 16px 14px}
+  .hero-title{font-size:15.5vw;margin-top:6px}
+  .hero-rule{margin-top:10px}
+  .hero-sub{font-size:1rem;line-height:1.45;margin-top:10px;max-width:32ch}
+  .hero-row{margin-top:12px;gap:10px}
+  .rating-line{gap:3px 7px}
+  .rating-line strong{font-size:1.3rem}
+  .rating-line .cnt{font-size:.72rem}
+  .stars{font-size:13px}
+  .btn{min-height:46px;padding:0 16px;font-size:.86rem}
+  .hero-addr{font-size:.78rem;gap:7px}
+  .hero-addr svg{width:13px;height:13px}
+  .h2{font-size:2.05rem}
+  .toc-item{grid-template-columns:40px minmax(0,1fr)}
+  .toc-item h3{font-size:1.5rem}
+  .toc-item p{font-size:.93rem}
+  .hours-row{padding:11px 0;gap:8px}
+  .hours-row .day{font-size:1.02rem;gap:8px}
+  .hours-row .time{font-size:.86rem}
+  .hours-row .badge{font-size:.5rem;padding:2px 6px;letter-spacing:.12em}
+  .status{font-size:.76rem;padding:7px 11px;gap:8px}
+  .rev-num{font-size:4.5rem}
+  .c-phone{font-size:1.6rem}
+  .c-addr{font-size:1.4rem}
+  .callbar{font-size:.78rem;padding:0 10px;letter-spacing:.01em}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero-bg{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav-wrap">
+  <div class="nav-in">
+    <a class="brand" href="#start" aria-label="Blumen Krolo – zum Seitenanfang">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3.4-2.3-5.9-5.9-6.1.2 3.6 2.5 5.9 5.9 6.1z"/><path d="M12 9c0-3.4 2.3-5.9 5.9-6.1-.2 3.6-2.5 5.9-5.9 6.1z"/><path d="M12 14c0-2.2 1.6-3.8 4.2-4-.1 2.4-1.7 3.9-4.2 4z"/><path d="M12 14c0-2.2-1.6-3.8-4.2-4 .1 2.4 1.7 3.9 4.2 4z"/></svg>
+      <b>Blumen Krolo</b><i>Trudering</i>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#inhalt">Inhalt</a>
+      <a href="#magazin">Magazin</a>
+      <a href="#bewertung">Bewertung</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="nav-call" href="tel:+498945450890">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      089 45450890
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?q=80&w=2400&auto=format&fit=crop" alt="Strauß aus Rosen, Eukalyptus, Beeren und Schleierkraut in den Händen einer Person" fetchpriority="high">
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <span class="label hero-label">Floristik in Trudering</span>
+      <h1 class="hero-title">
+        <span class="t1">Blumen</span>
+        <span class="t2">Krolo</span>
+      </h1>
+      <span class="hero-rule" aria-hidden="true"></span>
+      <p class="hero-sub">Sträuße, Pflanzen und Saisonblumen – für jeden Tag und jeden Anlass.</p>
+      <div class="hero-row">
+        <div class="rating-line">
+          <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+            <span class="bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="fg" aria-hidden="true">
+              <span class="row">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              </span>
+            </span>
+          </span>
+          <strong>4,8</strong>
+          <span class="cnt">99 Bewertungen bei Google</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-fir" href="tel:+498945450890">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line" href="mailto:info@blumen-krolo.de">E-Mail<span class="hide-m"> schreiben</span></a>
+        </div>
+        <p class="hero-addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span><b>Schmuckerweg 2</b> · 81825 München</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Inhalt -->
+<section class="sec" id="inhalt">
+  <div class="wrap">
+    <div class="toc-head">
+      <div class="reveal">
+        <span class="label">Inhalt</span>
+        <h2 class="h2">Blumen für jeden <em>Anlass.</em></h2>
+      </div>
+      <p class="lead reveal" style="--d:.08s">Fünf Kapitel aus unserem Laden am Schmuckerweg – von der Locke im Strauß bis zur Hochzeit.</p>
+    </div>
+    <div class="toc">
+      <article class="toc-item reveal">
+        <span class="toc-num" aria-hidden="true">01</span>
+        <h3>Sträuße</h3>
+        <p>Frisch gebunden – für Geburtstag, Dank oder einfach so.</p>
+      </article>
+      <article class="toc-item reveal" style="--d:.06s">
+        <span class="toc-num" aria-hidden="true">02</span>
+        <h3>Hochzeitsfloristik</h3>
+        <p>Blumen für den schönsten Tag – abgestimmt auf Stil und Farben.</p>
+      </article>
+      <article class="toc-item reveal">
+        <span class="toc-num" aria-hidden="true">03</span>
+        <h3>Trauerfloristik</h3>
+        <p>Würdiger Blumenschmuck für den Abschied.</p>
+      </article>
+      <article class="toc-item reveal" style="--d:.06s">
+        <span class="toc-num" aria-hidden="true">04</span>
+        <h3>Pflanzen</h3>
+        <p>Grün für drinnen und draußen.</p>
+      </article>
+      <article class="toc-item reveal">
+        <span class="toc-num" aria-hidden="true">05</span>
+        <h3>Saisonblumen</h3>
+        <p>Was die Jahreszeit gerade hergibt.</p>
+      </article>
+    </div>
+    <p class="toc-note reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3 2"/></svg>
+      Montag bis Freitag ab 7 Uhr geöffnet, Samstag ab 7 Uhr – Sonntag ist Ruhetag.
+    </p>
+  </div>
+</section>
+
+<!-- Magazin -->
+<section class="sec mag" id="magazin">
+  <div class="wrap">
+    <div class="mag-head reveal">
+      <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c0-3.4-2.3-5.9-5.9-6.1.2 3.6 2.5 5.9 5.9 6.1z"/><path d="M12 8c0-3.4 2.3-5.9 5.9-6.1-.2 3.6-2.5 5.9-5.9 6.1z"/><path d="M12 13c0-2.2 1.6-3.8 4.2-4-.1 2.4-1.7 3.9-4.2 4z"/><path d="M12 13c0-2.2-1.6-3.8-4.2-4 .1 2.4 1.7 3.9 4.2 4z"/></svg></div>
+      <span class="label" style="justify-content:center">Magazin</span>
+      <h2 class="h2">Zwei Seiten aus dem <em>Laden.</em></h2>
+    </div>
+
+    <div class="spread">
+      <div class="spread-txt reveal">
+        <span class="label">Hochzeitsfloristik</span>
+        <h3>Für den schönsten Tag.</h3>
+        <p class="dropcap">Blumen für die Hochzeit: Wir stimmen die Floristik auf Ihren Tag ab – von der Tischdekoration bis zum Strauß. Am liebsten sehen wir Ihre Ideen vorher: Kommen Sie vorbei und erzählen Sie uns, was Ihnen vorschwebt.</p>
+        <p>Wir zeigen Ihnen, welche Blumen gerade da sind, und was davon zu Ihrer Feier passt.</p>
+      </div>
+      <div class="spread-img reveal" style="--d:.1s">
+        <figure class="fig">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1600&auto=format&fit=crop" alt="Zwei weiße Stühle mit Blumengirlanden auf einer Wiese am See" loading="lazy"></div>
+          <figcaption><b>Abb. 01</b> Blumenschmuck an zwei Stühlen.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="spread rev">
+      <div class="spread-txt reveal">
+        <span class="label">Saisonblumen &amp; Pflanzen</span>
+        <h3>Was gerade blüht.</h3>
+        <p class="dropcap">Saisonblumen sind das, was die Jahreszeit gerade hergibt. Bei uns wechselt das Angebot deshalb im Laufe des Jahres – jede Jahreszeit hat ihre eigenen Farben.</p>
+        <p>Dazu kommen Pflanzen für drinnen und draußen, die Sie das ganze Jahr über bei uns finden.</p>
+      </div>
+      <div class="spread-img reveal" style="--d:.1s">
+        <figure class="fig">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1469259943454-aa100abba749?q=80&w=1200&auto=format&fit=crop" alt="Rosa Calla-Lilien vor dunklem grünem Blattwerk" loading="lazy"></div>
+          <figcaption><b>Abb. 02</b> Calla-Lilien zwischen grünen Blättern.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="reveal">
+        <figure class="fig">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?q=80&w=1200&auto=format&fit=crop" alt="Ein Eimer voller gelber Sonnenblumen" loading="lazy"></div>
+          <figcaption><b>Abb. 03</b> Sonnenblumen, dicht an dicht.</figcaption>
+        </figure>
+      </div>
+      <div class="reveal" style="--d:.1s">
+        <figure class="fig">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1200&auto=format&fit=crop" alt="Festlich gedeckte Tafel mit kleinen Blumensträußen in Gläsern" loading="lazy"></div>
+          <figcaption><b>Abb. 04</b> Blumen in Gläsern auf einer gedeckten Tafel.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertung -->
+<section class="sec" id="bewertung">
+  <div class="wrap">
+    <div class="review reveal">
+      <div class="rev-left">
+        <span class="label">Google</span>
+        <div class="rev-num">4,8 <small>von 5 Sternen</small></div>
+        <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen bei Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <p class="rev-count"><b>99 Bewertungen</b> auf Google</p>
+      </div>
+      <div class="rev-right">
+        <h2 class="h2">Ein Echo, das uns <em>freut.</em></h2>
+        <p>4,8 von 5 Sternen aus 99 Bewertungen bei Google. Über dieses Echo freuen wir uns – und über jeden, der mit einem Strauß wieder nach Hause geht.</p>
+        <a class="rev-link" href="https://www.google.com/maps/search/?api=1&amp;query=Blumen%20Krolo%2C%20Schmuckerweg%202%2C%2081825%20M%C3%BCnchen" target="_blank" rel="noopener">Bewertungen bei Google ansehen <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="label">Besuch</span>
+      <h2 class="h2">Kommen Sie <em>vorbei.</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-left reveal">
+        <h3>Öffnungszeiten</h3>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="statusText">Mo–Fr 7–18 Uhr · Sa 7–16 Uhr · Sonntag geschlossen</span>
+        </div>
+        <ul class="hours-list">
+          <li class="hours-row" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">07:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="2"><span class="day">Dienstag <span class="badge">Heute</span></span><span class="time">07:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="3"><span class="day">Mittwoch <span class="badge">Heute</span></span><span class="time">07:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="4"><span class="day">Donnerstag <span class="badge">Heute</span></span><span class="time">07:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="5"><span class="day">Freitag <span class="badge">Heute</span></span><span class="time">07:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="6"><span class="day">Samstag <span class="badge">Heute</span></span><span class="time">07:00 – 16:00 Uhr</span></li>
+          <li class="hours-row closed" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+        </ul>
+        <p class="visit-note">Der Status wird automatisch aus Ihrer aktuellen Uhrzeit berechnet.</p>
+      </div>
+      <div class="visit-right reveal" style="--d:.08s">
+        <span class="label">Kontakt</span>
+        <p class="c-addr">Schmuckerweg 2<br>81825 München</p>
+        <div class="c-block">
+          <small>Telefon</small>
+          <a class="c-phone" href="tel:+498945450890">089 45450890</a>
+        </div>
+        <div class="c-block">
+          <small>E-Mail</small>
+          <a class="c-mail" href="mailto:info@blumen-krolo.de">info@blumen-krolo.de</a>
+        </div>
+        <div class="visit-actions">
+          <a class="btn btn-fir" href="tel:+498945450890">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Schmuckerweg%202%2C%2081825%20M%C3%BCnchen" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap closing-in">
+    <div class="orn reveal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c0-3.4-2.3-5.9-5.9-6.1.2 3.6 2.5 5.9 5.9 6.1z"/><path d="M12 8c0-3.4 2.3-5.9 5.9-6.1-.2 3.6-2.5 5.9-5.9 6.1z"/><path d="M12 13c0-2.2 1.6-3.8 4.2-4-.1 2.4-1.7 3.9-4.2 4z"/><path d="M12 13c0-2.2-1.6-3.8-4.2-4 .1 2.4 1.7 3.9 4.2 4z"/></svg></div>
+    <h2 class="h2 reveal" style="--d:.05s">Wir freuen uns auf <em>Ihren Besuch.</em></h2>
+    <p class="reveal" style="--d:.1s">Ob ein Strauß für zwischendurch oder Blumen für einen großen Tag: Sie finden uns am Schmuckerweg 2 in Trudering.</p>
+    <div class="closing-cta reveal" style="--d:.15s">
+      <a class="btn btn-paper" href="tel:+498945450890">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        089 45450890
+      </a>
+      <a class="btn btn-outline-paper" href="mailto:info@blumen-krolo.de">E-Mail schreiben</a>
+    </div>
+    <span class="closing-meta reveal" style="--d:.2s">Montag bis Freitag 7–18 Uhr · Samstag 7–16 Uhr · Sonntag geschlossen</span>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">Blumen Krolo</div>
+      <div class="foot-meta">
+        <span>Schmuckerweg 2, 81825 München</span>
+        <a href="tel:+498945450890">089 45450890</a>
+        <a href="mailto:info@blumen-krolo.de">info@blumen-krolo.de</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Leiste (mobil) -->
+<a class="callbar" href="tel:+498945450890" aria-label="Blumen Krolo anrufen: 089 45450890">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Anrufen · 089 45450890</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Mo–Fr 7–18, Sa 7–16, So geschlossen ---------- */
+  var HOURS = {
+    0: null,
+    1: [7 * 60, 18 * 60],
+    2: [7 * 60, 18 * 60],
+    3: [7 * 60, 18 * 60],
+    4: [7 * 60, 18 * 60],
+    5: [7 * 60, 18 * 60],
+    6: [7 * 60, 16 * 60]
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 7; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var rows = document.querySelectorAll('.hours-row');
+    for(var j = 0; j < rows.length; j++){
+      rows[j].classList.toggle('today', Number(rows[j].getAttribute('data-day')) === day);
+    }
+  }
+
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

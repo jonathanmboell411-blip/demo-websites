@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovoHairCut Poing – Barber &amp; Friseur | Alte Gruber Str. 2–6</title>
+<meta name="description" content="NovoHairCut in Poing: Haarschnitt, Bartrasur, Waxing und Styling. Alte Gruber Str. 2–6, 85586 Poing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2317181b'/%3E%3Ctext x='32' y='47' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='40' text-anchor='middle' fill='%23c9a14f'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17181b;
+  --ink-deep:#101113;
+  --ink-2:#1e2126;
+  --card:#22252b;
+  --paper:#f0ede6;
+  --paper-dim:#c9ccd1;
+  --muted:#9298a1;
+  --gold:#c9a14f;
+  --gold-2:#e2c07a;
+  --line:rgba(255,255,255,.09);
+  --line-2:rgba(255,255,255,.16);
+  --display:'Anton','Arial Narrow',Impact,sans-serif;
+  --body:'Barlow','Helvetica Neue',Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);font-weight:400;font-size:1rem;line-height:1.65;
+  color:var(--paper);background:var(--ink);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--gold);color:var(--ink)}
+
+.wrap{width:100%;max-width:1400px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo-Bausteine ---------- */
+.kicker{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);
+}
+.kicker::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
+.sec-title{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(2.4rem,5.4vw,4.9rem);line-height:.95;letter-spacing:.005em;
+  margin-top:16px;text-wrap:balance;
+}
+.sec-title .gold{color:var(--gold)}
+.sec{padding:clamp(74px,9vw,132px) 0;position:relative}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:52px;padding:0 24px;border-radius:2px;
+  font-family:var(--body);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease);
+}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-gold{background:var(--gold);color:var(--ink);border:1px solid var(--gold)}
+.btn-gold:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--paper);border:1px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(23,24,27,.84);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(201,161,79,.22);
+}
+.topbar-in{
+  max-width:1400px;margin:0 auto;padding:0 var(--pad);
+  height:72px;display:flex;align-items:center;gap:clamp(12px,3vw,40px);
+}
+.brand{display:inline-flex;align-items:baseline;gap:9px;margin-right:auto;white-space:nowrap;line-height:1}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.45rem;letter-spacing:.02em;color:var(--paper)}
+.brand i{display:inline-block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);align-self:center;flex:none}
+.brand span{font-size:.66rem;font-weight:700;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,32px)}
+.nav-links a{
+  position:relative;padding:6px 0;
+  font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-dim);
+  transition:color .25s;
+}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:9px;
+  min-height:44px;padding:0 18px;border-radius:2px;
+  background:var(--gold);color:var(--ink);
+  font-size:.74rem;font-weight:800;letter-spacing:.12em;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-call:hover{background:var(--gold-2);transform:translateY(-1px)}
+.nav-call svg{width:14px;height:14px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+  min-height:100vh;min-height:100svh;background:var(--ink);isolation:isolate;
+}
+.hero-copy{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  padding:132px var(--pad) 84px max(var(--pad),calc((100vw - 1400px)/2 + var(--pad)));
+}
+.hero-copy::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.028) 0 1px,transparent 1px 128px);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);
+}
+.hero-media{position:relative;overflow:hidden;background:#0e0f11}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;transform:scale(1.06);animation:heroZoom 2.6s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg,var(--ink) 0%,rgba(23,24,27,.62) 9%,rgba(23,24,27,.12) 30%,rgba(23,24,27,0) 55%),
+    linear-gradient(0deg,rgba(16,17,19,.55) 0%,rgba(16,17,19,0) 30%);
+}
+.hero-seam{position:absolute;left:-1px;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--gold) 0%,var(--gold) 38%,rgba(201,161,79,.25) 38%,rgba(201,161,79,.1) 100%);z-index:3}
+
+.hero-kicker{animation:rise .9s var(--ease) .1s both}
+.hero-title{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(4rem,9.6vw,10rem);line-height:.86;letter-spacing:.004em;
+  margin-top:22px;color:var(--paper);
+  animation:rise 1.05s var(--ease) .2s both;
+}
+.hero-title span{display:block}
+.hero-title .t2{color:var(--gold);padding-left:.035em}
+.hero-sub{
+  margin-top:22px;max-width:34ch;
+  font-size:clamp(1rem,1.35vw,1.18rem);font-weight:500;line-height:1.55;color:var(--paper-dim);
+  animation:rise 1s var(--ease) .36s both;
+}
+.hero-ratings{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;
+  margin-top:24px;animation:rise 1s var(--ease) .48s both;
+}
+.rt{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.rt svg{width:15px;height:15px;color:var(--gold);flex:none}
+.rt .src{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.rt .val{font-size:.98rem;font-weight:700;color:var(--paper);letter-spacing:.02em}
+.rt .cnt{font-size:.8rem;font-weight:500;color:var(--muted)}
+.rt-sep{width:1px;height:16px;background:rgba(201,161,79,.45)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;animation:rise 1s var(--ease) .6s both}
+.hero-addr{
+  display:inline-flex;align-items:center;gap:9px;margin-top:22px;
+  font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  animation:rise 1s var(--ease) .72s both;
+}
+.hero-addr svg{width:14px;height:14px;color:var(--gold);flex:none}
+.hero-addr b{color:var(--paper-dim);font-weight:700}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+/* ---------- Leistungen ---------- */
+.offer{background:var(--ink)}
+.offer-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:end;gap:24px 48px}
+.offer-head p{padding-bottom:8px;color:var(--muted);font-size:1.02rem;line-height:1.75;max-width:38ch}
+.offer-head p b{color:var(--paper-dim);font-weight:600}
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(34px,4.4vw,56px)}
+.svc{
+  position:relative;overflow:hidden;
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 24px;align-items:start;
+  padding:clamp(24px,3vw,38px);
+  background:var(--card);border:1px solid var(--line);border-radius:4px;
+  transition:transform .35s var(--ease),border-color .35s,background .35s;
+}
+.svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold);transform:scaleY(0);transform-origin:top;transition:transform .45s var(--ease)}
+.svc:hover{transform:translateY(-4px);border-color:rgba(201,161,79,.45);background:#252930}
+.svc:hover::after{transform:scaleY(1)}
+.svc-num{
+  font-family:var(--display);font-size:1.9rem;line-height:1;color:transparent;
+  -webkit-text-stroke:1px rgba(201,161,79,.75);letter-spacing:.02em;padding-top:6px;
+}
+.svc h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1;letter-spacing:.015em;color:var(--paper);grid-column:2}
+.svc p{grid-column:2;margin-top:8px;color:var(--muted);font-size:.98rem;line-height:1.65;max-width:34ch}
+.svc-ico{grid-column:3;grid-row:1;width:34px;height:34px;color:var(--gold);opacity:.9}
+.svc-ico svg{width:100%;height:100%}
+
+/* ---------- Galerie ---------- */
+.gallery{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:18px 40px}
+.gal-head p{color:var(--muted);font-size:.98rem;line-height:1.7;max-width:36ch;padding-bottom:6px}
+.gal{
+  display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;
+  gap:14px;margin-top:clamp(30px,4vw,48px);
+}
+.gal figure{position:relative;overflow:hidden;border-radius:4px;background:#14161a;margin:0}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.82) contrast(1.04);transition:transform 1.3s var(--ease),filter .6s}
+.gal figure:hover img{transform:scale(1.05);filter:saturate(1.02) contrast(1.04)}
+.gal figcaption{
+  position:absolute;left:18px;bottom:16px;z-index:2;display:flex;align-items:center;gap:10px;
+  font-size:.66rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--paper);
+  text-shadow:0 2px 12px rgba(0,0,0,.75);
+}
+.gal figcaption::before{content:"";width:22px;height:2px;background:var(--gold);flex:none}
+.gal figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,17,19,0) 52%,rgba(16,17,19,.72) 100%);pointer-events:none}
+.g1{grid-column:1;grid-row:1 / span 2;aspect-ratio:3/4.05}
+.g2{grid-column:2 / span 2;grid-row:1;aspect-ratio:3.1/1}
+.g3{grid-column:2 / span 2;grid-row:2;aspect-ratio:3.1/1}
+
+/* ---------- Bewertungen ---------- */
+.rates{background:var(--ink)}
+.rates-head{max-width:780px}
+.rates-head p{margin-top:18px;color:var(--muted);font-size:1.02rem;line-height:1.75;max-width:56ch}
+.rate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(34px,4.4vw,56px)}
+.rate-card{
+  position:relative;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);border-radius:4px;
+  padding:clamp(26px,3.2vw,44px);
+  display:flex;flex-direction:column;align-items:flex-start;
+}
+.rate-card::before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border:1px solid rgba(201,161,79,.18);transform:rotate(45deg);pointer-events:none}
+.rate-src{
+  display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:2px;
+  border:1px solid rgba(201,161,79,.55);color:var(--gold);
+  font-size:.68rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
+}
+.rate-src i{display:inline-block;width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:none}
+.rate-num{
+  display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  font-family:var(--display);font-weight:400;font-size:clamp(4.8rem,9vw,8.4rem);line-height:.86;letter-spacing:.01em;color:var(--paper);
+  margin-top:22px;
+}
+.rate-num small{font-family:var(--body);font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.4}
+.stars{--pct:90%;position:relative;display:inline-flex;font-size:19px;line-height:0;color:var(--gold);margin-top:14px}
+.stars .bg{display:flex;gap:.16em;color:rgba(255,255,255,.16)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.rate-count{margin-top:16px;font-size:1.04rem;color:var(--paper-dim);font-weight:500}
+.rate-count b{color:var(--paper);font-weight:700}
+.rate-note{margin-top:6px;font-size:.84rem;color:var(--muted);line-height:1.6}
+.rate-link{
+  display:inline-flex;align-items:center;gap:9px;margin-top:22px;
+  font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  padding-bottom:5px;border-bottom:1px solid rgba(201,161,79,.45);
+  transition:color .25s,border-color .25s,gap .3s var(--ease);
+}
+.rate-link:hover{color:var(--gold-2);border-color:var(--gold-2);gap:14px}
+.rate-link span{transition:transform .3s var(--ease)}
+.rate-link:hover span{transform:translateX(3px)}
+.rate-plain{margin-top:22px;font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+
+/* ---------- Besuch ---------- */
+.visit{background:var(--ink-2);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:16px;margin-top:clamp(34px,4.4vw,56px);align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:clamp(24px,3vw,42px)}
+.panel h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1;letter-spacing:.015em}
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 15px;border-radius:2px;
+  border:1px solid var(--line-2);background:transparent;color:var(--muted);
+  font-size:.78rem;font-weight:700;letter-spacing:.06em;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:7px;height:7px;border-radius:50%;background:var(--muted);flex:none;transition:background .3s}
+.status.is-open{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.status.is-open .dot{background:var(--ink);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(23,24,27,.45)}50%{box-shadow:0 0 0 5px rgba(23,24,27,0)}}
+.hours-list{margin-top:24px;border-top:1px solid var(--line-2)}
+.hours-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 12px;margin:0 -12px;border-bottom:1px solid var(--line);
+  transition:background .3s,box-shadow .3s;
+}
+.hours-row .day{display:inline-flex;align-items:center;gap:10px;font-size:.86rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.hours-row .time{font-size:1rem;font-weight:500;color:var(--paper-dim);font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.02em}
+.hours-row.closed .day,.hours-row.closed .time{color:#6f757e}
+.hours-row .badge{
+  display:none;padding:3px 8px;border-radius:2px;background:var(--gold);color:var(--ink);
+  font-size:.56rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;line-height:1.4;
+}
+.hours-row.today{background:rgba(201,161,79,.08);box-shadow:inset 3px 0 0 var(--gold);border-bottom-color:transparent}
+.hours-row.today .badge{display:inline-block}
+.hours-row.today .day{color:var(--gold)}
+.hours-row.today .time{color:var(--paper);font-weight:700}
+.note{margin-top:18px;font-size:.82rem;color:var(--muted);line-height:1.6}
+
+.contact{position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.contact::before{
+  content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;
+  border:1px solid rgba(23,24,27,.22);transform:rotate(45deg);pointer-events:none;
+}
+.contact h3{position:relative}
+.contact-list{position:relative;margin-top:20px;padding-top:20px;border-top:1px solid rgba(23,24,27,.28);display:grid;gap:18px}
+.contact-item small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:rgba(23,24,27,.62);margin-bottom:3px}
+.contact-item p,.contact-item a{font-size:clamp(1.2rem,1.9vw,1.5rem);font-weight:700;line-height:1.3;letter-spacing:.005em;overflow-wrap:anywhere}
+.contact-item a{border-bottom:1px solid transparent;transition:border-color .25s}
+.contact-item a:hover{border-color:var(--ink)}
+.contact-actions{position:relative;display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:28px}
+.contact .btn-dark{background:var(--ink);color:var(--paper);border:1px solid var(--ink)}
+.contact .btn-dark:hover{background:var(--ink-deep);border-color:var(--ink-deep);transform:translateY(-2px)}
+.contact .btn-line{background:transparent;color:var(--ink);border:1px solid rgba(23,24,27,.55)}
+.contact .btn-line:hover{background:rgba(23,24,27,.08);border-color:var(--ink);transform:translateY(-2px)}
+
+/* ---------- Abschlussband ---------- */
+.close-band{background:var(--gold);color:var(--ink);padding:clamp(54px,7vw,96px) 0;position:relative;overflow:hidden}
+.close-band::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(23,24,27,.05) 0 1px,transparent 1px 110px);pointer-events:none}
+.close-in{position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px 48px}
+.close-band h2{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(2.5rem,5.8vw,5.4rem);line-height:.92;letter-spacing:.008em;max-width:14ch;text-wrap:balance;
+}
+.close-right{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.close-phone{
+  display:inline-flex;align-items:center;gap:14px;
+  font-family:var(--display);font-size:clamp(1.9rem,4.4vw,3.8rem);line-height:1;letter-spacing:.01em;color:var(--ink);
+  border-bottom:3px solid rgba(23,24,27,.25);padding-bottom:6px;transition:border-color .3s;
+}
+.close-phone:hover{border-color:var(--ink)}
+.close-phone svg{width:clamp(24px,3.2vw,40px);height:clamp(24px,3.2vw,40px);flex:none}
+.close-right span{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(23,24,27,.7)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink-deep);color:var(--muted);padding:clamp(38px,5vw,58px) 0 clamp(34px,4vw,48px)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end}
+.foot-brand{display:inline-flex;align-items:baseline;gap:9px;line-height:1}
+.foot-brand b{font-family:var(--display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;color:var(--paper)}
+.foot-brand i{display:inline-block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);align-self:center;flex:none}
+.foot-brand span{font-size:.66rem;font-weight:700;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:.84rem;font-weight:500}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--gold)}
+.disclaimer{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem;line-height:1.7;color:#7a7f87;max-width:760px}
+
+/* ---------- Sticky-Anrufleiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1040px){
+  .offer-head{grid-template-columns:1fr;align-items:start}
+  .offer-head p{max-width:52ch}
+  .gal{grid-template-columns:1fr 1fr}
+  .g1{grid-column:1 / span 2;grid-row:auto;aspect-ratio:16/9}
+  .g2{grid-column:1;grid-row:auto;aspect-ratio:4/3.2}
+  .g3{grid-column:2;grid-row:auto;aspect-ratio:4/3.2}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:76px}
+  .topbar-in{height:64px}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{object-position:center 28%}
+  .hero-media::after{
+    background:
+      linear-gradient(180deg,rgba(16,17,19,.8) 0%,rgba(23,24,27,.44) 24%,rgba(23,24,27,.58) 56%,rgba(23,24,27,.9) 84%,var(--ink) 100%),
+      linear-gradient(90deg,rgba(23,24,27,.5) 0%,rgba(23,24,27,.06) 55%,rgba(23,24,27,.22) 100%);
+  }
+  .hero-seam{display:none}
+  .hero-copy{padding:96px 20px 104px;justify-content:center}
+  .hero-copy::before{display:none}
+  .hero-title{font-size:clamp(3.3rem,16.5vw,7.4rem);margin-top:16px}
+  .hero-sub{margin-top:14px;font-size:1rem}
+  .hero-ratings{gap:6px 14px;margin-top:16px}
+  .hero-cta{margin-top:20px}
+  .hero-addr{margin-top:16px}
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(62px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--gold);color:var(--ink);
+    font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    box-shadow:0 -8px 28px rgba(0,0,0,.4);
+    transition:background .25s;
+  }
+  .callbar:active{background:var(--gold-2)}
+  .callbar svg{width:17px;height:17px;flex:none}
+  .callbar span{white-space:nowrap}
+  .foot-meta{gap:8px 18px}
+}
+@media (max-width:640px){
+  .svc-grid{grid-template-columns:1fr}
+  .rate-grid{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .gal-grid{gap:12px}
+  .gal{gap:12px}
+  .g1{aspect-ratio:4/3.4}
+  .g2,.g3{aspect-ratio:4/3.4}
+  .hero-cta{gap:10px}
+  .hero-cta .btn{flex:1 1 auto}
+  .close-phone{font-size:clamp(1.7rem,9vw,3rem)}
+}
+@media (max-width:380px){
+  .topbar-in{height:58px;padding:0 14px}
+  .brand b{font-size:1.22rem}
+  .brand span{font-size:.58rem;letter-spacing:.24em}
+  .brand{gap:7px}
+  .nav-call{padding:0 12px;min-height:40px;font-size:.68rem;letter-spacing:.08em}
+  .nav-call svg{width:13px;height:13px}
+  .hero-copy{padding:84px 16px 96px}
+  .hero-title{font-size:16.4vw;margin-top:12px}
+  .hero-sub{font-size:.94rem;margin-top:12px;line-height:1.5}
+  .hero-ratings{gap:5px 10px;margin-top:12px}
+  .rt{gap:6px}
+  .rt svg{width:13px;height:13px}
+  .rt .src{font-size:.6rem;letter-spacing:.14em}
+  .rt .val{font-size:.88rem}
+  .rt .cnt{font-size:.72rem}
+  .rt-sep{display:none}
+  .hero-cta{margin-top:15px;gap:8px}
+  .btn{min-height:44px;padding:0 14px;font-size:.68rem;letter-spacing:.1em}
+  .hero-addr{margin-top:13px;font-size:.62rem;letter-spacing:.12em}
+  .svc{grid-template-columns:auto minmax(0,1fr);gap:6px 16px;padding:22px 20px}
+  .svc-ico{display:none}
+  .svc-num{font-size:1.5rem;padding-top:4px}
+  .svc h3{font-size:1.42rem}
+  .svc p{font-size:.92rem}
+  .panel,.rate-card{padding:22px 18px}
+  .hours-row{padding:12px 8px;margin:0 -8px;gap:8px}
+  .hours-row .day{font-size:.76rem;letter-spacing:.1em;gap:7px}
+  .hours-row .time{font-size:.9rem}
+  .hours-row .badge{font-size:.5rem;padding:2px 6px;letter-spacing:.12em}
+  .gal figcaption{left:10px;bottom:10px;font-size:.55rem;letter-spacing:.14em;gap:7px;white-space:nowrap}
+  .gal figcaption::before{width:12px}
+  .rate-num{font-size:4.4rem}
+  .status{font-size:.72rem;padding:8px 12px}
+  .contact-item p,.contact-item a{font-size:1.08rem}
+  .contact-actions .btn{flex:1 1 auto}
+  .callbar{font-size:.72rem;letter-spacing:.1em}
+  .close-band h2{font-size:2.1rem}
+  .close-phone{font-size:1.62rem;gap:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .hero-media img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#start" aria-label="NovoHairCut – zum Seitenanfang">
+      <b>Novo</b><i aria-hidden="true"></i><span>Haircut</span>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#einblick">Einblick</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#besuch">Kontakt</a>
+    </nav>
+    <a class="nav-call" href="tel:+4981212507334">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      08121 2507334
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <div class="hero-copy">
+    <span class="kicker hero-kicker">Barber &amp; Friseur · Poing</span>
+    <h1 class="hero-title">
+      <span class="t1">Novo</span>
+      <span class="t2">Haircut</span>
+    </h1>
+    <p class="hero-sub">Haarschnitt, Bartrasur, Waxing und Styling.</p>
+    <div class="hero-ratings">
+      <span class="rt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+        <span class="src">Google</span><span class="val">4,5</span><span class="cnt">aus 139 Bewertungen</span>
+      </span>
+      <span class="rt-sep" aria-hidden="true"></span>
+      <span class="rt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+        <span class="src">Treatwell</span><span class="val">4,8</span><span class="cnt">aus 1.489 Bewertungen</span>
+      </span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="tel:+4981212507334">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Anrufen
+      </a>
+      <a class="btn btn-ghost" href="mailto:tugaypolat92@icloud.com">E-Mail schreiben</a>
+    </div>
+    <p class="hero-addr">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <b>Alte Gruber Str. 2–6</b> · 85586 Poing
+    </p>
+  </div>
+  <div class="hero-media" aria-hidden="false">
+    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2200&auto=format&fit=crop" alt="Barbier schneidet einem sitzenden Mann mit der Schere den Bart" fetchpriority="high">
+    <span class="hero-seam" aria-hidden="true"></span>
+  </div>
+</section>
+
+<!-- Leistungen -->
+<section class="sec offer" id="leistungen">
+  <div class="wrap">
+    <div class="offer-head">
+      <div class="reveal">
+        <span class="kicker">Leistungen</span>
+        <h2 class="sec-title">Vier Leistungen.<br><span class="gold">Klare Sache.</span></h2>
+      </div>
+      <p class="reveal" style="--d:.08s"><b>Haarschnitt, Bartrasur, Waxing und Styling</b> – kurz erklärt. Alles andere besprechen wir am Platz.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <span class="svc-num" aria-hidden="true">01</span>
+        <h3>Haarschnitt</h3>
+        <span class="svc-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.6L20 19M8.2 16.4L20 5"/></svg>
+        </span>
+        <p>Präzise geschnitten, passend zu Kopfform und Typ.</p>
+      </article>
+      <article class="svc reveal" style="--d:.06s">
+        <span class="svc-num" aria-hidden="true">02</span>
+        <h3>Bartrasur</h3>
+        <span class="svc-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l8.5-8.5"/><path d="M12.5 11.5l6-6a2.4 2.4 0 0 1 3.4 3.4l-6 6z"/><path d="M4 20l3.4-.8L20 6.6"/><path d="M5 15l4 4"/></svg>
+        </span>
+        <p>Konturen sauber gezogen, Bart glatt rasiert.</p>
+      </article>
+      <article class="svc reveal" style="--d:.12s">
+        <span class="svc-num" aria-hidden="true">03</span>
+        <h3>Waxing</h3>
+        <span class="svc-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c3.2 4 5.4 6.8 5.4 9.8a5.4 5.4 0 0 1-10.8 0c0-3 2.2-5.8 5.4-9.8z"/><path d="M9.6 13.6a2.6 2.6 0 0 0 2.4 2.6"/></svg>
+        </span>
+        <p>Sauber und zügig – für glatte Haut.</p>
+      </article>
+      <article class="svc reveal" style="--d:.18s">
+        <span class="svc-num" aria-hidden="true">04</span>
+        <h3>Styling</h3>
+        <span class="svc-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5c4-7 12-7 16 0"/><path d="M7 6.5h10"/><path d="M7 10h10"/><path d="M6 13.5h12"/><path d="M9 13.5v4M12 13.5v4M15 13.5v4"/></svg>
+        </span>
+        <p>Die letzte Form für den Auftritt danach.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Galerie -->
+<section class="sec gallery" id="einblick">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="reveal">
+        <span class="kicker">Einblick</span>
+        <h2 class="sec-title">Handwerk, <span class="gold">das man sieht.</span></h2>
+      </div>
+      <p class="reveal" style="--d:.08s">Schere, Maschine, Kamm – und ein Laden, in dem man sich wohlfühlen soll.</p>
+    </div>
+    <div class="gal">
+      <figure class="g1 reveal">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1200&auto=format&fit=crop" alt="Barbier schneidet mit Kamm und Maschine die Seitenkontur eines Mannes" loading="lazy">
+        <figcaption>Haarschnitt</figcaption>
+      </figure>
+      <figure class="g2 reveal" style="--d:.08s">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1800&auto=format&fit=crop" alt="Barber-Salon mit drei schwarzen Friseurstühlen vor einer Backsteinwand" loading="lazy">
+        <figcaption>Der Laden</figcaption>
+      </figure>
+      <figure class="g3 reveal" style="--d:.16s">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1800&auto=format&fit=crop" alt="Haarschneidemaschinen, Schere, Kamm und Pomade auf einem dunklen Tuch" loading="lazy">
+        <figcaption>Werkzeug</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertungen -->
+<section class="sec rates" id="bewertungen">
+  <div class="wrap">
+    <div class="rates-head reveal">
+      <span class="kicker">Bewertungen</span>
+      <h2 class="sec-title">Zwei Portale.<br><span class="gold">Zwei starke Zahlen.</span></h2>
+      <p>Unsere Gäste bewerten uns auf Google und auf Treatwell. Darum stehen beide Quellen hier nebeneinander – klar getrennt und ohne Zitate.</p>
+    </div>
+    <div class="rate-grid">
+      <article class="rate-card reveal">
+        <span class="rate-src"><i aria-hidden="true"></i>Google</span>
+        <div class="rate-num">4,5 <small>von 5 Sternen</small></div>
+        <span class="stars" style="--pct:90%" role="img" aria-label="4,5 von 5 Sternen auf Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <p class="rate-count"><b>139 Bewertungen</b> auf Google</p>
+        <p class="rate-note">Durchschnitt aus allen Google-Bewertungen des Profils NovoHairCut, Poing.</p>
+        <a class="rate-link" href="https://www.google.com/maps/search/?api=1&amp;query=NovoHairCut%2C%20Alte%20Gruber%20Str.%202-6%2C%2085586%20Poing" target="_blank" rel="noopener">Auf Google ansehen <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="rate-card reveal" style="--d:.08s">
+        <span class="rate-src"><i aria-hidden="true"></i>Treatwell</span>
+        <div class="rate-num">4,8 <small>von 5 Sternen</small></div>
+        <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen auf Treatwell">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <p class="rate-count"><b>1.489 Bewertungen</b> auf Treatwell</p>
+        <p class="rate-note">Durchschnitt aus allen Treatwell-Bewertungen des Profils NovoHairCut, Poing.</p>
+        <span class="rate-plain">Beide Quellen getrennt genannt – keine Zusammenrechnung.</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">Besuch</span>
+      <h2 class="sec-title">Wo Sie uns <span class="gold">finden.</span></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="panel reveal">
+        <h3>Öffnungszeiten</h3>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="statusText">Mo–Fr 9–19 Uhr · Sa 9–17 Uhr · Sonntag geschlossen</span>
+        </div>
+        <ul class="hours-list">
+          <li class="hours-row" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">09:00 – 19:00 Uhr</span></li>
+          <li class="hours-row" data-day="2"><span class="day">Dienstag <span class="badge">Heute</span></span><span class="time">09:00 – 19:00 Uhr</span></li>
+          <li class="hours-row" data-day="3"><span class="day">Mittwoch <span class="badge">Heute</span></span><span class="time">09:00 – 19:00 Uhr</span></li>
+          <li class="hours-row" data-day="4"><span class="day">Donnerstag <span class="badge">Heute</span></span><span class="time">09:00 – 19:00 Uhr</span></li>
+          <li class="hours-row" data-day="5"><span class="day">Freitag <span class="badge">Heute</span></span><span class="time">09:00 – 19:00 Uhr</span></li>
+          <li class="hours-row" data-day="6"><span class="day">Samstag <span class="badge">Heute</span></span><span class="time">09:00 – 17:00 Uhr</span></li>
+          <li class="hours-row closed" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+        </ul>
+        <p class="note">Der Status wird automatisch aus Ihrer aktuellen Uhrzeit berechnet.</p>
+      </div>
+      <div class="panel contact reveal" style="--d:.08s">
+        <h3>Kontakt</h3>
+        <div class="contact-list">
+          <div class="contact-item">
+            <small>Adresse</small>
+            <p>Alte Gruber Str. 2–6<br>85586 Poing</p>
+          </div>
+          <div class="contact-item">
+            <small>Telefon</small>
+            <a href="tel:+4981212507334">08121 2507334</a>
+          </div>
+          <div class="contact-item">
+            <small>E-Mail</small>
+            <a href="mailto:tugaypolat92@icloud.com">tugaypolat92@icloud.com</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-dark" href="tel:+4981212507334">Anrufen</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Alte%20Gruber%20Str.%202-6%2C%2085586%20Poing" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschlussband -->
+<section class="close-band">
+  <div class="wrap close-in">
+    <h2 class="reveal">Frischer Schnitt gefällig?</h2>
+    <div class="close-right reveal" style="--d:.08s">
+      <a class="close-phone" href="tel:+4981212507334">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        08121 2507334
+      </a>
+      <span>Anrufen oder E-Mail schreiben · Alte Gruber Str. 2–6, Poing</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand"><b>Novo</b><i aria-hidden="true"></i><span>Haircut</span></div>
+      <div class="foot-meta">
+        <span>Alte Gruber Str. 2–6, 85586 Poing</span>
+        <a href="tel:+4981212507334">08121 2507334</a>
+        <a href="mailto:tugaypolat92@icloud.com">tugaypolat92@icloud.com</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Anrufleiste (mobil) -->
+<a class="callbar" href="tel:+4981212507334" aria-label="NovoHairCut anrufen: 08121 2507334">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Termin anrufen · 08121 2507334</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Mo–Fr 9–19, Sa 9–17, So geschlossen ---------- */
+  var HOURS = {
+    0: null,
+    1: [9 * 60, 19 * 60],
+    2: [9 * 60, 19 * 60],
+    3: [9 * 60, 19 * 60],
+    4: [9 * 60, 19 * 60],
+    5: [9 * 60, 19 * 60],
+    6: [9 * 60, 17 * 60]
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 7; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var rows = document.querySelectorAll('.hours-row');
+    for(var j = 0; j < rows.length; j++){
+      rows[j].classList.toggle('today', Number(rows[j].getAttribute('data-day')) === day);
+    }
+  }
+
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>

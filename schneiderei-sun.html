@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schneiderei Sun – Änderungsschneiderei in Haar | Münchener Straße 26</title>
+<meta name="description" content="Schneiderei Sun in Haar: Änderungen, Brautkleider, Anzüge und Reparaturen. Münchener Straße 26, 85540 Haar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e8dfd0'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-style='italic' font-size='42' text-anchor='middle' fill='%23151410'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --beige:#e8dfd0;
+  --beige-2:#f0e9dc;
+  --paper:#f5efe4;
+  --ink:#151410;
+  --ink-2:#1d1b15;
+  --muted:#6b6253;
+  --line:rgba(21,20,15,.24);
+  --line-soft:rgba(21,20,15,.13);
+  --on-dark:#e8dfd0;
+  --on-dark-dim:#b9b09f;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Instrument Sans','Helvetica Neue',Arial,sans-serif;font-weight:400;font-size:1rem;line-height:1.7;
+  color:var(--ink);background:var(--beige);
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+::selection{background:var(--ink);color:var(--beige)}
+
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ---------- Typo ---------- */
+.label{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:.66rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);
+}
+.label::before{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.label.center::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.label.on-dark{color:var(--on-dark)}
+.h2{
+  font-family:'DM Serif Display',Georgia,'Times New Roman',serif;font-weight:400;
+  font-size:clamp(2.3rem,4.8vw,4.3rem);line-height:1.05;letter-spacing:-.005em;
+  margin-top:14px;text-wrap:balance;
+}
+.h2 em{font-style:italic}
+.lead{margin-top:14px;color:var(--muted);font-size:1.02rem;line-height:1.8;max-width:48ch}
+.sec{padding:clamp(70px,8.4vw,120px) 0;position:relative}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:50px;padding:0 26px;border-radius:0;
+  font-family:'Instrument Sans',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease);
+}
+.btn svg{width:15px;height:15px;flex:none}
+.btn-ink{background:var(--ink);color:var(--beige);border:1px solid var(--ink)}
+.btn-ink:hover{background:var(--ink-2);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-line:hover{background:rgba(21,20,15,.08);transform:translateY(-2px)}
+.btn-beige{background:var(--beige);color:var(--ink);border:1px solid var(--beige)}
+.btn-beige:hover{background:#fff;transform:translateY(-2px)}
+.btn-outline-dark{background:transparent;color:var(--beige);border:1px solid rgba(232,223,208,.55)}
+.btn-outline-dark:hover{background:rgba(232,223,208,.12);border-color:var(--beige);transform:translateY(-2px)}
+
+/* ---------- Navigation ---------- */
+.nav-wrap{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  background:rgba(232,223,208,.9);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:1320px;margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;gap:clamp(12px,3vw,38px)}
+.brand{display:inline-flex;align-items:baseline;gap:7px;margin-right:auto;line-height:1;white-space:nowrap}
+.brand b{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:1.42rem;letter-spacing:.005em;color:var(--ink)}
+.brand i{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:1.42rem;color:var(--ink)}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,30px)}
+.nav-links a{position:relative;padding:6px 0;font-size:.66rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);opacity:.78;transition:opacity .25s}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav-links a:hover{opacity:1}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-call{
+  display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 17px;
+  background:var(--ink);color:var(--beige);
+  font-size:.7rem;font-weight:600;letter-spacing:.14em;white-space:nowrap;
+  transition:background .25s,transform .25s var(--ease);
+}
+.nav-call:hover{background:var(--ink-2);transform:translateY(-1px)}
+.nav-call svg{width:13px;height:13px;flex:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  min-height:100vh;min-height:100svh;background:var(--beige);
+}
+.hero-copy{
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  padding:132px 36px 78px max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)));
+}
+.hero-kicker{animation:rise .9s var(--ease) .08s both}
+.hero-title{
+  font-family:'DM Serif Display',Georgia,'Times New Roman',serif;font-weight:400;
+  font-size:clamp(2.9rem,7vw,7.1rem);line-height:.95;letter-spacing:-.01em;color:var(--ink);
+  margin-top:20px;animation:rise 1.05s var(--ease) .16s both;
+}
+.hero-title span{display:block}
+.hero-title .t2{font-style:italic;padding-left:.06em}
+.hero-sub{
+  margin-top:20px;max-width:36ch;color:var(--ink);opacity:.9;
+  font-size:clamp(1rem,1.3vw,1.14rem);line-height:1.65;
+  animation:rise 1s var(--ease) .32s both;
+}
+.hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:22px;animation:rise 1s var(--ease) .44s both}
+.rating-line{display:inline-flex;align-items:center;flex-wrap:wrap;gap:5px 11px}
+.rating-line strong{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:1.72rem;line-height:1;color:var(--ink)}
+.rating-line .cnt{font-size:.86rem;color:var(--muted);font-weight:500}
+.stars{--pct:100%;position:relative;display:inline-flex;font-size:16px;line-height:0;color:var(--ink)}
+.stars .bg{display:flex;gap:.16em;color:rgba(21,20,15,.2)}
+.stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
+.stars .row{display:flex;gap:.16em;width:max-content}
+.stars svg{width:1em;height:1em;flex:none;display:block}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-addr{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:500;color:var(--muted);letter-spacing:.02em}
+.hero-addr svg{width:14px;height:14px;flex:none;color:var(--ink)}
+.hero-addr b{color:var(--ink);font-weight:600}
+.hero-photo{position:relative;min-height:0}
+.imgwrap{position:absolute;top:24px;right:24px;bottom:24px;left:0;overflow:hidden;border:1px solid rgba(21,20,15,.85);background:#2a2620}
+.imgwrap img{width:100%;height:100%;object-fit:cover;object-position:center 28%;transform:scale(1.05);animation:heroZoom 2.6s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.imgwrap::after{content:"";position:absolute;inset:10px;border:1px dashed rgba(232,223,208,.7);pointer-events:none}
+.hero-tag{
+  position:absolute;left:20px;bottom:46px;z-index:2;transform:rotate(-2.2deg);
+  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;
+  background:var(--beige);border:1px solid var(--ink);
+  font-size:.58rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);
+  box-shadow:3px 3px 0 rgba(21,20,15,.35);
+}
+.hero-tag::before{content:"";width:14px;height:1px;background:var(--ink);flex:none}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* ---------- Maßband ---------- */
+.tape{position:relative;background:var(--ink);color:var(--beige);padding:24px 0}
+.tape::before,.tape::after{content:"";position:absolute;left:0;right:0;height:9px;pointer-events:none}
+.tape::before{top:5px;background:repeating-linear-gradient(90deg,rgba(232,223,208,.55) 0 1px,transparent 1px 12px)}
+.tape::after{bottom:5px;background:repeating-linear-gradient(90deg,rgba(232,223,208,.55) 0 1px,transparent 1px 12px)}
+.tape ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 22px;padding:0 var(--pad)}
+.tape li{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:clamp(1.02rem,1.5vw,1.28rem);line-height:1.3;white-space:nowrap}
+.tape li + li::before{content:"·";margin-right:22px;font-style:normal;opacity:.6}
+
+/* ---------- Leistungen ---------- */
+.offer-head{text-align:center;max-width:720px;margin:0 auto}
+.offer-head .lead{margin-left:auto;margin-right:auto}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,34px);margin-top:clamp(38px,5vw,62px);padding:6px clamp(4px,1.4vw,16px)}
+.card{
+  position:relative;padding:clamp(26px,3vw,40px) clamp(22px,3vw,42px);
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:7px 7px 0 rgba(21,20,15,.1);
+  transition:transform .4s var(--ease),box-shadow .4s;
+}
+.card::before{content:"";position:absolute;inset:9px;border:1px dashed rgba(21,20,15,.38);pointer-events:none}
+.card:nth-child(odd){transform:rotate(-.55deg)}
+.card:nth-child(even){transform:rotate(.5deg)}
+.card:hover{transform:rotate(0deg) translateY(-4px);box-shadow:10px 12px 0 rgba(21,20,15,.16)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.card-num{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-size:1.5rem;line-height:1;color:var(--ink)}
+.card-ico{width:44px;height:44px;color:var(--ink);flex:none}
+.card-ico svg{width:100%;height:100%}
+.card h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.1;letter-spacing:-.005em;margin-top:20px}
+.card p{margin-top:10px;color:var(--muted);font-size:.97rem;line-height:1.72;max-width:36ch}
+
+/* ---------- Atelier ---------- */
+.atelier{background:var(--paper);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.at-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pull{
+  font-family:'DM Serif Display',Georgia,serif;font-style:italic;
+  font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1.25;letter-spacing:-.005em;
+  margin-top:18px;padding-left:22px;border-left:2px solid var(--ink);
+}
+.at-copy p.body{margin-top:18px;color:var(--muted);font-size:1rem;line-height:1.85;max-width:46ch}
+.at-sign{margin-top:20px;display:inline-flex;align-items:center;gap:10px;font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ink)}
+.at-sign::before{content:"";width:26px;height:1px;background:var(--ink);flex:none}
+.at-collage{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,20px)}
+.at-collage figure{margin:0}
+.at-collage .wide{grid-column:1 / -1}
+.at-collage .frame{overflow:hidden;border:1px solid var(--line);background:#d9d0c0}
+.at-collage .wide .frame{aspect-ratio:16/9.6}
+.at-collage figure:not(.wide) .frame{aspect-ratio:4/3.3}
+.at-collage img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.at-collage figure:hover img{transform:scale(1.04)}
+.at-collage figcaption{margin-top:8px;font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.at-collage figcaption b{font-family:'DM Serif Display',Georgia,serif;font-style:italic;font-weight:400;font-size:.86rem;letter-spacing:.02em;color:var(--ink);margin-right:6px}
+
+/* ---------- Bewertung ---------- */
+.rates{background:var(--ink);color:var(--beige);text-align:center}
+.rates-inner{position:relative;max-width:860px;margin:0 auto;padding:clamp(34px,5vw,64px) clamp(20px,4vw,60px);border:1px dashed rgba(232,223,208,.4)}
+.rates .label{justify-content:center}
+.rates .label::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.rev-num{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(6rem,15vw,12.6rem);line-height:.9;letter-spacing:-.01em;color:var(--beige);margin-top:14px}
+.rates .stars{margin-top:8px;font-size:24px;color:var(--beige)}
+.rates .stars .bg{color:rgba(232,223,208,.25)}
+.rev-count{margin-top:14px;font-size:1rem;color:var(--beige);font-weight:500}
+.rev-count b{font-weight:600}
+.rev-text{margin:10px auto 0;max-width:42ch;color:var(--on-dark-dim);font-size:.98rem;line-height:1.8}
+.rev-link{
+  display:inline-flex;align-items:center;gap:10px;margin-top:24px;min-height:48px;padding:0 22px;
+  border:1px solid rgba(232,223,208,.55);color:var(--beige);
+  font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  transition:background .25s,color .25s,border-color .25s;
+}
+.rev-link:hover{background:var(--beige);color:var(--ink);border-color:var(--beige)}
+.rev-link span{transition:transform .3s var(--ease)}
+.rev-link:hover span{transform:translateX(4px)}
+
+/* ---------- Besuch ---------- */
+.visit-head{max-width:760px}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,80px);margin-top:clamp(30px,3.8vw,48px);align-items:start}
+.v-title{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(1.5rem,2.2vw,1.95rem);line-height:1.1}
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:8px 14px;
+  border:1px solid var(--ink);color:var(--ink);font-size:.8rem;font-weight:500;
+  transition:background .3s,color .3s,border-color .3s;
+}
+.status .dot{width:7px;height:7px;border-radius:50%;background:var(--ink);flex:none;transition:background .3s}
+.status.is-open{background:var(--ink);color:var(--beige)}
+.status.is-open .dot{background:var(--beige);animation:pulse 1.9s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(232,223,208,.5)}50%{box-shadow:0 0 0 5px rgba(232,223,208,0)}}
+.hours-list{margin-top:20px;border-top:1px solid var(--ink)}
+.hours-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 10px;margin:0 -10px;border-bottom:1px solid var(--line);transition:background .3s,color .3s}
+.hours-row .day{display:inline-flex;align-items:center;gap:10px;font-size:.92rem;font-weight:500;letter-spacing:.02em;white-space:nowrap}
+.hours-row .time{font-size:.94rem;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours-row.closed .day{color:var(--muted)}
+.hours-row.closed .time{color:var(--muted);font-style:italic}
+.hours-row .badge{
+  display:none;padding:2px 8px;background:var(--beige);color:var(--ink);
+  font-size:.5rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-style:normal;line-height:1.8;
+}
+.hours-row.today{background:var(--ink);border-bottom-color:var(--ink)}
+.hours-row.today .day,.hours-row.today .time{color:var(--beige)}
+.hours-row.today.closed .day{color:var(--beige)}
+.hours-row.today.closed .time{color:var(--on-dark-dim)}
+.hours-row.today .badge{display:inline-block}
+.visit-note{margin-top:16px;font-size:.8rem;color:var(--muted);line-height:1.6}
+.v-contact{border-left:1px solid var(--ink);padding-left:clamp(22px,3.6vw,56px)}
+.c-addr{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(1.4rem,2.2vw,1.8rem);line-height:1.3;letter-spacing:-.005em;margin-top:14px}
+.c-phone{display:inline-block;margin-top:20px;font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.7rem,2.9vw,2.4rem);line-height:1.1;color:var(--ink);border-bottom:1px solid rgba(21,20,15,.55);padding-bottom:3px;transition:border-color .25s}
+.c-phone:hover{border-color:var(--ink)}
+.c-mail{display:inline-block;margin-top:16px;font-size:.95rem;color:var(--ink);border-bottom:1px solid var(--line);transition:border-color .25s;overflow-wrap:anywhere}
+.c-mail:hover{border-color:var(--ink)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+/* ---------- Abschluss ---------- */
+.closing{background:var(--beige);text-align:center;padding:clamp(64px,8vw,112px) 0}
+.closing-in{max-width:760px;margin:0 auto;padding:clamp(34px,5vw,60px) clamp(16px,4vw,40px);border-top:1px dashed rgba(21,20,15,.5);border-bottom:1px dashed rgba(21,20,15,.5)}
+.closing .label{justify-content:center}
+.closing .label::after{content:"";width:30px;height:1px;background:currentColor;flex:none}
+.closing h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;font-size:clamp(2.6rem,6.4vw,5.4rem);line-height:1.02;letter-spacing:-.01em;margin-top:14px}
+.closing h2 em{font-style:italic}
+.closing p{margin:16px auto 0;max-width:42ch;color:var(--muted);font-size:1.02rem;line-height:1.8}
+.closing-phone{
+  display:inline-flex;align-items:center;gap:12px;margin-top:22px;
+  font-family:'DM Serif Display',Georgia,serif;font-size:clamp(1.8rem,4.2vw,3.4rem);line-height:1;color:var(--ink);
+  padding-bottom:6px;border-bottom:1px solid rgba(21,20,15,.55);transition:border-color .25s;
+}
+.closing-phone:hover{border-color:var(--ink)}
+.closing-phone svg{width:clamp(22px,2.6vw,34px);height:clamp(22px,2.6vw,34px);flex:none}
+.closing-meta{display:block;margin-top:16px;font-size:.7rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(36px,4.8vw,54px) 0 clamp(32px,3.8vw,44px)}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:flex-end}
+.foot-brand{font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:var(--beige);line-height:1}
+.foot-brand em{font-style:italic}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:.82rem}
+.foot-meta a{transition:color .25s}
+.foot-meta a:hover{color:var(--beige)}
+.disclaimer{margin-top:24px;padding-top:18px;border-top:1px dashed rgba(232,223,208,.22);font-size:.76rem;line-height:1.7;color:#938b7c;max-width:760px}
+
+/* ---------- Sticky-Leiste ---------- */
+.callbar{display:none}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .at-grid{grid-template-columns:1fr;gap:34px}
+  .at-copy{order:1}
+  .at-collage{order:0}
+  .visit-grid{grid-template-columns:1fr;gap:34px}
+  .v-contact{border-left:0;padding-left:0;border-top:1px solid var(--ink);padding-top:26px}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:76px}
+  .nav-in{height:62px}
+  .nav-links{display:none}
+  .hero{display:flex;flex-direction:column;min-height:0}
+  .hero-photo{order:-1;position:relative;height:40svh;flex:none}
+  .imgwrap{position:absolute;inset:0;border:0;border-bottom:1px solid rgba(21,20,15,.85)}
+  .imgwrap::after{inset:8px}
+  .hero-tag{left:auto;right:14px;bottom:14px;transform:rotate(-1.6deg)}
+  .hero-copy{padding:24px 20px 22px;justify-content:flex-start}
+  body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+  .callbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    height:calc(58px + env(safe-area-inset-bottom));padding:0 16px env(safe-area-inset-bottom);
+    background:var(--ink);color:var(--beige);
+    font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+    box-shadow:0 -10px 26px rgba(0,0,0,.28);
+    transition:background .22s;
+  }
+  .callbar:active{background:var(--ink-2)}
+  .callbar svg{width:16px;height:16px;flex:none}
+  .callbar span{white-space:nowrap}
+}
+@media (max-width:640px){
+  .hero-photo{height:32svh}
+  .hero-title{font-size:clamp(2.9rem,12vw,4.6rem);margin-top:12px}
+  .hero-sub{margin-top:12px;font-size:1rem;line-height:1.55;max-width:32ch}
+  .hero-row{margin-top:14px;gap:12px}
+  .hero-cta{width:100%;gap:9px}
+  .hero-cta .btn{flex:1 1 0;min-width:0;padding:0 8px;letter-spacing:.16em}
+  .cards{grid-template-columns:1fr;gap:22px;padding:6px}
+  .card:nth-child(odd){transform:rotate(-.35deg)}
+  .card:nth-child(even){transform:rotate(.3deg)}
+  .visit-actions .btn{flex:1 1 0;min-width:0;padding:0 8px}
+  .tape ul{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;text-align:center}
+  .tape li + li::before{display:none}
+}
+@media (max-width:380px){
+  .nav-in{height:58px;padding:0 14px}
+  .brand b,.brand i{font-size:1.16rem}
+  .nav-call{padding:0 11px;min-height:38px;font-size:.62rem;letter-spacing:.06em;gap:6px}
+  .nav-call svg{width:12px;height:12px}
+  .hero-photo{height:28svh}
+  .hero-tag{padding:6px 9px;font-size:.5rem;letter-spacing:.16em;gap:6px}
+  .hero-copy{padding:18px 16px 16px}
+  .hero-kicker{font-size:.56rem;letter-spacing:.2em;gap:8px}
+  .hero-kicker::before{width:20px}
+  .hero-title{font-size:12.8vw;margin-top:10px}
+  .hero-sub{font-size:.94rem;margin-top:9px;line-height:1.5}
+  .hero-row{margin-top:11px;gap:10px}
+  .rating-line{gap:4px 8px}
+  .rating-line strong{font-size:1.46rem}
+  .rating-line .cnt{font-size:.72rem;letter-spacing:-.01em}
+  .stars{font-size:13px}
+  .hero-cta{gap:8px}
+  .btn{min-height:44px;padding:0 12px;font-size:.64rem;letter-spacing:.14em}
+  .hero-addr{font-size:.72rem;gap:6px}
+  .hero-addr svg{width:12px;height:12px}
+  .tape{padding:20px 0}
+  .tape ul{gap:2px 8px}
+  .h2{font-size:2rem}
+  .card{padding:24px 18px 22px}
+  .card h3{font-size:1.55rem;margin-top:14px}
+  .card p{font-size:.92rem}
+  .hours-row{padding:11px 8px;margin:0 -8px;gap:8px}
+  .hours-row .day{font-size:.84rem;gap:7px}
+  .hours-row .time{font-size:.82rem}
+  .hours-row .badge{font-size:.46rem;padding:2px 6px;letter-spacing:.14em}
+  .status{font-size:.72rem;padding:7px 11px;gap:8px}
+  .c-phone{font-size:1.6rem}
+  .c-addr{font-size:1.32rem}
+  .rev-num{font-size:5.4rem}
+  .rates .stars{font-size:20px}
+  .rates-inner{padding:28px 14px}
+  .closing-phone{font-size:1.66rem;gap:10px}
+  .closing-meta{letter-spacing:.14em;font-size:.62rem}
+  .callbar{font-size:.62rem;letter-spacing:.14em;padding:0 8px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+  .imgwrap img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="nav-wrap">
+  <div class="nav-in">
+    <a class="brand" href="#start" aria-label="Schneiderei Sun – zum Seitenanfang">
+      <b>Schneiderei</b><i>Sun</i>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#bewertung">Bewertung</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="nav-call" href="tel:+498920318776">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      089 20318776
+    </a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="start">
+  <div class="hero-copy">
+    <span class="label hero-kicker">Änderungsschneiderei · Haar</span>
+    <h1 class="hero-title">
+      <span class="t1">Schneiderei</span>
+      <span class="t2">Sun</span>
+    </h1>
+    <p class="hero-sub">Änderungen, Brautkleider, Anzüge und Reparaturen – aus unserem Atelier in Haar.</p>
+    <div class="hero-row">
+      <div class="rating-line">
+        <span class="stars" style="--pct:100%" role="img" aria-label="5,0 von 5 Sternen bei Google">
+          <span class="bg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="fg" aria-hidden="true">
+            <span class="row">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+          </span>
+        </span>
+        <strong>5,0</strong>
+        <span class="cnt">29 Bewertungen bei Google</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-ink" href="tel:+498920318776">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          Anrufen
+        </a>
+        <a class="btn btn-line" href="mailto:schneidereisun@gmail.com">E-Mail</a>
+      </div>
+      <p class="hero-addr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <span><b>Münchener Straße 26</b> · 85540 Haar</span>
+      </p>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="imgwrap">
+      <img src="https://images.unsplash.com/photo-1598808503746-f34c53b9323e?q=80&w=1600&auto=format&fit=crop" alt="Dunkler Herrenanzug mit Ansteckblume auf einer Schneiderpuppe vor Ziegelwand" fetchpriority="high">
+    </div>
+    <span class="hero-tag">Atelier in Haar</span>
+  </div>
+</section>
+
+<!-- Maßband -->
+<div class="tape" aria-hidden="true">
+  <ul>
+    <li>Änderungen</li>
+    <li>Brautkleider</li>
+    <li>Anzüge</li>
+    <li>Reparaturen</li>
+  </ul>
+</div>
+
+<!-- Leistungen -->
+<section class="sec" id="leistungen">
+  <div class="wrap">
+    <div class="offer-head reveal">
+      <span class="label center">Leistungen</span>
+      <h2 class="h2">Vier Handgriffe, <em>die sitzen.</em></h2>
+      <p class="lead">Was wir in der Schneiderei für Sie machen – vom Saum bis zum ganzen Anzug.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-top">
+          <span class="card-num" aria-hidden="true">01</span>
+          <span class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5L17 7"/><path d="M17 7l2-2"/><path d="M15 9l3 3"/><path d="M4.5 19.5c0-4.2 2-6.4 5.2-6.4 2.2 0 3.3-1.1 3.3-3.1 0-2.2 1.6-4 3.8-4"/></svg>
+          </span>
+        </div>
+        <h3>Änderungen</h3>
+        <p>Kürzen, enger machen, weiten – damit die Passform stimmt.</p>
+      </article>
+      <article class="card reveal" style="--d:.06s">
+        <div class="card-top">
+          <span class="card-num" aria-hidden="true">02</span>
+          <span class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1.3 4.2 3.4 11.6c.3 1.1-.5 2.2-1.7 2.2H8.6c-1.2 0-2-1.1-1.7-2.2l3.4-11.6z"/><path d="M9 3c0 2 1.4 3.2 3 3.2S15 5 15 3"/><path d="M10.4 7.2c.5.9 1.1 1.3 1.6 1.3s1.1-.4 1.6-1.3"/></svg>
+          </span>
+        </div>
+        <h3>Brautkleider</h3>
+        <p>Änderungen am Brautkleid – mit Ruhe und Sorgfalt.</p>
+      </article>
+      <article class="card reveal" style="--d:.12s">
+        <div class="card-top">
+          <span class="card-num" aria-hidden="true">03</span>
+          <span class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12l7.5-4.2v8.4L12 12z"/><path d="M12 12L4.5 7.8v8.4L12 12z"/><circle cx="12" cy="12" r="1.7"/></svg>
+          </span>
+        </div>
+        <h3>Anzüge</h3>
+        <p>Anzüge anpassen lassen, bis alles sitzt.</p>
+      </article>
+      <article class="card reveal" style="--d:.18s">
+        <div class="card-top">
+          <span class="card-num" aria-hidden="true">04</span>
+          <span class="card-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><path d="M11.4 9.4h.01M14.6 11.4h.01M11.4 14.6h.01M9.4 11.4h.01"/></svg>
+          </span>
+        </div>
+        <h3>Reparaturen</h3>
+        <p>Reißverschluss, Saum oder Naht – wir bringen es in Ordnung.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Atelier -->
+<section class="sec atelier" id="atelier">
+  <div class="wrap at-grid">
+    <div class="at-copy reveal">
+      <span class="label">Atelier</span>
+      <h2 class="h2">Mit Maß und <em>Geduld.</em></h2>
+      <p class="pull">Gut sitzen ist kein Zufall – es ist Handarbeit.</p>
+      <p class="body">In unserer Schneiderei in Haar kümmern wir uns um Ihre Kleidung: Wir messen, stecken ab und nähen, bis das Stück wirklich passt. Ob ein Lieblingshemd, ein Anzug oder ein Brautkleid – bringen Sie es einfach mit.</p>
+      <span class="at-sign">Schneiderei Sun · Münchener Straße 26</span>
+    </div>
+    <div class="at-collage reveal" style="--d:.1s">
+      <figure class="wide">
+        <div class="frame"><img src="https://images.unsplash.com/photo-1534126511673-b6899657816a?q=80&w=1600&auto=format&fit=crop" alt="Handwerker in Schürze arbeitet konzentriert an einer Nähmaschine" loading="lazy"></div>
+        <figcaption><b>01</b> An der Maschine</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=900&auto=format&fit=crop" alt="Kleiderbügel mit Kleidern in Beige- und Brauntönen neben Pampasgras" loading="lazy"></div>
+        <figcaption><b>02</b> Stoffe und Kleider</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="https://images.unsplash.com/photo-1593030103066-0093718efeb9?q=80&w=900&auto=format&fit=crop" alt="Mann im blauen Sakko richtet seinen Ärmel" loading="lazy"></div>
+        <figcaption><b>03</b> Anzüge</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Bewertung -->
+<section class="sec rates" id="bewertung">
+  <div class="wrap">
+    <div class="rates-inner reveal">
+      <span class="label on-dark">Google</span>
+      <div class="rev-num">5,0</div>
+      <span class="stars" style="--pct:100%" role="img" aria-label="5,0 von 5 Sternen bei Google">
+        <span class="bg" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+        </span>
+        <span class="fg" aria-hidden="true">
+          <span class="row">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+        </span>
+      </span>
+      <p class="rev-count"><b>29 Bewertungen</b> bei Google</p>
+      <p class="rev-text">Fünf von fünf Sternen, 29 Mal. Über dieses Echo freuen wir uns – und über jede Empfehlung, die Sie weitertragen.</p>
+      <a class="rev-link" href="https://www.google.com/maps/search/?api=1&amp;query=Schneiderei%20Sun%2C%20M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch -->
+<section class="sec visit" id="besuch">
+  <div class="wrap">
+    <div class="visit-head reveal">
+      <span class="label">Besuch</span>
+      <h2 class="h2">Kommen Sie <em>vorbei.</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="reveal">
+        <h3 class="v-title">Öffnungszeiten</h3>
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="statusText">Mo–Do 9–18 Uhr · Sa 9–14 Uhr · Freitag &amp; Sonntag geschlossen</span>
+        </div>
+        <ul class="hours-list">
+          <li class="hours-row" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">09:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="2"><span class="day">Dienstag <span class="badge">Heute</span></span><span class="time">09:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="3"><span class="day">Mittwoch <span class="badge">Heute</span></span><span class="time">09:00 – 18:00 Uhr</span></li>
+          <li class="hours-row" data-day="4"><span class="day">Donnerstag <span class="badge">Heute</span></span><span class="time">09:00 – 18:00 Uhr</span></li>
+          <li class="hours-row closed" data-day="5"><span class="day">Freitag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+          <li class="hours-row" data-day="6"><span class="day">Samstag <span class="badge">Heute</span></span><span class="time">09:00 – 14:00 Uhr</span></li>
+          <li class="hours-row closed" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">geschlossen</span></li>
+        </ul>
+        <p class="visit-note">Der Status wird automatisch aus Ihrer aktuellen Uhrzeit berechnet. Freitag und Sonntag bleibt das Atelier geschlossen.</p>
+      </div>
+      <div class="v-contact reveal" style="--d:.08s">
+        <span class="label">Kontakt</span>
+        <p class="c-addr">Münchener Straße 26<br>85540 Haar</p>
+        <a class="c-phone" href="tel:+498920318776">089 20318776</a><br>
+        <a class="c-mail" href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a>
+        <div class="visit-actions">
+          <a class="btn btn-ink" href="tel:+498920318776">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Anrufen
+          </a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Route öffnen
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Abschluss -->
+<section class="closing">
+  <div class="wrap">
+    <div class="closing-in">
+      <span class="label reveal">Schneiderei Sun</span>
+      <h2 class="reveal" style="--d:.05s">Bis bald im <em>Atelier.</em></h2>
+      <p class="reveal" style="--d:.1s">Bringen Sie Ihr Lieblingsstück vorbei – wir schauen es uns an und sagen Ihnen, was möglich ist.</p>
+      <a class="closing-phone reveal" style="--d:.15s" href="tel:+498920318776">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        089 20318776
+      </a>
+      <span class="closing-meta reveal" style="--d:.2s">Münchener Straße 26 · 85540 Haar · Mo–Do 9–18, Sa 9–14 Uhr</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">Schneiderei <em>Sun</em></div>
+      <div class="foot-meta">
+        <span>Münchener Straße 26, 85540 Haar</span>
+        <a href="tel:+498920318776">089 20318776</a>
+        <a href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a>
+      </div>
+    </div>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder sind Symbolbilder und werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+  </div>
+</footer>
+
+<!-- Sticky-Leiste (mobil) -->
+<a class="callbar" href="tel:+498920318776" aria-label="Schneiderei Sun anrufen: 089 20318776">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+  <span>Anrufen · 089 20318776</span>
+</a>
+
+<script>
+(function(){
+  /* ---------- Öffnungszeiten: Mo–Do 9–18, Sa 9–14, Fr & So geschlossen ---------- */
+  var HOURS = {
+    0: null,
+    1: [9 * 60, 18 * 60],
+    2: [9 * 60, 18 * 60],
+    3: [9 * 60, 18 * 60],
+    4: [9 * 60, 18 * 60],
+    5: null,
+    6: [9 * 60, 14 * 60]
+  };
+  var DAYS = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+
+  function fmt(min){
+    var h = Math.floor(min / 60), m = min % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ' Uhr';
+  }
+
+  function updateHours(){
+    var statusEl = document.getElementById('status');
+    var textEl = document.getElementById('statusText');
+    if(!statusEl || !textEl) return;
+
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = HOURS[day];
+    var isOpen = false;
+    var text;
+
+    if(today && mins >= today[0] && mins < today[1]){
+      isOpen = true;
+      text = 'Jetzt geöffnet · bis ' + fmt(today[1]);
+    } else {
+      var nextDay = day, nextOpen = today, diff = 0;
+      if(!(today && mins < today[0])){
+        for(var i = 1; i <= 7; i++){
+          var d = (day + i) % 7;
+          if(HOURS[d]){ nextDay = d; nextOpen = HOURS[d]; diff = i; break; }
+        }
+      }
+      if(diff === 0){
+        text = 'Jetzt geschlossen · öffnet heute um ' + fmt(nextOpen[0]);
+      } else if(diff === 1){
+        text = 'Jetzt geschlossen · öffnet morgen um ' + fmt(nextOpen[0]);
+      } else {
+        text = 'Jetzt geschlossen · öffnet ' + DAYS[nextDay] + ' um ' + fmt(nextOpen[0]);
+      }
+    }
+
+    statusEl.classList.toggle('is-open', isOpen);
+    statusEl.classList.toggle('is-closed', !isOpen);
+    textEl.textContent = text;
+
+    var rows = document.querySelectorAll('.hours-row');
+    for(var j = 0; j < rows.length; j++){
+      rows[j].classList.toggle('today', Number(rows[j].getAttribute('data-day')) === day);
+    }
+  }
+
+  updateHours();
+  setInterval(updateHours, 30000);
+
+  /* ---------- Sanfte Scroll-Animationen ---------- */
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if(!('IntersectionObserver' in window) || reduce){
+    for(var k = 0; k < items.length; k++) items[k].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
+    for(var n = 0; n < items.length; n++) io.observe(items[n]);
+  }
+})();
+</script>
+</body>
+</html>
