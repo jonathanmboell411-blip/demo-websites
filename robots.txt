@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jonathanmboell411-blip.github.io/demo-websites/sitemap.xml
