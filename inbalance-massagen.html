@@ -297,7 +297,7 @@ fieldset{border:0;margin-bottom:18px;min-width:0}
 }
 .hours-row .day{display:inline-flex;align-items:center;gap:9px;font-weight:500}
 .hours-row .time{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.hours-row.closed .day,.hours-row.closed .time{color:#7c857d;font-weight:400}
+.hours-row.closed .day,.hours-row.closed .time{color:#5c665e;font-weight:400}
 .hours-row .badge{
   display:none;font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
   background:var(--sage-deep);color:var(--linen);padding:2px 7px;border-radius:3px;line-height:1.5;
@@ -442,6 +442,8 @@ footer :focus-visible{outline-color:#f0d9a8}
 .phone-card .btn{white-space:normal}
 .phone-card .form-note{margin:0;font-size:.86rem;color:var(--muted)}
 @media(max-width:560px){.phone-card .btn{width:100%;justify-content:center}}
+html{color-scheme:light}
+a,button,summary,input,select,textarea{touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -580,13 +582,13 @@ footer :focus-visible{outline-color:#f0d9a8}
       <div class="band-grid">
         <figure>
           <div class="ph a">
-            <img src="assets/maps/inbalance-massagen-1.jpg" width="1200" height="800" alt="Behandlungsraum mit Massageliege und warmem Licht" decoding="async">
+            <img loading="lazy" src="assets/maps/inbalance-massagen-1.jpg" width="1200" height="800" alt="Behandlungsraum mit Massageliege und warmem Licht" decoding="async">
           </div>
           <figcaption>Behandlungsraum · Foto: Google Maps · Vorschau-Foto</figcaption>
         </figure>
         <figure>
           <div class="ph b">
-            <img src="assets/maps/inbalance-massagen-2.jpg" width="800" height="1200" alt="Spiegel und Orchidee auf einem Sideboard" decoding="async">
+            <img loading="lazy" src="assets/maps/inbalance-massagen-2.jpg" width="800" height="1200" alt="Spiegel und Orchidee auf einem Sideboard" decoding="async">
           </div>
           <figcaption>Empfang · Foto: Google Maps · Vorschau-Foto</figcaption>
         </figure>
@@ -795,7 +797,7 @@ footer :focus-visible{outline-color:#f0d9a8}
     <div class="wrap legal-wrap">
       <article id="impressum" aria-labelledby="impressum-h">
         <h2 id="impressum-h">Impressum</h2>
-        <p class="legal-note">Dieser Bereich ist für die Demo vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen. Nichts davon ist erfunden.</p>
+        <p class="legal-note">Dieser Bereich ist für den Entwurf vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen. Nichts davon ist erfunden.</p>
 
         <h3>Angaben gemäß § 5 DDG</h3>
         <p>InBalance Massagen<br>Ottobrunner Str. 24<br>85640 Putzbrunn<br>Deutschland</p>
@@ -818,7 +820,7 @@ footer :focus-visible{outline-color:#f0d9a8}
         <p>Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle: <span class="openmark">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></p>
 
         <h3>Urheberrecht und Haftung</h3>
-        <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Texte und Gestaltung dienen der Vorschau. Die Demo zeigt derzeit Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift). Sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt; eine Nutzungslizenz für diese Fotos wird nicht behauptet. Für die Inhalte der verlinkten Seiten (z. B. Google Maps) sind die jeweiligen Anbieter verantwortlich.</p>
+        <p>Diese Seite ist ein unverbindlicher Entwurf. Texte und Gestaltung dienen der Vorschau. Die Seite zeigt derzeit Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift). Sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt; eine Nutzungslizenz für diese Fotos wird nicht behauptet. Für die Inhalte der verlinkten Seiten (z. B. Google Maps) sind die jeweiligen Anbieter verantwortlich.</p>
       </article>
 
       <article id="datenschutz" aria-labelledby="datenschutz-h">
@@ -848,7 +850,7 @@ footer :focus-visible{outline-color:#f0d9a8}
         <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit. Zudem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständige Behörde: <span class="openmark">vom Betrieb zu ergänzen</span>.</p>
 
         <h3>6. Stand</h3>
-        <p>Dieser Datenschutz-Entwurf wurde am 26.12.2026 für die Demo erstellt und muss vor der Veröffentlichung an die tatsächlichen Verhältnisse angepasst werden.</p>
+        <p>Dieser Datenschutz-Entwurf wurde am 26.12.2026 für diese Website erstellt und muss vor der Veröffentlichung an die tatsächlichen Verhältnisse angepasst werden.</p>
       </article>
     </div>
   </section>
@@ -873,7 +875,7 @@ footer :focus-visible{outline-color:#f0d9a8}
           <a href="#anfrage">Terminanfrage</a>
           <a href="#besuch">Zeiten und Anfahrt</a>
           <a href="#fragen">Fragen</a>
-          <a href="index.html">Demo-Übersicht</a>
+          <a href="index.html">Übersicht</a>
         </div>
         <div class="foot-col">
           <h3>Rechtliches</h3>
@@ -883,7 +885,7 @@ footer :focus-visible{outline-color:#f0d9a8}
       </div>
     </div>
     <div class="foot-bottom">
-      <p>Demo-Website – unverbindlicher Entwurf. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr.</p>
+      <p>Website-Entwurf – unverbindlich. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr.</p>
     </div>
   </div>
 </footer>
@@ -1149,6 +1151,6 @@ BusinessHours.init({
 /* Kontaktformular entfernt: Kontakt läuft telefonisch, E-Mail-Adresse wird ergänzt (Runde 4, 26.12.2026). */
 </script>
 
-<!-- INTERN (nicht anzeigen) – offene Punkte InBalance Massagen, Stand 26.12.2026:  <!— Offene Punkte —> <div class="openpoints"> <div class="wrap"> <details> <summary>Hinweis für den Betrieb: offene Punkte vor der Veröffentlichung (Demo)</summary> <p>Diese Angaben liegen nicht belegt vor. Sie sind deshalb nicht auf der Seite genannt und werden hier für den Betrieb gesammelt:</p> <ol> <li><b>Preise und Dauer</b> je Behandlung (Wellnessmassage, Hot Stone, Entspannung) sowie weitere Behandlungen, falls vorhanden.</li> <li><b>Qualifikationen und Nachweise</b> der Praxis (z. B. Ausbildungen, Zertifikate) – keine Angaben vorhanden, daher nicht genannt.</li> <li><b>Person und Praxisprofil</b> – keine belegten Angaben vorhanden.</li> <li><b>Gutscheine</b> – ob angeboten, nicht bestätigt.</li> <li><b>Sonderöffnungszeiten und Betriebsferien</b> – nicht bestätigt, daher keine Einträge in der Zeitenlogik.</li> <li><b>Online-Terminbuchung</b> – kein System belegt; derzeit nur Telefon.</li> <li><b>E-Mail-Adresse</b> [Freemail-Adresse entfernt] wirkt privat; vom Betrieb bestätigen lassen (nicht geändert).</li> <li><b>Eigene Fotos</b> statt der Vorschau-Fotos aus Google Maps.</li> <li><b>Rechtstexte</b>: Inhaber, Register, USt-IdNr., Kammer/Aufsicht, § 18 MStV, Streitbeilegung, Hoster mit AVV, Löschfristen, Aufsichtsbehörde; Google Fonts lokal einbinden oder einwilligen.</li> </ol> </details> </div> </div> -->
+<!-- INTERN (nicht anzeigen) – offene Punkte InBalance Massagen, Stand 26.12.2026:  <!— Offene Punkte —> <div class="openpoints"> <div class="wrap"> <details> <summary>Hinweis für den Betrieb: offene Punkte vor der Veröffentlichung (Entwurf)</summary> <p>Diese Angaben liegen nicht belegt vor. Sie sind deshalb nicht auf der Seite genannt und werden hier für den Betrieb gesammelt:</p> <ol> <li><b>Preise und Dauer</b> je Behandlung (Wellnessmassage, Hot Stone, Entspannung) sowie weitere Behandlungen, falls vorhanden.</li> <li><b>Qualifikationen und Nachweise</b> der Praxis (z. B. Ausbildungen, Zertifikate) – keine Angaben vorhanden, daher nicht genannt.</li> <li><b>Person und Praxisprofil</b> – keine belegten Angaben vorhanden.</li> <li><b>Gutscheine</b> – ob angeboten, nicht bestätigt.</li> <li><b>Sonderöffnungszeiten und Betriebsferien</b> – nicht bestätigt, daher keine Einträge in der Zeitenlogik.</li> <li><b>Online-Terminbuchung</b> – kein System belegt; derzeit nur Telefon.</li> <li><b>E-Mail-Adresse</b> [Freemail-Adresse entfernt] wirkt privat; vom Betrieb bestätigen lassen (nicht geändert).</li> <li><b>Eigene Fotos</b> statt der Vorschau-Fotos aus Google Maps.</li> <li><b>Rechtstexte</b>: Inhaber, Register, USt-IdNr., Kammer/Aufsicht, § 18 MStV, Streitbeilegung, Hoster mit AVV, Löschfristen, Aufsichtsbehörde; Google Fonts lokal einbinden oder einwilligen.</li> </ol> </details> </div> </div> -->
 </body>
 </html>

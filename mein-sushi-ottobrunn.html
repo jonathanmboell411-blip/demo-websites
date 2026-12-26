@@ -236,7 +236,7 @@ ul,ol{list-style:none}
 .hours-row{padding:13px 8px;border-bottom:1px solid var(--line)}
 .hours-row .day{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.98rem;white-space:nowrap}
 .hours-row .slot{font-size:.92rem;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
-.hours-row .slot.off{color:#7a7972}
+.hours-row .slot.off{color:#66655e}
 .hours-row .badge{display:none;font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 7px;line-height:1.4}
 .hours-row.today{background:var(--paper-2);box-shadow:inset 3px 0 0 var(--red)}
 .hours-row.today .badge{display:inline-block}
@@ -360,6 +360,8 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none !important;animation:none !important}
 }
+html{color-scheme:light}
+a,button,summary,input,select,textarea{touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -640,7 +642,7 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
   <div class="wrap">
     <div class="legal-block" id="impressum">
       <h2 id="impressum-title">Impressum</h2>
-      <p class="legal-note">Dieser Bereich ist für die Demo vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen.</p>
+      <p class="legal-note">Dieser Bereich ist für den Entwurf vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen.</p>
       <h3>Angaben gemäß § 5 DDG</h3>
       <p>Mein Sushi<br>Mozartstraße 125<br>85521 Ottobrunn<br>Deutschland</p>
       <dl>
@@ -662,7 +664,7 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
         <dd><span class="todo">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></dd>
       </dl>
       <h3>Haftung und Urheberrecht</h3>
-      <p>Diese Seite ist eine Demo-Website und ein unverbindlicher Entwurf. Texte und Gestaltung sind für die Vorschau erstellt. Die Demo zeigt Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift); sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt. Eine Nutzungslizenz für diese Fotos wird nicht behauptet. Preise laut Online-Karte bei allO, Stand 26.12.2026, Angaben ohne Gewähr.</p>
+      <p>Diese Seite ist ein unverbindlicher Website-Entwurf. Texte und Gestaltung sind für die Vorschau erstellt. Die Seite zeigt Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift); sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt. Eine Nutzungslizenz für diese Fotos wird nicht behauptet. Preise laut Online-Karte bei allO, Stand 26.12.2026, Angaben ohne Gewähr.</p>
     </div>
 
     <div class="legal-block" id="datenschutz">
@@ -707,10 +709,10 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
       <nav class="foot-nav" aria-label="Fußzeile">
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a href="index.html">Demo-Übersicht</a>
+        <a href="index.html">Übersicht</a>
       </nav>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Website-Entwurf – unverbindlich. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -720,7 +722,7 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
 </a>
 
 <script>
-/* Gemeinsame Öffnungszeiten-Logik für alle 20 Demos (inline in jede Seite kopieren).
+/* Gemeinsame Öffnungszeiten-Logik für alle 20 Seiten (inline in jede Seite kopieren).
    Berechnet Status in Europe/Berlin, kennt bayerische Feiertage (auch bewegliche),
    Sonderöffnungszeiten, Betriebsferien und Mittagspausen.
    Konfiguration (im Seiten-Skript):

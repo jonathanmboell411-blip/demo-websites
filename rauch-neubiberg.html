@@ -314,6 +314,8 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
 }
+html{color-scheme:light}
+a,button,summary,input,select,textarea{touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -545,7 +547,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
     <div class="wrap">
       <p class="tag">Rechtliches</p>
       <h2 class="sec-t" id="t-recht">Impressum und Datenschutz.</h2>
-      <p class="legal-note">Dieser Bereich ist für die Demo vorbereitet. Die gelb markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen. Nichts davon ist erfunden.</p>
+      <p class="legal-note">Dieser Bereich ist für den Entwurf vorbereitet. Die gelb markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen. Nichts davon ist erfunden.</p>
 
       <div class="legal-grid">
         <article id="impressum" aria-labelledby="t-impressum">
@@ -572,7 +574,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
             <p><span class="open">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></p>
           </div>
           <div class="block">
-            <h4>Hinweis zu dieser Demo</h4>
+            <h4>Hinweis zu diesem Entwurf</h4>
             <p>Diese Seite ist ein unverbindlicher Entwurf. Eigene Fotos des Betriebs liegen noch nicht vor („Foto folgt“); es sind keine fremden Bilder eingebunden. Angaben ohne Gewähr.</p>
           </div>
         </article>
@@ -616,7 +618,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
       <div class="foot-links">
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a href="index.html">Demo-Übersicht</a>
+        <a href="index.html">Übersicht</a>
         <a href="#start">Nach oben</a>
       </div>
     </div>
@@ -628,12 +630,12 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
     </div>
   </div>
   <div class="wrap">
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Eigene Fotos folgen („Foto folgt“). Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Website-Entwurf – unverbindlich. Eigene Fotos folgen („Foto folgt“). Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
 <script>
-/* Gemeinsame Öffnungszeiten-Logik für alle 20 Demos (inline in jede Seite kopieren).
+/* Gemeinsame Öffnungszeiten-Logik für alle 20 Seiten (inline in jede Seite kopieren).
    Berechnet Status in Europe/Berlin, kennt bayerische Feiertage (auch bewegliche),
    Sonderöffnungszeiten, Betriebsferien und Mittagspausen.
    Konfiguration (im Seiten-Skript):

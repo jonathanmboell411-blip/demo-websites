@@ -229,7 +229,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05}
 .hours-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
 .hours-row .day{display:inline-flex;align-items:center;gap:10px;font-weight:500;white-space:nowrap}
 .hours-row .time{font-size:.95rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.hours-row.closed .day,.hours-row.closed .time{color:#8a7865;font-weight:400}
+.hours-row.closed .day,.hours-row.closed .time{color:#76644f;font-weight:400}
 .hours-row .badge{display:none;padding:2px 8px;border-radius:999px;background:var(--olive);color:var(--cream);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.6}
 .hours-row.today{background:rgba(95,102,57,.1)}
 .hours-row.today .day{color:var(--olive-dark);font-weight:600}
@@ -348,6 +348,8 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
   .hours-row{flex-wrap:wrap;row-gap:2px}
   .hours-row .time{white-space:normal;margin-left:auto}
 }
+html{color-scheme:light}
+a,button,summary,input,select,textarea{touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -532,8 +534,8 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
     <div>
       <div class="rate-num">4,7 <small>von 5 Sternen</small></div>
       <span class="stars" role="img" aria-label="4,7 von 5 Sternen bei Google">
-        <span class="bg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
-        <span class="fg" aria-hidden="true"><span class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></span>
+        <span class="bg" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
+        <span class="fg" aria-hidden="true"><span class="row"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></span>
       </span>
     </div>
     <div class="rate-copy">
@@ -646,7 +648,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
   <div class="wrap">
     <span class="eyebrow">Rechtliches</span>
     <h2 class="h2" id="impressum-title">Impressum</h2>
-    <p class="recht-note">Dieser Bereich ist für die Demo vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen.</p>
+    <p class="recht-note">Dieser Bereich ist für den Entwurf vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen.</p>
     <div class="recht-grid">
       <article>
         <h3>Angaben gemäß § 5 DDG</h3>
@@ -667,7 +669,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
         <h3>Verbraucherstreitbeilegung</h3>
         <p><span class="open">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></p>
         <h3>Haftung und Urheberrecht</h3>
-        <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Texte und Gestaltung dienen der Vorschau. Bilder: Es werden noch keine Fotos des Betriebs gezeigt („Foto folgt“); eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025 (PDF), Angaben ohne Gewähr.</p>
+        <p>Diese Seite ist ein unverbindlicher Entwurf. Texte und Gestaltung dienen der Vorschau. Bilder: Es werden noch keine Fotos des Betriebs gezeigt („Foto folgt“); eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025 (PDF), Angaben ohne Gewähr.</p>
       </article>
     </div>
   </div>
@@ -698,7 +700,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
         <h3>Ihre Rechte</h3>
         <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Aufsichtsbehörde beschweren: <span class="open">zuständige Aufsichtsbehörde – vom Betrieb zu ergänzen</span></p>
         <h3>Hinweis</h3>
-        <p>Diese Datenschutzerklärung ist ein Entwurf für die Demo und muss vor Veröffentlichung vom Betrieb geprüft und ergänzt werden.</p>
+        <p>Diese Datenschutzerklärung ist ein Entwurf für diese Website und muss vor Veröffentlichung vom Betrieb geprüft und ergänzt werden.</p>
       </article>
     </div>
   </div>
@@ -721,9 +723,9 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       <a href="#besuch">Öffnungszeiten</a>
       <a href="#impressum">Impressum</a>
       <a href="#datenschutz">Datenschutz</a>
-      <a href="index.html">Demo-Übersicht</a>
+      <a href="index.html">Übersicht</a>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: noch keine Fotos („Foto folgt“) – eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025, Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Website-Entwurf – unverbindlich. Bilder: noch keine Fotos („Foto folgt“) – eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025, Angaben ohne Gewähr.</p>
   </div>
 </footer>
 

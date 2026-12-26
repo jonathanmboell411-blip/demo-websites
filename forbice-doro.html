@@ -300,7 +300,7 @@ ul,ol{list-style:none}
 }
 .hours-row .day{display:inline-flex;align-items:center;gap:10px;font-weight:500;color:var(--ink);white-space:nowrap}
 .hours-row .time{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
-.hours-row.closed .day,.hours-row.closed .time{color:#7b7364;font-weight:400}
+.hours-row.closed .day,.hours-row.closed .time{color:#6b6354;font-weight:400}
 .hours-row .badge{
   display:none;padding:2px 8px;background:var(--ink);color:var(--cream);
   font-size:.56rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;line-height:1.7;
@@ -463,6 +463,8 @@ footer{background:#070707;padding:clamp(36px,4.6vw,56px) 0 clamp(34px,4vw,48px);
   *,*::before,*::after{animation:none !important;transition:none !important}
   html{scroll-behavior:auto}
 }
+html{color-scheme:light}
+a,button,summary,input,select,textarea{touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -707,8 +709,8 @@ footer{background:#070707;padding:clamp(36px,4.6vw,56px) 0 clamp(34px,4vw,48px);
           <span class="rate-src"><i aria-hidden="true"></i>Google</span>
           <p class="rate-num">4,5 <small>von 5 Sternen</small></p>
           <span class="stars" style="--pct:90%" role="img" aria-label="4,5 von 5 Sternen auf Google">
-            <span class="sb" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-            <span class="sf" aria-hidden="true"><span class="sr"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></span>
+            <span class="sb" aria-hidden="true"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="sf" aria-hidden="true"><span class="sr"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span></span>
           </span>
           <!-- Quelle: Google Maps Place-ID ChIJS63ngDbjnUcRElp_obVoItw, 26.12.2026: 4,5 / 180 Bewertungen; Planity-Profil 4,8 / 784 Bewertungen -->
           <p class="rate-count"><b>180 Bewertungen</b> auf Google</p>
@@ -719,8 +721,8 @@ footer{background:#070707;padding:clamp(36px,4.6vw,56px) 0 clamp(34px,4vw,48px);
           <span class="rate-src"><i aria-hidden="true"></i>Planity</span>
           <p class="rate-num">4,8 <small>von 5 Sternen</small></p>
           <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen auf Planity">
-            <span class="sb" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-            <span class="sf" aria-hidden="true"><span class="sr"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></span>
+            <span class="sb" aria-hidden="true"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="sf" aria-hidden="true"><span class="sr"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></span></span>
           </span>
           <p class="rate-count"><b>784 Bewertungen</b> auf Planity</p>
           <p class="rate-note">Quelle: öffentliches Planity-Profil.</p>
@@ -849,7 +851,7 @@ footer{background:#070707;padding:clamp(36px,4.6vw,56px) 0 clamp(34px,4vw,48px);
         <h3>Verbraucherstreitbeilegung</h3>
         <p>Teilnahme an einem Streitbeilegungsverfahren: <span class="todo">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></p>
         <h3>Hinweis</h3>
-        <p>Dies ist eine Demo-Website mit unverbindlichem Entwurf. Texte und Gestaltung dienen der Vorschau. Die Bilder sind Fotos des Salons aus seinem Planity-Profil (Quelle in der Bildunterschrift); eigene Fotos ergänzen sie vor der Veröffentlichung. Preise laut Planity-Profil, Stand 26.12.2026; Zeiten und Leistungen ohne Gewähr.</p>
+        <p>Dies ist ein unverbindlicher Website-Entwurf. Texte und Gestaltung dienen der Vorschau. Die Bilder sind Fotos des Salons aus seinem Planity-Profil (Quelle in der Bildunterschrift); eigene Fotos ergänzen sie vor der Veröffentlichung. Preise laut Planity-Profil, Stand 26.12.2026; Zeiten und Leistungen ohne Gewähr.</p>
       </div>
     </div>
   </section>
@@ -924,11 +926,11 @@ footer{background:#070707;padding:clamp(36px,4.6vw,56px) 0 clamp(34px,4vw,48px);
           <a href="#besuch">Öffnungszeiten &amp; Anfahrt</a>
           <a href="#impressum">Impressum</a>
           <a href="#datenschutz">Datenschutz</a>
-          <a href="index.html">Demo-Übersicht</a>
+          <a href="index.html">Übersicht</a>
         </div>
       </div>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Fotos des Salons aus dem Planity-Profil (Quelle in der Bildunterschrift). Preise laut Planity, Stand 26.12.2026. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Website-Entwurf – unverbindlich. Bilder: Fotos des Salons aus dem Planity-Profil (Quelle in der Bildunterschrift). Preise laut Planity, Stand 26.12.2026. Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
