@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NovoHairCut Poing – Barber &amp; Friseur, Termin telefonisch</title>
-<meta name="description" content="NovoHairCut in Poing: Haarschnitt, Bartrasur, Waxing und Styling. Öffnungszeiten, Anfahrt, Terminanfrage und Bewertungen auf einen Blick.">
+<title>NovoHairCut Poing – Barber &amp; Friseur, online buchen bei Treatwell</title>
+<meta name="description" content="NovoHairCut in Poing: Herrenhaarschnitt ab 26 €, türkische Bartrasur 23 €. Online-Termin über Treatwell oder telefonisch. Öffnungszeiten, Preise, Anfahrt.">
 <link rel="canonical" href="https://jonathanmboell411-blip.github.io/demo-websites/novohaircut-poing.html">
 <meta name="theme-color" content="#141518">
 <meta property="og:type" content="website">
-<meta property="og:title" content="NovoHairCut Poing – Barber &amp; Friseur, Termin telefonisch">
-<meta property="og:description" content="Haarschnitt, Bartrasur, Waxing und Styling in Poing. Öffnungszeiten, Anfahrt, Terminanfrage und Bewertungen auf einen Blick.">
+<meta property="og:title" content="NovoHairCut Poing – Barber &amp; Friseur, online buchen bei Treatwell">
+<meta property="og:description" content="Herrenhaarschnitt, Bartrasur und Wellness-Paket in Poing. Preise laut Treatwell, Online-Termin über Treatwell oder telefonisch.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/novohaircut-poing.html">
+<!-- og:image: lokales Foto (Runde 4, vorher externes CDN) -->
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/img/novohaircut-poing-1.jpg">
+<meta property="og:image:alt" content="Innenraum von NovoHairCut mit gelber Wand, schwarzen Friseurstühlen und Waschplätzen">
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141518'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='38' text-anchor='middle' fill='%23c9a14f'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +24,7 @@
   "@context": "https://schema.org",
   "@type": "HairSalon",
   "name": "NovoHairCut",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/img/novohaircut-poing-1.jpg",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/novohaircut-poing.html",
   "telephone": "+49 8121 2507334",
   "address": {
@@ -37,11 +41,11 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.5",
-    "reviewCount": "137",
+    "reviewCount": "139",
     "bestRating": "5",
     "itemReviewed": { "@type": "HairSalon", "name": "NovoHairCut" }
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=NovoHairCut%2C%20Alte%20Gruber%20Str.%202-6%2C%2085586%20Poing&query_place_id=ChIJu_8ZSqgJnkcRFhHhQNE90xI",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJu_8ZSqgJnkcRFhHhQNE90xI",
   "sameAs": ["https://www.treatwell.de/ort/novohaircutpoing/", "https://novo-barber-shop.mytreatwell.de/"]
 }
 </script>
@@ -216,10 +220,11 @@ h2.title em{font-family:var(--serif);font-style:italic;font-weight:400;letter-sp
 .areas p{margin-top:8px;max-width:74ch;font-size:.93rem;line-height:1.65;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chips li{font-size:.8rem;font-weight:700;padding:7px 12px;border-radius:4px;border:1px solid var(--line-2);color:var(--text-dim)}
-.chips li::after{content:" · zu ergänzen";font-weight:500;color:var(--muted)}
+.chips li::after{content:""}
 
 /* Galerie */
-.band{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:clamp(10px,1.6vw,20px);margin-top:clamp(26px,3.6vw,44px)}
+.band{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(16px,3vw,32px);align-items:end;margin-top:clamp(26px,3.6vw,44px)}
+.foto-folgt{padding:16px 18px;border:1px dashed var(--line-paper-2);border-radius:6px;font-size:.9rem;line-height:1.6;color:var(--muted-paper)}
 .band figure{min-width:0}
 .band figcaption{margin-top:8px;font-size:.78rem;line-height:1.5;color:var(--muted-paper)}
 .band figcaption b{display:inline-block;font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);border:1px solid var(--line-paper-2);padding:2px 6px;border-radius:3px;margin-right:6px;vertical-align:1px}
@@ -410,34 +415,36 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
       <div class="hero-copy">
         <p class="kicker">Barber &amp; Friseur · Alte Gruber Str. 2–6, Poing</p>
         <h1 id="hero-title"><span>Novo</span><em>HairCut</em></h1>
-        <p class="hero-lead">Haarschnitt, Bartrasur, Waxing und Styling. Termine telefonisch oder online über Treatwell.</p>
+        <p class="hero-lead">Herrenhaarschnitt, Bartrasur und Wellness-Paket. Termine online über Treatwell oder telefonisch.</p>
         <div class="hero-cta">
-          <a class="btn btn-gold" href="tel:+4981212507334">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
-            Termin anrufen: 08121 2507334
+          <a class="btn btn-gold" href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+            Online-Termin über Treatwell buchen
           </a>
-          <a class="btn btn-line" href="#termin">Terminanfrage vorbereiten</a>
+          <a class="btn btn-line" href="tel:+4981212507334">Anrufen: 08121 2507334</a>
         </div>
         <div class="status" data-hours-status role="status" aria-live="polite">
           <span class="dot" aria-hidden="true"></span>
           <span data-hours-text>Mo–Fr 9–19 Uhr, Sa 9–17 Uhr, Sonntag geschlossen</span>
         </div>
-        <ul class="hero-services" aria-label="Leistungen im Überblick">
-          <li><span>Haarschnitt</span><span class="dots" aria-hidden="true"></span><span class="ask">Preis auf Anfrage</span></li>
-          <li><span>Bartrasur</span><span class="dots" aria-hidden="true"></span><span class="ask">Preis auf Anfrage</span></li>
-          <li><span>Waxing</span><span class="dots" aria-hidden="true"></span><span class="ask">Preis auf Anfrage</span></li>
-          <li><span>Styling</span><span class="dots" aria-hidden="true"></span><span class="ask">Preis auf Anfrage</span></li>
+        <!-- Quelle: Treatwell-Profil https://www.treatwell.de/ort/novohaircutpoing/, 26.12.2026 -->
+        <ul class="hero-services" aria-label="Leistungen und Preise laut Treatwell">
+          <li><span>Herren · Waschen, Schneiden &amp; Föhnen</span><span class="dots" aria-hidden="true"></span><span class="ask">31 €</span></li>
+          <li><span>Herren · Trockenhaarschnitt</span><span class="dots" aria-hidden="true"></span><span class="ask">26 €</span></li>
+          <li><span>Herren · Türkische Bartrasur</span><span class="dots" aria-hidden="true"></span><span class="ask">23 €</span></li>
+          <li><span>Herren · Wellness Paket</span><span class="dots" aria-hidden="true"></span><span class="ask">65 € statt 69 €</span></li>
+          <li><span>Jungen · Trockenschnitt (0–10 Jahre)</span><span class="dots" aria-hidden="true"></span><span class="ask">23 €</span></li>
         </ul>
-        <p class="hero-ratings"><span><strong>4,5</strong> bei Google · 137 Bewertungen</span><span><strong>4,8</strong> bei Treatwell · 1.484 Bewertungen</span></p>
+        <p class="hero-ratings"><span><strong>4,5</strong> bei Google · 139 Bewertungen</span><span><strong>4,8</strong> bei Treatwell · 1.490 Bewertungen</span></p>
       </div>
 
       <aside class="ticket" aria-labelledby="ticket-title">
         <div class="ticket-head"><span>Termin-Karte</span><span aria-hidden="true">NovoHairCut</span></div>
         <h2 id="ticket-title">So bekommen Sie Ihren Termin</h2>
         <ol class="ticket-steps">
-          <li><b aria-hidden="true">1</b><span><strong>Anrufen.</strong> Während der Öffnungszeiten unter 08121 2507334.</span></li>
-          <li><b aria-hidden="true">2</b><span><strong>Wunsch nennen.</strong> Leistung und Wunschzeit.</span></li>
-          <li><b aria-hidden="true">3</b><span><strong>Bestätigen lassen.</strong> Der Termin gilt, sobald er bestätigt ist.</span></li>
+          <li><b aria-hidden="true">1</b><span><strong>Online buchen.</strong> Über Treatwell: Leistung, freie Zeit und Preis auswählen.</span></li>
+          <li><b aria-hidden="true">2</b><span><strong>Oder anrufen.</strong> Während der Öffnungszeiten unter 08121 2507334.</span></li>
+          <li><b aria-hidden="true">3</b><span><strong>Bestätigung.</strong> Bei Treatwell sofort; telefonisch, sobald der Termin fest ist.</span></li>
         </ol>
         <a class="ticket-tel" href="tel:+4981212507334">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -448,7 +455,7 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
           <div><dt>Sa</dt><dd>9–17 Uhr</dd></div>
           <div><dt>So</dt><dd>geschlossen</dd></div>
         </dl>
-        <p class="ticket-note"><b>Online-Buchung:</b> über Treatwell möglich. Termine gehen auch telefonisch oder über die Anfrage unten.</p>
+        <p class="ticket-note"><b>Online-Buchung:</b> über Treatwell jederzeit möglich – Bezahlung vor Ort. Telefonisch erreichen Sie den Salon während der Öffnungszeiten.</p>
       </aside>
     </div>
   </section>
@@ -458,66 +465,34 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
     <div class="wrap">
       <p class="kicker kicker-dark">Termin</p>
       <h2 class="title" id="termin-title">Erst der Termin, <em>dann der Schnitt.</em></h2>
-      <p class="lead">Der schnellste Weg ist ein Anruf. Wenn Sie lieber schreiben, füllt das Formular eine E-Mail für Sie vor. Der Termin ist in beiden Fällen erst mit der Bestätigung des Betriebs verbindlich.</p>
+      <p class="lead">Am schnellsten buchen Sie online über Treatwell. Telefonisch erreichen Sie den Salon während der Öffnungszeiten unter 08121 2507334.</p>
       <div class="termin-grid">
         <div>
           <ol class="steps-plain">
-            <li><span class="n" aria-hidden="true">01</span><div><h3>Anrufen</h3><p>Unter <a href="tel:+4981212507334">08121 2507334</a> erreichen Sie den Betrieb während der Öffnungszeiten: Mo–Fr 9–19 Uhr, Sa 9–17 Uhr.</p></div></li>
-            <li><span class="n" aria-hidden="true">02</span><div><h3>Leistung und Zeit nennen</h3><p>Haarschnitt, Bartrasur, Waxing oder Styling – dazu Ihre Wunschzeit. Bei Terminen mit mehreren Leistungen sagt Ihnen der Betrieb, wie viel Zeit er einplant.</p></div></li>
-            <li><span class="n" aria-hidden="true">03</span><div><h3>Bestätigung abwarten</h3><p>Ein Termin gilt erst, wenn der Betrieb ihn bestätigt hat. Eine Bestätigung per E-Mail oder ein Online-Kalender ist derzeit nicht bestätigt.</p></div></li>
+            <li><span class="n" aria-hidden="true">01</span><div><h3>Online buchen oder anrufen</h3><p>Über Treatwell wählen Sie Leistung und freie Zeit und sehen den Preis. Telefonisch erreichen Sie den Betrieb unter <a href="tel:+4981212507334">08121 2507334</a>: Mo–Fr 9–19 Uhr, Sa 9–17 Uhr.</p></div></li>
+            <li><span class="n" aria-hidden="true">02</span><div><h3>Leistung und Zeit wählen</h3><p>Waschen, Schneiden &amp; Föhnen, Trockenhaarschnitt, türkische Bartrasur oder Wellness Paket – bei Treatwell ist die Dauer jeder Leistung angegeben.</p></div></li>
+            <li><span class="n" aria-hidden="true">03</span><div><h3>Bestätigung erhalten</h3><p>Bei Treatwell erhalten Sie die Bestätigung sofort. Telefonisch gilt der Termin, sobald der Betrieb ihn bestätigt hat.</p></div></li>
           </ol>
-          <div class="termin-side"><b>Online buchen über Treatwell</b>Freie Termine und die Preise der Leistungen sehen Sie bei der Online-Buchung über Treatwell.</div>
+          <div class="termin-side"><b>Online buchen über Treatwell</b>Freie Termine und die Preise aller Leistungen sehen Sie bei der Online-Buchung über Treatwell – Bezahlung vor Ort.</div>
           <p><a class="btn btn-dark" href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Online-Termin über Treatwell buchen</a></p>
         </div>
 
-        <form class="request" id="terminForm" novalidate aria-labelledby="form-title" aria-describedby="formNote">
-          <h3 id="form-title">Terminanfrage als E-Mail</h3>
-          <p class="form-hint">Das Formular sendet nichts an einen Server. Es öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an den Betrieb.</p>
-          <div class="field-row">
-            <div class="field">
-              <label for="f-name">Name<span class="req" aria-hidden="true">*</span></label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
-              <span class="err" id="f-name-err" hidden></span>
-            </div>
-            <div class="field">
-              <label for="f-phone">Telefon<span class="req" aria-hidden="true">*</span></label>
-              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
-              <span class="err" id="f-phone-err" hidden></span>
-            </div>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="f-email">E-Mail<span class="opt">(optional)</span></label>
-              <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-err">
-              <span class="err" id="f-email-err" hidden></span>
-            </div>
-            <div class="field">
-              <label for="f-service">Leistung<span class="req" aria-hidden="true">*</span></label>
-              <select id="f-service" name="service" required aria-describedby="f-service-err">
-                <option value="" selected>Bitte wählen</option>
-                <option value="Haarschnitt">Haarschnitt</option>
-                <option value="Bartrasur">Bartrasur</option>
-                <option value="Waxing">Waxing</option>
-                <option value="Styling">Styling</option>
-                <option value="Allgemeine Frage">Allgemeine Frage</option>
-              </select>
-              <span class="err" id="f-service-err" hidden></span>
-            </div>
-          </div>
-          <div class="field">
-            <label for="f-when">Wunschtermin<span class="opt">(optional)</span></label>
-            <input id="f-when" name="when" type="text" placeholder="z. B. Freitag nachmittags oder ein Datum">
-          </div>
-          <div class="field">
-            <label for="f-msg">Nachricht<span class="opt">(optional)</span></label>
-            <textarea id="f-msg" name="message" rows="4"></textarea>
-          </div>
+        <div class="request">
+          <h3>Termin auf einen Blick</h3>
+          <!-- Quelle: Treatwell-Profil https://www.treatwell.de/ort/novohaircutpoing/, 26.12.2026 -->
+          <ul class="hero-services" style="margin-top:16px">
+            <li><span>Herren · Waschen, Schneiden &amp; Föhnen · 25 Min.</span><span class="dots" aria-hidden="true"></span><span class="ask">31 €</span></li>
+            <li><span>Herren · Trockenhaarschnitt · 20 Min.</span><span class="dots" aria-hidden="true"></span><span class="ask">26 €</span></li>
+            <li><span>Herren · Türkische Bart Rasur · 20 Min.</span><span class="dots" aria-hidden="true"></span><span class="ask">23 €</span></li>
+            <li><span>Herren · Wellness Paket · 1 Std. 5 Min.</span><span class="dots" aria-hidden="true"></span><span class="ask">65 € statt 69 €</span></li>
+            <li><span>Jungen · Trockenschnitt (0–10 Jahre) · 20 Min.</span><span class="dots" aria-hidden="true"></span><span class="ask">23 €</span></li>
+          </ul>
+          <p class="form-hint" style="margin-top:16px">Preise laut Treatwell, Stand 26.12.2026; Änderungen möglich. Weitere Leistungen (Damen, Farbe, Gesicht, Haarentfernung) und freie Termine stehen auf Treatwell. Team laut Treatwell-Profil: Baki, Egal, Daniel und Petek.</p>
           <div class="form-actions">
-            <button class="btn btn-dark" type="submit">E-Mail-Programm öffnen</button>
+            <a class="btn btn-dark" href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Online-Termin über Treatwell buchen</a>
+            <a class="btn btn-line" href="tel:+4981212507334">08121 2507334 anrufen</a>
           </div>
-          <p class="form-note" id="formNote">Beim Absenden öffnet sich Ihr E-Mail-Programm. Es werden keine Daten an einen Server gesendet. Die Anfrage ist erst verbindlich, wenn der Betrieb den Termin bestätigt.</p>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
+        </div>
       </div>
     </div>
   </section>
@@ -526,38 +501,46 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
   <section class="sec sec-dark" id="leistungen" aria-labelledby="leistungen-title">
     <div class="wrap">
       <p class="kicker">Leistungen &amp; Preise</p>
-      <h2 class="title" id="leistungen-title">Vier Leistungen. <em>Preise auf Anfrage.</em></h2>
-      <p class="lead">Belegt sind vier Leistungen. Eine Preisliste liegt nicht vor. Darum steht hier kein Betrag – bitte fragen Sie den aktuellen Preis telefonisch oder vor Ort an.</p>
+      <h2 class="title" id="leistungen-title">Leistungen. <em>Preise laut Treatwell.</em></h2>
+      <p class="lead">Diese Preise stehen im Treatwell-Profil von NovoHairCut (Stand 26.12.2026). Gezahlt wird vor Ort.</p>
+      <!-- Quelle: Treatwell-Profil https://www.treatwell.de/ort/novohaircutpoing/, 26.12.2026 -->
       <div class="board">
         <article class="board-row">
-          <h3>Haarschnitt</h3>
-          <p>Haarschnitt nach Absprache.</p>
-          <span class="board-price">Preis auf Anfrage</span>
+          <h3>Herren · Waschen, Schneiden &amp; Föhnen</h3>
+          <p>25 Minuten.</p>
+          <span class="board-price">31 €</span>
         </article>
         <article class="board-row">
-          <h3>Bartrasur</h3>
-          <p>Bart rasieren mit sauberen Konturen.</p>
-          <span class="board-price">Preis auf Anfrage</span>
+          <h3>Herren · Trockenhaarschnitt</h3>
+          <p>20 Minuten.</p>
+          <span class="board-price">26 €</span>
         </article>
         <article class="board-row">
-          <h3>Waxing</h3>
-          <p>Haarentfernung mit Wachs.</p>
-          <span class="board-price">Preis auf Anfrage</span>
+          <h3>Herren · Türkische Bart Rasur</h3>
+          <p>20 Minuten.</p>
+          <span class="board-price">23 €</span>
         </article>
         <article class="board-row">
-          <h3>Styling</h3>
-          <p>Frisieren für den Auftritt danach.</p>
-          <span class="board-price">Preis auf Anfrage</span>
+          <h3>Herren · Wellness Paket</h3>
+          <p>1 Stunde 5 Minuten.</p>
+          <span class="board-price">65 € statt 69 €</span>
+        </article>
+        <article class="board-row">
+          <h3>Jungen · Trockenschnitt (0–10 Jahre)</h3>
+          <p>20 Minuten.</p>
+          <span class="board-price">23 €</span>
         </article>
       </div>
       <div class="areas">
-        <h3>Weitere Bereiche – vom Betrieb zu ergänzen</h3>
-        <p>Die Seite nennt vier Leistungen, ohne nach Zielgruppe zu trennen. Ob Damen-, Herren- und Kinderpreise sowie Coloration oder eigene Styling-Pakete angeboten werden, ist nicht belegt. Die Bereiche sind als Platzhalter vorbereitet.</p>
+        <h3>Weitere Leistungen auf Treatwell</h3>
+        <p>Im Treatwell-Profil sind außerdem Damen-Haarschnitte und Stylings (7 Leistungen), Damen Farbe &amp; Coloration (8), Kinder-Haarschnitte und Stylings (4), Augenbrauen &amp; Wimpernbehandlungen (3) und Haarentfernung mit Fadentechnik (1) gelistet. Preise und freie Termine sehen Sie dort. Laut Treatwell ist der Salon kinderfreundlich und klimatisiert, Zahlung bar.</p>
         <ul class="chips">
           <li>Damen</li>
           <li>Herren</li>
           <li>Kinder</li>
-          <li>Coloration</li>
+          <li>Farbe &amp; Coloration</li>
+          <li>Augenbrauen &amp; Wimpern</li>
+          <li>Haarentfernung mit Faden</li>
         </ul>
       </div>
     </div>
@@ -567,23 +550,16 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
   <section class="sec sec-paper" id="einblick" aria-labelledby="einblick-title">
     <div class="wrap">
       <p class="kicker kicker-dark">Einblick</p>
-      <h2 class="title" id="einblick-title">Werkstatt, <em>Werkzeug, Laden.</em></h2>
-      <p class="lead">Ein Foto aus dem Salon (Treatwell-Profil) und zwei Platzhalter. Weitere eigene Fotos aus dem Betrieb folgen.</p>
+      <h2 class="title" id="einblick-title">Im <em>Salon.</em></h2>
+      <p class="lead">Ein Foto aus dem Salon (Treatwell-Profil). Weitere eigene Fotos aus dem Betrieb folgen.</p>
       <div class="band">
         <figure>
-          <img src="https://cdn1.treatwell.net/images/view/v2.i8598373.w1080.h720.xDF359EEB/" width="1080" height="720" fetchpriority="high" alt="Innenraum von NovoHairCut mit gelber Wand, schwarzen Friseurstühlen und Waschplätzen">
+          <img src="assets/img/novohaircut-poing-1.jpg" width="1080" height="720" fetchpriority="high" alt="Innenraum von NovoHairCut mit gelber Wand, schwarzen Friseurstühlen und Waschplätzen">
           <figcaption>Im Salon · Foto: NovoHairCut (Treatwell-Profil)</figcaption>
         </figure>
-        <figure>
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20987%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22987%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22304%22%20y%3D%22338%22%20width%3D%22192%22%20height%3D%22138%22%20rx%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22382%22%20r%3D%2217%22%2F%3E%3Cpath%20d%3D%22M322%20454%20l48%20-42%20l36%2033%20l30%20-24%20l48%2039%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22568%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22610%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="987" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure>
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20987%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22987%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22304%22%20y%3D%22338%22%20width%3D%22192%22%20height%3D%22138%22%20rx%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22382%22%20r%3D%2217%22%2F%3E%3Cpath%20d%3D%22M322%20454%20l48%20-42%20l36%2033%20l30%20-24%20l48%2039%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22568%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22610%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="987" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
+        <p class="foto-folgt">Foto folgt – eigene Aufnahme des Betriebs.</p>
       </div>
-      <p class="band-note">Das erste Foto zeigt den Salon von NovoHairCut (Quelle: Treatwell-Profil). Die beiden anderen Bilder sind Platzhalter: Foto folgt.</p>
+      <p class="band-note">Das Foto zeigt den Salon von NovoHairCut (Quelle: Treatwell-Profil).</p>
     </div>
   </section>
 
@@ -597,14 +573,14 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
         <article class="rate-row">
           <span class="rate-src">Google</span>
           <div class="rate-num">4,5 <small>von 5 Sternen</small></div>
-          <p class="rate-count"><strong>137 Bewertungen</strong> auf Google</p>
+          <p class="rate-count"><strong>139 Bewertungen</strong> auf Google</p>
           <p>Durchschnitt laut Google-Profil von NovoHairCut in Poing. Es werden keine Zitate und keine Auswahl gezeigt.</p>
-          <a class="rate-link" href="https://www.google.com/maps/search/?api=1&amp;query=NovoHairCut%2C%20Alte%20Gruber%20Str.%202-6%2C%2085586%20Poing&amp;query_place_id=ChIJu_8ZSqgJnkcRFhHhQNE90xI" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">→</span></a>
+          <a class="rate-link" href="https://www.google.com/maps/place/?q=place_id:ChIJu_8ZSqgJnkcRFhHhQNE90xI" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
         </article>
         <article class="rate-row">
           <span class="rate-src">Treatwell</span>
           <div class="rate-num">4,8 <small>von 5 Sternen</small></div>
-          <p class="rate-count"><strong>1.484 Bewertungen</strong> auf Treatwell</p>
+          <p class="rate-count"><strong>1.490 Bewertungen</strong> auf Treatwell</p>
           <p>Durchschnitt laut Treatwell-Profil von NovoHairCut in Poing.</p>
           <a class="rate-link" href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Treatwell-Profil öffnen <span aria-hidden="true">→</span></a>
         </article>
@@ -637,7 +613,7 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
           <div class="contact-list">
             <div><small>Adresse</small><p>Alte Gruber Str. 2–6<br>85586 Poing</p></div>
             <div><small>Telefon</small><a href="tel:+4981212507334">08121 2507334</a></div>
-            <div><small>E-Mail</small><a href="mailto:tugaypolat92@icloud.com">tugaypolat92@icloud.com</a></div>
+            <div><small>E-Mail</small><p>wird ergänzt – bitte anrufen</p></div>
             <div><small>Online-Buchung</small><a href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Treatwell</a></div>
             <div><small>Website</small><a href="https://novo-barber-shop.mytreatwell.de/" target="_blank" rel="noopener">novo-barber-shop.mytreatwell.de</a></div>
           </div>
@@ -659,19 +635,19 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
       <div class="faq">
         <details>
           <summary>Wie vereinbare ich einen Termin?</summary>
-          <p>Telefonisch unter <a href="tel:+4981212507334">08121 2507334</a> während der Öffnungszeiten. Alternativ füllen Sie oben die Terminanfrage aus. Der Termin ist erst verbindlich, wenn der Betrieb ihn bestätigt.</p>
+          <p>Online über Treatwell oder telefonisch unter <a href="tel:+4981212507334">08121 2507334</a> während der Öffnungszeiten. Bei Treatwell erhalten Sie die Bestätigung sofort; telefonisch gilt der Termin, sobald der Betrieb ihn bestätigt.</p>
         </details>
         <details>
           <summary>Gibt es eine Online-Buchung?</summary>
-          <p>Ja. Über Treatwell können Sie online einen Termin buchen; der Link steht auf dieser Seite. Alternativ telefonisch unter 08121 2507334 oder über die Terminanfrage. Preise und freie Termine sehen Sie bei der Online-Buchung.</p>
+          <p>Ja. Über <a href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Treatwell</a> können Sie online einen Termin buchen. Preise, Dauer und freie Termine sehen Sie dort. Alternativ telefonisch unter <a href="tel:+4981212507334">08121 2507334</a>.</p>
         </details>
         <details>
           <summary>Was kostet ein Haarschnitt?</summary>
-          <p>Eine Preisliste auf dieser Seite liegt nicht vor. Die Preise der Leistungen sehen Sie bei der Online-Buchung über Treatwell; telefonisch oder vor Ort nennen wir sie ebenfalls gern. Auf dieser Seite gilt: Preis auf Anfrage.</p>
+          <p>Laut Treatwell (Stand 26.12.2026): Herren Trockenhaarschnitt 26 €, Waschen, Schneiden &amp; Föhnen 31 €, türkische Bartrasur 23 €, Jungen-Trockenschnitt 23 €, Wellness Paket 65 € statt 69 €. Weitere Preise stehen auf Treatwell.</p>
         </details>
         <details>
           <summary>Welche Leistungen gibt es?</summary>
-          <p>Haarschnitt, Bartrasur, Waxing und Styling. Weitere Leistungen sind auf dieser Seite nicht belegt.</p>
+          <p>Herren- und Jungenhaarschnitte, Bartrasur, Wellness Paket, Damen-Haarschnitte und Colorationen, Augenbrauen und Wimpern, Haarentfernung mit Fadentechnik. Eine Übersicht steht auf <a href="https://www.treatwell.de/ort/novohaircutpoing/" target="_blank" rel="noopener">Treatwell</a>.</p>
         </details>
         <details>
           <summary>Wann ist geöffnet?</summary>
@@ -681,25 +657,6 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
           <summary>Wie komme ich hin?</summary>
           <p>NovoHairCut, Alte Gruber Str. 2–6, 85586 Poing. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Alte%20Gruber%20Str.%202-6%2C%2085586%20Poing&amp;destination_place_id=ChIJu_8ZSqgJnkcRFhHhQNE90xI" target="_blank" rel="noopener">Route in Google Maps öffnen</a>.</p>
         </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Offene Punkte -->
-  <section class="sec sec-paper" aria-labelledby="offen-title" style="padding-top:0">
-    <div class="wrap">
-      <div class="open-box">
-        <h3 id="offen-title">Offene Punkte – vom Betrieb zu ergänzen</h3>
-        <p>Diese Angaben fehlen in den vorliegenden Daten. Sie wurden bewusst nicht erfunden.</p>
-        <ol>
-          <li>Preisliste: Beträge für Haarschnitt, Bartrasur, Waxing, Styling sowie Damen, Herren, Kinder und Coloration.</li>
-          <li>Team: Namen, Schwerpunkte und Erfahrung – nur mit Bestätigung durch den Betrieb.</li>
-          <li>Sonderöffnungszeiten und Betriebsferien, zum Beispiel an Feiertagen oder zwischen den Jahren.</li>
-          <li>E-Mail-Adresse: tugaypolat92@icloud.com wirkt privat. Eine eigene Firmenadresse wäre für Kunden klarer.</li>
-          <li>Weitere eigene Fotos für Galerie und Vorschau; ergänzend zu dem Foto aus dem Treatwell-Profil und den Platzhaltern.</li>
-          <li>Impressum: Inhaber, Registereintrag, USt-IdNr., Kammer und Aufsicht, § 18 MStV, Streitbeilegung.</li>
-          <li>Datenschutz: Hoster und Vertrag, Speicherfristen, Aufsichtsbehörde, Umgang mit Google Fonts und der externen Bildquelle (Treatwell).</li>
-        </ol>
       </div>
     </div>
   </section>
@@ -731,7 +688,7 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
         <a href="index.html">Demo-Übersicht</a>
       </div>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) oder Fotos laut Bildunterschrift mit Quelle. Angaben ohne Gewähr. Alte Gruber Str. 2–6, 85586 Poing · <a href="tel:+4981212507334" style="text-decoration:underline">08121 2507334</a></p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Foto: laut Bildunterschrift mit Quelle (Treatwell-Profil). Preise laut Treatwell, Stand 26.12.2026. Angaben ohne Gewähr. Alte Gruber Str. 2–6, 85586 Poing · <a href="tel:+4981212507334" style="text-decoration:underline">08121 2507334</a></p>
 
     <div class="legal" id="impressum">
       <h2>Impressum</h2>
@@ -742,7 +699,7 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
           <p>NovoHairCut<br>Alte Gruber Str. 2–6<br>85586 Poing<br>Deutschland</p>
           <p>Inhaber / Geschäftsführung: <mark>[Name – vom Betrieb zu ergänzen]</mark></p>
           <h3>Kontakt</h3>
-          <p>Telefon: <a href="tel:+4981212507334">08121 2507334</a><br>E-Mail: <a href="mailto:tugaypolat92@icloud.com">tugaypolat92@icloud.com</a></p>
+          <p>Telefon: <a href="tel:+4981212507334">08121 2507334</a><br>E-Mail: wird ergänzt</p>
           <h3>Inhaltliche Verantwortung</h3>
           <p>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: <mark>[Name, Anschrift – vom Betrieb zu ergänzen]</mark></p>
         </div>
@@ -754,7 +711,7 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
           <h3>Verbraucherstreitbeilegung</h3>
           <p>Bereitschaft zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle: <mark>[vom Betrieb zu ergänzen]</mark></p>
           <h3>Urheberrecht und Haftung</h3>
-          <p>Diese Seite ist ein unverbindlicher Demo-Entwurf für eine Vorschau. Die verwendeten Bilder sind Platzhalter („Foto folgt“) oder Fotos des Betriebs bzw. seines Treatwell-Profils (Quelle in der Bildunterschrift). Für Inhalte externer Links ist der jeweilige Anbieter verantwortlich.</p>
+          <p>Die Fotos auf dieser Seite stammen vom Treatwell-Profil des Betriebs (Quelle in der Bildunterschrift). Preise laut Treatwell, Stand 26.12.2026. Für Inhalte externer Links ist der jeweilige Anbieter verantwortlich. Angaben ohne Gewähr.</p>
         </div>
       </div>
     </div>
@@ -765,17 +722,17 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
       <div class="legal-grid">
         <div>
           <h3>Verantwortlicher</h3>
-          <p>NovoHairCut, Alte Gruber Str. 2–6, 85586 Poing. E-Mail: <a href="mailto:tugaypolat92@icloud.com">tugaypolat92@icloud.com</a>. Vollständige Anbieterangaben siehe Impressum.</p>
+          <p>NovoHairCut, Alte Gruber Str. 2–6, 85586 Poing. E-Mail: wird ergänzt. Vollständige Anbieterangaben siehe Impressum.</p>
           <h3>Hosting und Server-Logfiles</h3>
           <p>Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten wie IP-Adresse, Uhrzeit, aufgerufene Datei, Browsertyp und Betriebssystem. Hoster und Auftragsverarbeitungsvertrag: <mark>[vom Betrieb zu ergänzen]</mark>.</p>
           <h3>Kontaktaufnahme</h3>
-          <p>Telefon, E-Mail und das Terminformular dienen der Terminabsprache. Das Formular sendet keine Daten an einen Server. Es öffnet Ihr E-Mail-Programm; die Angaben werden erst mit dem Versand der E-Mail übertragen. Speicherdauer im E-Mail-Postfach: <mark>[Löschfrist – vom Betrieb zu ergänzen]</mark>.</p>
+          <p>Termine werden telefonisch oder online über Treatwell abgesprochen. Ein Formular gibt es auf dieser Seite nicht. Für die Online-Buchung gelten die Datenschutzhinweise von Treatwell; beim Klick auf den Buchungslink werden Daten an Treatwell übertragen. Speicherdauer: <mark>[Löschfrist – vom Betrieb zu ergänzen]</mark>.</p>
         </div>
         <div>
           <h3>Externe Dienste auf dieser Seite</h3>
           <ul>
             <li>Google Fonts: Die Schriften werden von Servern von Google geladen. Dabei wird Ihre IP-Adresse an Google übertragen. Vor Veröffentlichung lokal einbinden oder einwilligen lassen – <mark>[Entscheidung des Betriebs]</mark>.</li>
-            <li>Externe Bildquellen: Das Salonfoto wird von cdn1.treatwell.net (Treatwell) geladen. Dabei wird Ihre IP-Adresse an den Anbieter übertragen. <mark>[vom Betrieb zu ergänzen]</mark>.</li>
+            <li>Fotos: Das Salonfoto ist als lokale Datei eingebunden (Quelle: Treatwell-Profil des Betriebs). Beim Aufruf der Seite werden dafür keine Daten an Drittanbieter übertragen.</li>
             <li>Google Maps: Karten und Bewertungen werden nur verlinkt, nicht eingebettet. Beim Klick gelten die Bedingungen von Google.</li>
           </ul>
           <p>Es werden keine Cookies gesetzt, kein Tracking und keine Reichweitenmessung eingesetzt.</p>
@@ -1025,59 +982,16 @@ footer{background:var(--ink);color:var(--text-dim);padding:clamp(36px,5vw,60px) 
     });
   }
 
-  /* Terminanfrage: baut eine E-Mail und öffnet das E-Mail-Programm. Kein Serverversand. */
-  var form = document.getElementById('terminForm');
-  if (form) {
-    var fields = [
-      { id: 'f-name', msg: 'Bitte geben Sie Ihren Namen an.', test: function (v) { return v.trim().length >= 2; } },
-      { id: 'f-phone', msg: 'Bitte geben Sie eine Telefonnummer an.', test: function (v) { return v.replace(/[^0-9+]/g, '').length >= 6; } },
-      { id: 'f-email', msg: 'Bitte prüfen Sie die E-Mail-Adresse.', test: function (v) { return v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); } },
-      { id: 'f-service', msg: 'Bitte wählen Sie eine Leistung.', test: function (v) { return v !== ''; } }
-    ];
-    function check(f, show) {
-      var el = document.getElementById(f.id);
-      var err = document.getElementById(f.id + '-err');
-      var ok = f.test(el.value);
-      el.setAttribute('aria-invalid', ok ? 'false' : 'true');
-      if (!ok && show) { err.textContent = f.msg; }
-      err.hidden = ok || !show;
-      return ok;
-    }
-    fields.forEach(function (f) {
-      var el = document.getElementById(f.id);
-      el.addEventListener('input', function () { if (el.getAttribute('aria-invalid') === 'true') check(f, true); });
-      el.addEventListener('change', function () { if (el.getAttribute('aria-invalid') === 'true') check(f, true); });
-    });
-    form.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      var firstBad = null;
-      fields.forEach(function (f) {
-        var ok = check(f, true);
-        if (!ok && !firstBad) firstBad = document.getElementById(f.id);
-      });
-      var statusEl = document.getElementById('formStatus');
-      statusEl.classList.remove('is-ok');
-      if (firstBad) {
-        statusEl.textContent = 'Bitte prüfen Sie die markierten Felder.';
-        firstBad.focus();
-        return;
-      }
-      var val = function (id) { return document.getElementById(id).value.trim(); };
-      var body = 'Name: ' + val('f-name') + '\n'
-        + 'Telefon: ' + val('f-phone') + '\n'
-        + 'E-Mail: ' + (val('f-email') || '–') + '\n'
-        + 'Leistung: ' + val('f-service') + '\n'
-        + 'Wunschtermin: ' + (val('f-when') || '–') + '\n'
-        + 'Nachricht: ' + (val('f-msg') || '–') + '\n\n'
-        + 'Gesendet über das Terminformular der Demo-Website.';
-      var href = 'mailto:tugaypolat92@icloud.com?subject=' + encodeURIComponent('Terminanfrage über die Website – NovoHairCut')
-        + '&body=' + encodeURIComponent(body);
-      window.location.href = href;
-      statusEl.classList.add('is-ok');
-      statusEl.textContent = 'Ihr E-Mail-Programm wird geöffnet. Bitte senden Sie die E-Mail dort ab. Der Termin ist erst verbindlich, wenn der Betrieb ihn bestätigt.';
-    });
-  }
 })();
 </script>
+<!-- INTERN (nicht anzeigen), offene Punkte für den Betrieb:
+  - Team auf der Seite: nur Treatwell-Namen Baki, Egal, Daniel, Petek; Schwerpunkte/Erfahrung nicht belegt.
+  - Sonderöffnungszeiten und Betriebsferien (Feiertage, zwischen den Jahren).
+  - E-Mail-Adresse: bisher tugaypolat92@icloud.com (am 26.12.2026 entfernt) -> Kontakt nur Telefon/Treatwell.
+  - Weitere eigene Fotos.
+  - Impressum: Inhaber, Register, USt-IdNr., Kammer/Aufsicht, § 18 MStV, Streitbeilegung.
+  - Datenschutz: Hoster/Vertrag, Speicherfristen, Aufsichtsbehörde, Google Fonts.
+  - Preise auf der Seite = die 5 im Treatwell-Profil sichtbaren Positionen; weitere Leistungen nur auf Treatwell.
+-->
 </body>
 </html>

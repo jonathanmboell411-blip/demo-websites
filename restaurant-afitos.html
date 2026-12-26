@@ -18,13 +18,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Quelle: Google Maps Place-ID ChIJy48HeRPjnUcR7U-bBfkZu1E, 26.12.2026: 4,7 / 107 Bewertungen -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "Restaurant Afitos",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/restaurant-afitos.html",
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Afitos%2C%20Hermann-Haage-Weg%202%2C%2085604%20Zorneding&query_place_id=ChIJy48HeRPjnUcR7U-bBfkZu1E",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJy48HeRPjnUcR7U-bBfkZu1E",
   "sameAs": ["https://www.scbv.de/scbv-tennis-2/tennisstueberl", "https://www.facebook.com/p/Restaurant-Afitos-61573128177067"],
   "telephone": "+49 8106 6861",
   "servesCuisine": "Griechisch",
@@ -39,7 +40,7 @@
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "22:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "11:30", "closes": "22:00" }
   ],
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "106", "bestRating": "5" }
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "107", "bestRating": "5" }
 }
 </script>
 <style>
@@ -124,6 +125,8 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05}
 .hero-status.is-open .dot{background:#c9d48c}
 .hero-status.is-holiday{border-color:var(--terra-deep);color:var(--terra-deep)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.hero-warn{margin-top:14px;max-width:54ch;padding:12px 14px;border-left:3px solid var(--terra-deep);background:rgba(168,71,42,.09);font-size:.92rem;line-height:1.6;color:var(--ink)}
+.hero-warn b{color:var(--terra-deep)}
 .hero-addr{margin-top:16px;font-size:.88rem;color:var(--muted)}
 .hero-addr b{color:var(--ink);font-weight:600}
 .hero-fig{position:relative}
@@ -151,6 +154,16 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05}
 .menu-chapter h3{font-size:clamp(1.55rem,2.6vw,2.1rem);line-height:1.1}
 .menu-chapter p{grid-column:2/3;color:var(--muted);font-size:.98rem;line-height:1.65;max-width:46ch;margin-top:4px}
 .ch-price{font-family:var(--display);font-size:1.02rem;color:var(--ink);white-space:nowrap;border-bottom:1px dotted rgba(43,31,22,.45);padding-bottom:2px}
+.menu-cat{padding:24px 0 20px;border-bottom:1px dashed rgba(43,31,22,.26);position:relative}
+.menu-cat:last-of-type{border-bottom:0}
+.menu-cat h3{display:flex;align-items:baseline;gap:12px;font-family:var(--display);font-weight:400;font-size:clamp(1.3rem,2.2vw,1.72rem);line-height:1.15;color:var(--ink);margin-bottom:8px}
+.menu-cat h3 .ch-num{font-family:var(--body);font-size:.68rem;font-weight:600;letter-spacing:.14em;color:var(--terra-deep)}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:8px 0;border-bottom:1px dotted rgba(43,31,22,.2);font-size:.96rem;line-height:1.45}
+.price-row:last-child{border-bottom:0}
+.price-row .item{min-width:0}
+.price-row .item small{display:block;color:var(--muted);font-size:.82rem;line-height:1.5}
+.price-row .val{font-family:var(--display);font-size:1.04rem;white-space:nowrap;color:var(--ink)}
+.hours-warn{margin:10px 0 12px;padding:10px 12px;border-left:3px solid var(--terra-deep);background:rgba(168,71,42,.1);font-size:.88rem;line-height:1.55;color:var(--ink)}
 .menu-foot{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:8px;font-size:.9rem;color:var(--muted);position:relative}
 .menu-foot strong{color:var(--ink);font-weight:600}
 .side-card{background:var(--olive-deep);color:var(--cream);border-radius:8px;padding:clamp(22px,3vw,32px)}
@@ -175,7 +188,7 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05}
 .rate-grid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,4vw,52px);align-items:center}
 .rate-num{font-family:var(--display);font-size:clamp(4.2rem,9vw,7rem);line-height:.86;white-space:nowrap}
 .rate-num small{display:block;font-family:var(--body);font-size:.8rem;font-weight:500;letter-spacing:.08em;color:#d9cbb0;margin-top:8px}
-.stars{--pct:96%;position:relative;display:inline-flex;font-size:18px;line-height:0;color:var(--gold)}
+.stars{--pct:94%;position:relative;display:inline-flex;font-size:18px;line-height:0;color:var(--gold)}
 .stars .bg{display:flex;gap:.16em;color:rgba(252,245,232,.28)}
 .stars .fg{position:absolute;inset:0;width:var(--pct);overflow:hidden}
 .stars .row{display:flex;gap:.16em;width:max-content}
@@ -365,7 +378,6 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
         <a href="#reservieren">Reservieren</a>
         <a href="#besuch">Zeiten &amp; Anfahrt</a>
         <div class="sep" aria-hidden="true"></div>
-        <a class="small" href="#offen">Offene Punkte</a>
         <a class="small" href="#impressum">Impressum</a>
         <a class="small" href="#datenschutz">Datenschutz</a>
       </nav>
@@ -385,8 +397,9 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       <p class="hero-sub">Griechische Küche, Grill und Terrasse – mitten in Zorneding.</p>
       <p class="hero-status" data-hours-status role="status" aria-live="polite">
         <span class="dot" aria-hidden="true"></span>
-        <span data-hours-text>Di–Fr 16–22 Uhr · Sa &amp; So 11:30–22 Uhr · Montag Ruhetag</span>
+        <span data-hours-text>Derzeit geschlossen laut Google Maps</span>
       </p>
+      <p class="hero-warn"><b>Hinweis:</b> Google Maps führt das Restaurant derzeit als <b>dauerhaft geschlossen</b>. Ob und wann wieder geöffnet ist, ist nicht bestätigt – bitte telefonisch prüfen: <a href="tel:+4981066861" style="text-decoration:underline">08106 6861</a>.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="tel:+4981066861">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -397,9 +410,9 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       <p class="hero-addr"><b>Hermann-Haage-Weg 2</b> · 85604 Zorneding · Reservierung nur telefonisch</p>
     </div>
     <figure class="hero-fig">
-      <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%201320%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221320%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22456%22%20y%3D%22426%22%20width%3D%22288%22%20height%3D%22207%22%20rx%3D%2218%22%2F%3E%3Ccircle%20cx%3D%22537%22%20cy%3D%22494%22%20r%3D%2225%22%2F%3E%3Cpath%20d%3D%22M483%20602%20l72%20-63%20l54%2050%20l45%20-36%20l72%2058%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22772%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2290%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22836%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2245%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="1320" fetchpriority="high" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-      <figcaption>Foto folgt · Platzhalter</figcaption>
-      <span class="stamp"><b>4,8 / 5</b><span>106 Google-Bewertungen</span></span>
+      <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%201320%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221320%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22456%22%20y%3D%22426%22%20width%3D%22288%22%20height%3D%22207%22%20rx%3D%2218%22%2F%3E%3Ccircle%20cx%3D%22537%22%20cy%3D%22494%22%20r%3D%2225%22%2F%3E%3Cpath%20d%3D%22M483%20602%20l72%20-63%20l54%2050%20l45%20-36%20l72%2058%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22772%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2290%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22836%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2245%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3Enoch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="1320" fetchpriority="high" decoding="async" alt="Foto folgt – noch kein Foto des Betriebs">
+      <figcaption>Foto folgt</figcaption>
+      <span class="stamp"><b>4,7 / 5</b><span>107 Google-Bewertungen</span></span>
     </figure>
   </div>
 </section>
@@ -410,28 +423,72 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
     <div class="sec-head">
       <span class="eyebrow">Speisekarte</span>
       <h2 class="h2" id="karte-title">Griechische Küche, vom Grill.</h2>
-      <p class="lead">Zwei Bereiche der Karte sind bestätigt. Die Speisekarte des Betriebs gibt es als PDF (Stand Winter 2025) auf der Website des SCBV Tennisstüberls. Auf dieser Seite nennen wir weiterhin keine Preise.</p>
+      <p class="lead">Gerichte und Preise aus der Speisekarte des Betriebs (PDF, Stand Winter 2025, auf der Website des SCBV Tennisstüberls). Google Maps führt das Restaurant derzeit als dauerhaft geschlossen – bitte vor einem Besuch telefonisch prüfen.</p>
     </div>
     <div class="karte-grid">
       <div class="menu-sheet">
-        <div class="menu-cap"><span>Restaurant Afitos · Zorneding</span><b>Karte in Vorbereitung</b></div>
-        <div class="menu-chapter">
-          <span class="ch-num" aria-hidden="true">01</span>
-          <h3>Griechische Küche</h3>
-          <span class="ch-price">Preis auf Anfrage</span>
-          <p>Griechische Gerichte für jeden Geschmack – von herzhaft bis leicht.</p>
+        
+        <div class="menu-cap"><span>Restaurant Afitos · Zorneding</span><b>Preisstand: Speisekarte Winter 2025</b></div>
+        <!-- Quelle: Speisekarte Restaurant Afitos, PDF Winter 2025, https://www.scbv.de/wp-content/uploads/2025/10/Afitos-Speisekarte-final-PDF_Winter-2025.pdf, 26.12.2026 -->
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">01</span>Kalte Vorspeisen</h3>
+        <div class="price-row"><span class="item">Zaziki<small>Joghurt mit Gurken und Knoblauch</small></span><span class="val">6,00 €</span></div>
+        <div class="price-row"><span class="item">Melizanosalata<small>Auberginencreme mit Paprika, Tomaten und Knoblauch</small></span><span class="val">6,50 €</span></div>
+        <div class="price-row"><span class="item">Taramas<small>Fischroggencreme</small></span><span class="val">6,50 €</span></div>
+        <div class="price-row"><span class="item">Kalte gemischte Vorspeise<small>Zaziki, Auberginencreme, Taramas, Schafskäsecreme, gefülltes Weinblatt, Schafskäse, Oliven, Peperoni</small></span><span class="val">12,50 €</span></div>
         </div>
-        <div class="menu-chapter">
-          <span class="ch-num" aria-hidden="true">02</span>
-          <h3>Vom Grill</h3>
-          <span class="ch-price">Preis auf Anfrage</span>
-          <p>Vom Grill – heiß auf den Teller.</p>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">02</span>Warme Vorspeisen</h3>
+        <div class="price-row"><span class="item">Pita<small>Griechisches Fladenbrot mit Oregano oder Knoblauch</small></span><span class="val">3,00 €</span></div>
+        <div class="price-row"><span class="item">Gigantes<small>Gebackene dicke Bohnen in Tomatensauce mit Schafskäse</small></span><span class="val">7,50 €</span></div>
+        <div class="price-row"><span class="item">Florinis<small>Rote Spitzpaprika mit Schafskäse gefüllt</small></span><span class="val">8,50 €</span></div>
+        <div class="price-row"><span class="item">Warme gemischte Vorspeise<small>Zaziki, gebratene Zucchini und Auberginen, Saganaki, gefüllte Paprika, dicke Bohnen, gefülltes Weinblatt, Blätterteigtasche</small></span><span class="val">13,90 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">03</span>Salate</h3>
+        <div class="price-row"><span class="item">Griechischer Bauernsalat<small>Tomaten, Gurken, Paprika, Oliven, Peperoni, Zwiebeln, Schafskäse</small></span><span class="val">12,50 €</span></div>
+        <div class="price-row"><span class="item">Großer gemischter Salat mit Gyros<small>Vom Hähnchen oder Schwein</small></span><span class="val">14,90 €</span></div>
+        <div class="price-row"><span class="item">Kleiner Bauernsalat</span><span class="val">6,90 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">04</span>Fleischgerichte</h3>
+        <div class="price-row"><span class="item">Gyros vom Schwein<small>Mit Zaziki, Pommes und kleinem gemischten Salat</small></span><span class="val">17,50 €</span></div>
+        <div class="price-row"><span class="item">Souvlakia vom Hähnchen oder Schwein<small>Mit Zaziki, Tomatenreis und kleinem gemischten Salat</small></span><span class="val">17,50 €</span></div>
+        <div class="price-row"><span class="item">Afitos-Teller<small>Gyros vom Schwein, Schweinespieß, Bifteki, dazu Zaziki, Tomatenreis und kleiner gemischter Salat</small></span><span class="val">18,90 €</span></div>
+        <div class="price-row"><span class="item">Moussaka<small>Griechischer Auflauf mit Auberginen, Zucchini, Kartoffeln und Hackfleisch, mit Béchamel überbacken</small></span><span class="val">18,50 €</span></div>
+        <div class="price-row"><span class="item">Bifteki gefüllt<small>Hackfleisch, gefüllt mit Schafskäse, dazu Zaziki, Tomatenreis und kleiner gemischter Salat</small></span><span class="val">18,50 €</span></div>
+        <div class="price-row"><span class="item">Lammhaxe<small>Mit Schalotten oder dicken weißen Bohnen und kleinem gemischten Salat</small></span><span class="val">19,90 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">05</span>Fischgerichte</h3>
+        <div class="price-row"><span class="item">Kalamari frittiert<small>Mit Zaziki, Butterreis und kleinem gemischten Salat</small></span><span class="val">18,50 €</span></div>
+        <div class="price-row"><span class="item">Garides Saganaki<small>Garnelen im Pfännchen in Metaxa-Sauce, dazu Butterreis und kleiner gemischter Salat</small></span><span class="val">21,90 €</span></div>
+        <div class="price-row"><span class="item">Doradenfilet vom Grill<small>Mit Butterreis, Gemüse und kleinem gemischten Salat</small></span><span class="val">22,50 €</span></div>
+        <div class="price-row"><span class="item">Fischplatte<small>Zwei Garnelen, Kalamari, Fischfilet, dazu Gemüse, Butterreis und kleiner gemischter Salat</small></span><span class="val">22,50 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">06</span>Vegetarisch und Nudeln</h3>
+        <div class="price-row"><span class="item">Gemüseeintopf griechischer Art<small>Zucchini, Karotten, Kartoffeln, Paprika, grüne Bohnen, Auberginen in Tomatensauce mit Schafskäse, dazu Brot</small></span><span class="val">13,50 €</span></div>
+        <div class="price-row"><span class="item">Spaghetti mit Tomatensauce</span><span class="val">9,90 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">07</span>Für die kleinen Gäste (bis 12 Jahre)</h3>
+        <div class="price-row"><span class="item">Gyros mit Pommes</span><span class="val">8,50 €</span></div>
+        <div class="price-row"><span class="item">Spaghetti mit Tomatensauce</span><span class="val">6,50 €</span></div>
+        <div class="price-row"><span class="item">Pommes</span><span class="val">4,00 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">08</span>Nachspeisen</h3>
+        <div class="price-row"><span class="item">Galaktoboureko, hausgemacht<small>Griechischer Blätterteig mit Grießcreme, dazu eine Kugel Vanilleeis</small></span><span class="val">7,50 €</span></div>
+        <div class="price-row"><span class="item">Griechischer Joghurt mit Honig und Walnüssen</span><span class="val">6,50 €</span></div>
+        </div>
+        <div class="menu-cat"><h3><span class="ch-num" aria-hidden="true">09</span>Getränke</h3>
+        <div class="price-row"><span class="item">Hugo<small>0,3 l</small></span><span class="val">7,50 €</span></div>
+        <div class="price-row"><span class="item">Helles vom Fass<small>0,5 l</small></span><span class="val">4,50 €</span></div>
+        <div class="price-row"><span class="item">Spezi<small>0,5 l</small></span><span class="val">4,50 €</span></div>
+        <div class="price-row"><span class="item">Cappuccino</span><span class="val">3,50 €</span></div>
+        <div class="price-row"><span class="item">Tasse Kaffee</span><span class="val">2,50 €</span></div>
         </div>
         <div class="menu-foot">
-          <p><strong>Allergene und Zusatzstoffe:</strong> Bitte beim Service erfragen. Eine Liste liegt noch nicht vor.</p>
-          <p><strong>Preise:</strong> Die Speisekarte mit Preisen führt der Betrieb als PDF (Stand Winter 2025) auf der Website des SCBV Tennisstüberls. Auf dieser Seite stehen keine Preise; bitte fragen Sie telefonisch oder vor Ort.</p>
+          <p><strong>Preisstand:</strong> Speisekarte Winter 2025 (PDF). Die Karte hängt im Lokal aus; Google Maps führt das Restaurant derzeit als dauerhaft geschlossen – Preise können veraltet sein.</p>
+          <p><strong>Zahlung:</strong> Nur Barzahlung (laut Speisekarte).</p>
+          <p><strong>Aufpreise laut Karte:</strong> Kleiner Bauernsalat statt gemischter Salat 2,50 € · Gemüse oder Pita statt Reis, Pommes oder Salat 1,50 € · Extra Metaxa-Sauce 3,00 € · Seniorenportion 3,00 € weniger.</p>
+          <p><strong>Allergene und Zusatzstoffe:</strong> In der PDF mit Nummern gekennzeichnet (z. B. 6 = glutenhaltig, 7 = laktosehaltig). Bei Fragen hilft der Service.</p>
           <p><a href="https://www.scbv.de/wp-content/uploads/2025/10/Afitos-Speisekarte-final-PDF_Winter-2025.pdf" target="_blank" rel="noopener" style="text-decoration:underline">Speisekarte als PDF öffnen (Stand Winter 2025)</a></p>
         </div>
+      </div>
       </div>
       <aside class="side-card" aria-label="Termine und Reservierung">
         <h3>So kommen Sie an einen Tisch</h3>
@@ -457,15 +514,15 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
     </div>
     <div class="ein-grid">
       <figure class="ein-big">
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20750%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22750%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22510%22%20y%3D%22229%22%20width%3D%22179%22%20height%3D%22129%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22561%22%20cy%3D%22271%22%20r%3D%2216%22%2F%3E%3Cpath%20d%3D%22M527%20339%20l45%20-39%20l34%2031%20l28%20-22%20l45%2036%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22484%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="750" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20750%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22750%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22510%22%20y%3D%22229%22%20width%3D%22179%22%20height%3D%22129%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22561%22%20cy%3D%22271%22%20r%3D%2216%22%2F%3E%3Cpath%20d%3D%22M527%20339%20l45%20-39%20l34%2031%20l28%20-22%20l45%2036%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22484%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3Enoch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="750" loading="lazy" decoding="async" alt="Foto folgt – noch kein Foto des Betriebs">
+        <figcaption>Foto folgt</figcaption>
       </figure>
       <figure class="ein-small">
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%201000%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%221000%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22304%22%20y%3D%22344%22%20width%3D%22192%22%20height%3D%22138%22%20rx%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22389%22%20r%3D%2217%22%2F%3E%3Cpath%20d%3D%22M322%20461%20l48%20-42%20l36%2033%20l30%20-24%20l48%2039%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22575%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22617%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="1000" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%201000%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%221000%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22304%22%20y%3D%22344%22%20width%3D%22192%22%20height%3D%22138%22%20rx%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22389%22%20r%3D%2217%22%2F%3E%3Cpath%20d%3D%22M322%20461%20l48%20-42%20l36%2033%20l30%20-24%20l48%2039%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22575%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22617%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3Enoch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="1000" loading="lazy" decoding="async" alt="Foto folgt – noch kein Foto des Betriebs">
+        <figcaption>Foto folgt</figcaption>
       </figure>
     </div>
-    <p class="hero-note">Foto folgt – diese Platzhalter werden durch eigene Fotos ersetzt.</p>
+    <p class="hero-note">Foto folgt – eigene Fotos des Betriebs werden ergänzt.</p>
   </div>
 </section>
 
@@ -473,17 +530,18 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
 <section class="bewertung" id="bewertung" aria-labelledby="bewertung-title">
   <div class="wrap rate-grid">
     <div>
-      <div class="rate-num">4,8 <small>von 5 Sternen</small></div>
-      <span class="stars" role="img" aria-label="4,8 von 5 Sternen bei Google">
+      <div class="rate-num">4,7 <small>von 5 Sternen</small></div>
+      <span class="stars" role="img" aria-label="4,7 von 5 Sternen bei Google">
         <span class="bg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
         <span class="fg" aria-hidden="true"><span class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></span>
       </span>
     </div>
     <div class="rate-copy">
-      <h2 id="bewertung-title">106 Gäste haben bewertet.</h2>
-      <p>Auf Google kommen unsere Gäste auf 4,8 von 5 Sternen. Wir freuen uns über jede Bewertung – und über jeden Gast, der danach einen Tisch reserviert.</p>
+      <h2 id="bewertung-title">107 Gäste haben bewertet.</h2>
+      <!-- Quelle: Google Maps Place-ID ChIJy48HeRPjnUcR7U-bBfkZu1E, 26.12.2026 -->
+      <p>Auf Google kommen unsere Gäste auf 4,7 von 5 Sternen. Wir freuen uns über jede Bewertung – und über jeden Gast, der danach einen Tisch reserviert.</p>
     </div>
-    <a class="rate-link" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant%20Afitos%2C%20Hermann-Haage-Weg%202%2C%2085604%20Zorneding&amp;query_place_id=ChIJy48HeRPjnUcR7U-bBfkZu1E" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">→</span></a>
+    <a class="rate-link" href="https://www.google.com/maps/place/?q=place_id:ChIJy48HeRPjnUcR7U-bBfkZu1E" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -500,7 +558,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       </a>
       <div class="reserv-actions">
         <a class="btn btn-cream" href="tel:+4981066861">Jetzt anrufen</a>
-        <a class="btn btn-outline-light" href="mailto:afitos.tennis@gmx.de">E-Mail schreiben</a>
+        <a class="btn btn-outline-light" href="#karte">Zur Speisekarte</a>
       </div>
     </div>
     <div class="steps">
@@ -524,10 +582,11 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
     </div>
     <div class="besuch-grid">
       <div class="hours-box">
-        <h3>Öffnungszeiten</h3>
+        <h3>Zuletzt bekannte Öffnungszeiten</h3>
+        <p class="hours-warn"><b>Google Maps führt das Restaurant derzeit als dauerhaft geschlossen.</b> Die Zeiten unten sind die zuletzt bekannten Zeiten und gelten nur, falls das Restaurant wieder öffnet. Bitte telefonisch prüfen: <a href="tel:+4981066861" style="text-decoration:underline;color:inherit">08106 6861</a>.</p>
         <div class="status" data-hours-status role="status" aria-live="polite">
           <span class="dot" aria-hidden="true"></span>
-          <span data-hours-text>Di–Fr 16–22 Uhr · Sa &amp; So 11:30–22 Uhr · Montag Ruhetag</span>
+          <span data-hours-text>Derzeit geschlossen laut Google Maps</span>
         </div>
         <ul class="hours-list">
           <li class="hours-row closed" data-day="1"><span class="day">Montag <span class="badge">Heute</span></span><span class="time">Ruhetag</span></li>
@@ -539,7 +598,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
           <li class="hours-row" data-day="0"><span class="day">Sonntag <span class="badge">Heute</span></span><span class="time">11:30 – 22:00 Uhr</span></li>
         </ul>
         <p class="hours-note" data-hours-note>An gesetzlichen Feiertagen ist geschlossen, solange keine Sonderöffnung bestätigt ist.</p>
-        <p class="hours-note">Der Status wird aus Ihrer aktuellen Uhrzeit berechnet (Zeitzone Berlin).</p>
+        <p class="hours-note">Der Status zeigt bewusst nie „geöffnet“, solange die Schließungsmeldung nicht geklärt ist. Die Zeiten stammen aus der Speisekarte Winter 2025 und von Google Maps.</p>
       </div>
       <div class="kontakt-box">
         <h3>Kontakt</h3>
@@ -554,7 +613,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
           </div>
           <div class="k-item">
             <small>E-Mail</small>
-            <a href="mailto:afitos.tennis@gmx.de">afitos.tennis@gmx.de</a>
+            <p>E-Mail-Adresse wird ergänzt – bitte rufen Sie an.</p>
           </div>
           <div class="k-item">
             <small>Website</small>
@@ -575,34 +634,9 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
             Route in Google Maps
           </a>
-          <a class="btn btn-outline-light" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant%20Afitos%2C%20Hermann-Haage-Weg%202%2C%2085604%20Zorneding&amp;query_place_id=ChIJy48HeRPjnUcR7U-bBfkZu1E" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+          <a class="btn btn-outline-light" href="https://www.google.com/maps/place/?q=place_id:ChIJy48HeRPjnUcR7U-bBfkZu1E" target="_blank" rel="noopener">Bei Google ansehen</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- Offene Punkte -->
-<section class="sec offen" id="offen" aria-labelledby="offen-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Für die Übergabe</span>
-      <h2 class="h2" id="offen-title">Was der Betrieb noch liefern muss.</h2>
-    </div>
-    <div class="offen-box">
-      <span class="tag">Offene Punkte · Stand 26.12.2026</span>
-      <p>Dieser Kasten dient der Abstimmung vor der Veröffentlichung. Nichts davon ist erfunden; fehlende Angaben werden ergänzt, sobald der Betrieb sie bestätigt.</p>
-      <ol class="offen-list">
-        <li>Vollständige Speisekarte mit Gerichten und Preisen direkt auf dieser Seite (derzeit „Preis auf Anfrage“; als PDF, Stand Winter 2025, auf der SCBV-Website verlinkt)</li>
-        <li>Allergene und Zusatzstoffe zu den Gerichten</li>
-        <li>Vegetarische und vegane Gerichte, Mittagsangebot (falls vorhanden)</li>
-        <li>Ob Abholung oder Lieferung angeboten wird (auf der bisherigen Seite nicht genannt)</li>
-        <li>Küche- und Servicezeiten, falls sie abweichen; Regeln für Gruppen</li>
-        <li>Sonderöffnungszeiten an Feiertagen und Betriebsferien</li>
-        <li>E-Mail-Adresse afitos.tennis@gmx.de wirkt privat – vom Betrieb prüfen lassen (nicht geändert)</li>
-        <li>Eigene Fotos statt der Platzhalter</li>
-        <li>Impressum- und Datenschutzangaben (siehe unten)</li>
-      </ol>
     </div>
   </div>
 </section>
@@ -619,7 +653,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
         <p>Restaurant Afitos<br>Hermann-Haage-Weg 2<br>85604 Zorneding</p>
         <p>Inhaber / Geschäftsführung / Vertretungsberechtigte: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h3>Kontakt</h3>
-        <p>Telefon: <a href="tel:+4981066861" style="text-decoration:underline">08106 6861</a><br>E-Mail: <a href="mailto:afitos.tennis@gmx.de" style="text-decoration:underline">afitos.tennis@gmx.de</a></p>
+        <p>Telefon: <a href="tel:+4981066861" style="text-decoration:underline">08106 6861</a><br>E-Mail: wird ergänzt – bitte telefonisch melden</p>
         <h3>Registereintrag / Registernummer</h3>
         <p><span class="open">falls vorhanden – vom Betrieb zu ergänzen</span></p>
         <h3>Umsatzsteuer-Identifikationsnummer</h3>
@@ -633,7 +667,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
         <h3>Verbraucherstreitbeilegung</h3>
         <p><span class="open">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></p>
         <h3>Haftung und Urheberrecht</h3>
-        <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Texte und Gestaltung dienen der Vorschau. Bilder sind Platzhalter („Foto folgt“) und werden vor Veröffentlichung durch eigene Fotos ersetzt. Alle Angaben ohne Gewähr.</p>
+        <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Texte und Gestaltung dienen der Vorschau. Bilder: Es werden noch keine Fotos des Betriebs gezeigt („Foto folgt“); eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025 (PDF), Angaben ohne Gewähr.</p>
       </article>
     </div>
   </div>
@@ -648,7 +682,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
     <div class="recht-grid">
       <article>
         <h3>Verantwortlicher</h3>
-        <p>Restaurant Afitos, Hermann-Haage-Weg 2, 85604 Zorneding<br>E-Mail: <a href="mailto:afitos.tennis@gmx.de" style="text-decoration:underline">afitos.tennis@gmx.de</a><br>Weitere Angaben: <span class="open">vom Betrieb zu ergänzen</span></p>
+        <p>Restaurant Afitos, Hermann-Haage-Weg 2, 85604 Zorneding, Telefon 08106 6861<br>E-Mail: wird ergänzt<br>Weitere Angaben: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h3>Hosting und Server-Logfiles</h3>
         <p>Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt, abgerufene Datei). <span class="open">Hoster und Auftragsverarbeitungsvertrag – vom Betrieb zu ergänzen</span></p>
         <h3>Externe Dienste auf dieser Seite</h3>
@@ -679,7 +713,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       <div class="foot-meta">
         <span>Hermann-Haage-Weg 2, 85604 Zorneding</span>
         <a href="tel:+4981066861">08106 6861</a>
-        <a href="mailto:afitos.tennis@gmx.de">afitos.tennis@gmx.de</a>
+        <span>E-Mail wird ergänzt</span>
       </div>
     </div>
     <div class="foot-links">
@@ -689,7 +723,7 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
       <a href="#datenschutz">Datenschutz</a>
       <a href="index.html">Demo-Übersicht</a>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: noch keine Fotos („Foto folgt“) – eigene Fotos werden ergänzt. Preise laut Speisekarte Winter 2025, Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -879,19 +913,14 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
   /* Öffnungszeiten Afitos: Mo Ruhetag, Di–Fr 16–22, Sa/So 11:30–22.
      Sonderöffnung z. B.: '2026-12-24': {closed:true, note:'Heiligabend – Sonderöffnung nicht bestätigt'}
      Betriebsferien z. B.: closures:[{from:'2027-01-05', to:'2027-01-12', note:'Betriebsferien'}] */
+  /* Google Maps führt Afitos am 26.12.2026 als „Dauerhaft geschlossen“ (Place-ID ChIJy48HeRPjnUcR7U-bBfkZu1E).
+     Deshalb ist kein Wochentag als Öffnungstag eingetragen: Der Status zeigt nie „Jetzt geöffnet“, solange die Schließung nicht geklärt ist.
+     Zuletzt bekannte Zeiten laut Speisekarte Winter 2025: Di–Fr 16–22, Sa/So 11:30–22, Montag Ruhetag. */
   AH.init({
-    regular: {
-      0: [[690, 1320]],
-      1: null,
-      2: [[960, 1320]],
-      3: [[960, 1320]],
-      4: [[960, 1320]],
-      5: [[960, 1320]],
-      6: [[690, 1320]]
-    },
+    regular: { 0: null, 1: null, 2: null, 3: null, 4: null, 5: null, 6: null },
     special: {},
     closures: [],
-    note: 'An gesetzlichen Feiertagen ist geschlossen, solange keine Sonderöffnung bestätigt ist.'
+    note: 'Google Maps führt das Restaurant derzeit als dauerhaft geschlossen. Ob und wann wieder geöffnet ist, ist nicht bestätigt – bitte telefonisch prüfen: 08106 6861.'
   });
 
   /* Mobiles Menü: Escape schließt, Link-Klick schließt, aria-expanded mitführen. */
@@ -914,5 +943,12 @@ footer{background:var(--olive-dark);color:#d7ccb8;padding:clamp(32px,5vw,52px) 0
   }
 })();
 </script>
+<!-- INTERN (nicht anzeigen) – offene Punkte Restaurant Afitos, Stand 26.12.2026:
+  - Betriebsstatus: Google Maps führt Afitos als „Dauerhaft geschlossen“ (26.12.2026); SCBV (scbv.de) und Gemeinde Zorneding führen das Restaurant noch. Klärung mit dem Betrieb läuft (08106 6861). Deshalb keine Fotos, kein „geöffnet“-Status, Zeiten als „zuletzt bekannt“ gekennzeichnet.
+  - Speisekarte: Preise auf der Seite = Speisekarte Winter 2025 (PDF, scbv.de).
+  - E-Mail: Die bisherige Adresse ist eine private GMX-Adresse und wurde von der Seite entfernt (Text, mailto, JSON-LD, Footer); Geschäftsadresse ergänzen.
+  - Fotos: Google Maps zeigt 37 Fotos; die Seite zeigt bewusst keine Fotos (3 Platzhalter-Figuren mit „Foto folgt“), solange der Betriebsstatus unklar ist.
+  - Impressum/Datenschutz: Inhaber, Register, USt-IdNr., Hoster, Aufsichtsbehörde ergänzen.
+  - Sonderöffnungszeiten an Feiertagen und Betriebsferien nicht bestätigt. -->
 </body>
 </html>

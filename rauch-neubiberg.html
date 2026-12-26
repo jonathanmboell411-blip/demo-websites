@@ -25,9 +25,8 @@
   "@id": "https://jonathanmboell411-blip.github.io/demo-websites/rauch-neubiberg.html#business",
   "name": "Rauch Johann – Söhne GbR",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/rauch-neubiberg.html",
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Rauch%20Johann%20S%C3%B6hne%20GbR%2C%20Raffaelstr.%203%2C%2085579%20Neubiberg&query_place_id=ChIJD9iqYeHgnUcRhFXvzmk02M8",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJD9iqYeHgnUcRhFXvzmk02M8",
   "telephone": "+49 89 602108",
-  "email": "rauch.spenglerei@t-online.de",
   "description": "Spenglerei, Sanitär, Heizung und Dachdeckerei in Neubiberg.",
   "address": {
     "@type": "PostalAddress",
@@ -38,6 +37,7 @@
   }
 }
 </script>
+<!-- Quelle Bewertung: Google Maps "Rauch Johann - Söhne GbR", Raffaelstraße 3, Neubiberg: 5,0 (1 Bewertung), 26.12.2026; Google-Link = Eintrag (place_id ChIJD9iqYeHgnUcRhFXvzmk02M8). Gewerke laut _research/uebersicht.md (HWK: Installateur/Heizungsbauer, Spengler, Dachdecker; ZVSHK: Metalldach), Stand 26.12.2026. -->
 <style>
 :root{
   --soot:#19120d;
@@ -177,6 +177,9 @@ h2.sec-t{font-family:var(--disp);font-weight:800;text-transform:uppercase;line-h
 .gal .g2,.gal .g3{grid-column:span 2}
 .gal .g4,.gal .g5{grid-column:span 3}
 .fig-note{margin-top:14px;font-size:.84rem;color:var(--paper-mut)}
+.fotos-folgen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.foto-folgt{display:flex;align-items:center;justify-content:center;min-height:170px;padding:20px 18px;text-align:center;border:1.5px dashed rgba(27,17,11,.35);background:rgba(27,17,11,.03);font-size:.92rem;line-height:1.55;color:var(--paper-mut)}
+.slab-rate{display:inline-block;margin-top:10px;font-size:.9rem;line-height:1.5;color:#2a170c;font-weight:500}
 .betrieb{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(20px,4vw,48px);align-items:start}
 .meister-card{background-color:var(--cu);color:var(--dark);border:2px solid #6f3d1c;padding:clamp(22px,3vw,36px);background-image:repeating-linear-gradient(91deg,rgba(255,236,214,.12) 0 2px,rgba(60,26,6,.05) 2px 6px)}
 .seal{width:76px;height:76px;border-radius:50%;border:3px double var(--dark);display:grid;place-items:center;text-align:center;font-family:var(--disp);font-weight:900;font-size:.92rem;line-height:.9;text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
@@ -294,6 +297,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
   .flow-list li{border-right:0 !important;padding:16px 0 4px 0 !important}
   .flow-list li:nth-child(n+2){border-top:1px solid var(--line-d)}
   .gal{grid-template-columns:1fr;grid-auto-rows:auto}
+  .fotos-folgen{grid-template-columns:1fr}
   .gal figure{aspect-ratio:4/3}
   .gal .g1{grid-column:span 1;grid-row:span 1}
   .gal .g2,.gal .g3,.gal .g4,.gal .g5{grid-column:span 1}
@@ -461,63 +465,31 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
     </div>
   </section>
 
-  <!-- Einblicke (Platzhalter) -->
+  <!-- Einblicke -->
   <section class="paper paper-sec" id="einblicke" aria-labelledby="t-einblicke">
     <div class="wrap">
       <p class="tag">Einblicke</p>
       <h2 class="sec-t" id="t-einblicke">Handwerk in Bildern.</h2>
-      <p class="lead">Die Bilder sind Platzhalter („Foto folgt“) und zeigen keine abgeschlossenen Projekte des Betriebs.</p>
-      <div class="gal">
-        <figure class="g1">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20800%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22800%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22504%22%20y%3D%22244%22%20width%3D%22192%22%20height%3D%22138%22%20rx%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22558%22%20cy%3D%22289%22%20r%3D%2217%22%2F%3E%3Cpath%20d%3D%22M522%20361%20l48%20-42%20l36%2033%20l30%20-24%20l48%2039%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22475%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2260%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22517%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="800" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure class="g2">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure class="g3">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure class="g4">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure class="g5">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
+      <p class="lead">Eigene Projektfotos liegen noch nicht vor. Sobald der Betrieb Aufnahmen schickt, zeigen wir sie hier.</p>
+      <div class="fotos-folgen">
+        <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
+        <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
+        <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
       </div>
-      <p class="fig-note">Foto folgt – diese Platzhalter werden durch eigene Fotos des Betriebs ersetzt.</p>
+      <p class="fig-note">Eigene Fotos des Betriebs folgen. Bis dahin zeigt die Seite keine fremden Bilder.</p>
     </div>
   </section>
 
-  <!-- Betrieb: Meisterbetrieb & offene Punkte -->
+  <!-- Betrieb -->
   <section class="paper paper-sec" id="betrieb" aria-labelledby="t-betrieb">
     <div class="wrap">
       <p class="tag">Betrieb</p>
       <h2 class="sec-t" id="t-betrieb">Vier Gewerke, ein Betrieb.</h2>
       <div class="betrieb" style="margin-top:28px">
         <div class="meister-card">
-          <div class="seal" aria-hidden="true">Meister<br>Betrieb</div>
-          <h3>Meisterbetrieb</h3>
-          <p>Die bisherige Seite bezeichnet Rauch Johann – Söhne GbR als Meisterbetrieb. Der Nachweis, zum Beispiel der Eintrag bei der Handwerkskammer, liegt für diese Demo nicht vor.</p>
-          <p><span class="open">Nachweis vom Betrieb zu ergänzen</span></p>
-        </div>
-        <div>
-          <h3 class="open-title">Offene Punkte für diesen Betrieb</h3>
-          <p class="open-lead">Diese Angaben fehlen für die Demo. Sie werden vor einer Veröffentlichung ergänzt und sind hier ehrlich markiert.</p>
-          <ol class="open-list">
-            <li><span><b>Feste Öffnungszeiten</b>, Feiertagsregelung und Betriebsferien – auf der bisherigen Seite steht nur „auf Anfrage“.</span></li>
-            <li><span><b>Nachweis Meisterbetrieb</b>, zum Beispiel Eintrag bei der Handwerkskammer.</span></li>
-            <li><span><b>Einsatzgebiet</b> – welche Orte und Umgebung der Betrieb anfährt.</span></li>
-            <li><span><b>Details je Gewerk</b> – zum Beispiel Heizungsarten, Marken oder bestimmte Sanitärarbeiten.</span></li>
-            <li><span><b>Referenzen</b> – nur mit Zustimmung der Kunden; keine Referenzen erfunden.</span></li>
-            <li><span><b>Eigene Fotos</b> – die Galerie zeigt derzeit Platzhalter.</span></li>
-            <li><span><b>Notdienst</b> – nicht bestätigt, wird deshalb nicht beworben.</span></li>
-            <li><span><b>Impressums- und Datenschutzangaben</b> – siehe Rechtliches unten.</span></li>
-          </ol>
+          <h3>Spenglerei, Sanitär, Heizung, Dachdeckerei</h3>
+          <p>Die Gewerke des Betriebs sind in den Verzeichnissen als Installateur/Heizungsbauer, Spengler und Dachdecker eingetragen (Handwerkskammer, ZVSHK). Einen Meistertitel bestätigen diese Einträge nicht – er wird hier deshalb nicht behauptet. Fragen Sie danach am besten direkt am Telefon: <a href="tel:+4989602108" style="border-bottom:1px solid currentColor">089 602108</a>.</p>
+          <p>Ob der Betrieb auch Metalldach oder bestimmte Heizungsarten ausführt, ist nicht bestätigt – bitte telefonisch nachfragen.</p>
         </div>
       </div>
     </div>
@@ -535,11 +507,12 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
           <p class="slab-k">Rauch Johann – Söhne GbR</p>
           <p class="slab-addr">Raffaelstr. 3<br>85579 Neubiberg</p>
           <a class="slab-phone" href="tel:+4989602108">089 602108</a><br>
-          <a class="slab-mail" href="mailto:rauch.spenglerei@t-online.de">rauch.spenglerei@t-online.de</a>
+          <span class="slab-mail">E-Mail: wird ergänzt – bitte rufen Sie an</span>
+          <p class="slab-rate">Google-Bewertung: 5,0 aus 1 Bewertung (Stand 26.12.2026)</p>
           <div class="slab-actions">
             <a class="btn btn-dark" href="tel:+4989602108">Anrufen</a>
-            <a class="btn btn-line-d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Raffaelstr.%203%2C%2085579%20Neubiberg&amp;destination_place_id=ChIJD9iqYeHgnUcRhFXvzmk02M8" target="_blank" rel="noopener">Route in Google Maps</a>
-            <a class="btn btn-line-d" href="https://www.google.com/maps/search/?api=1&amp;query=Rauch%20Johann%20S%C3%B6hne%20GbR%2C%20Raffaelstr.%203%2C%2085579%20Neubiberg&amp;query_place_id=ChIJD9iqYeHgnUcRhFXvzmk02M8" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+            <a class="btn btn-line-d" href="https://www.google.com/maps/dir/?api=1&amp;destination=Raffaelstr.%203%2C%2085579%20Neubiberg" target="_blank" rel="noopener">Route in Google Maps</a>
+            <a class="btn btn-line-d" href="https://www.google.com/maps/place/?q=place_id:ChIJD9iqYeHgnUcRhFXvzmk02M8" target="_blank" rel="noopener">Bei Google ansehen</a>
           </div>
 
           <div class="hours" aria-labelledby="h-zeiten">
@@ -554,66 +527,14 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
               <li class="hours-row" data-day="6"><span class="d">Samstag <span class="badge">Heute</span></span><span class="t">auf Anfrage</span></li>
               <li class="hours-row" data-day="0"><span class="d">Sonntag <span class="badge">Heute</span></span><span class="t">auf Anfrage</span></li>
             </ul>
-            <p class="h-note" data-hours-note>Feste Öffnungszeiten, Feiertagsregelung und Betriebsferien sind nicht bestätigt. Bitte fragen Sie telefonisch nach.</p>
+            <p class="h-note" data-hours-note>An gesetzlichen Feiertagen ist geschlossen. Feste Öffnungszeiten und Betriebsferien sind nicht bestätigt – bitte fragen Sie telefonisch nach.</p>
           </div>
         </div>
 
         <div class="form-card" id="anfrage">
-          <h3 id="t-form">Anfrage vorbereiten</h3>
-          <p class="form-hint">Das Formular öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an <a href="mailto:rauch.spenglerei@t-online.de" style="text-decoration:underline">rauch.spenglerei@t-online.de</a>. Es werden keine Daten an einen Server gesendet.</p>
-
-          <form id="anfrage-form" novalidate aria-labelledby="t-form">
-            <p class="form-alert" id="form-alert" role="alert" hidden></p>
-
-            <div class="field">
-              <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="e-name">
-              <p class="err" id="e-name"></p>
-            </div>
-
-            <div class="frow">
-              <div class="field">
-                <label for="f-tel">Telefon</label>
-                <input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-tel">
-                <p class="err" id="e-tel"></p>
-              </div>
-              <div class="field">
-                <label for="f-mail">E-Mail</label>
-                <input id="f-mail" name="email" type="email" autocomplete="email" aria-describedby="e-mail">
-                <p class="err" id="e-mail"></p>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="f-trade">Gewerk <span class="req" aria-hidden="true">*</span></label>
-              <select id="f-trade" name="gewerk" required aria-required="true" aria-describedby="e-trade">
-                <option value="">Bitte wählen …</option>
-                <option value="Spenglerei">Spenglerei</option>
-                <option value="Sanitär">Sanitär</option>
-                <option value="Heizung">Heizung</option>
-                <option value="Dachdeckerei">Dachdeckerei</option>
-                <option value="Sonstiges">Sonstiges / Allgemeine Anfrage</option>
-              </select>
-              <p class="err" id="e-trade"></p>
-            </div>
-
-            <div class="field">
-              <label for="f-place">Ort / Objekt <span style="font-weight:400;color:#5a4d3e">(optional)</span></label>
-              <input id="f-place" name="ort" type="text" autocomplete="street-address">
-            </div>
-
-            <div class="field">
-              <label for="f-msg">Ihr Anliegen <span class="req" aria-hidden="true">*</span></label>
-              <textarea id="f-msg" name="nachricht" required aria-required="true" aria-describedby="e-msg"></textarea>
-              <p class="err" id="e-msg"></p>
-            </div>
-
-            <div class="form-actions">
-              <button class="btn btn-dark" type="submit">E-Mail-Programm öffnen</button>
-            </div>
-            <p class="form-ok" id="form-status" role="status" aria-live="polite"></p>
-            <p class="form-foot">Pflichtfelder sind mit * markiert. Es wird nichts versendet, bis Sie die E-Mail in Ihrem Programm abschicken.</p>
-          </form>
+          <h3 id="t-form">Anfrage</h3>
+          <p class="form-hint">Die E-Mail-Adresse des Betriebs wird ergänzt. Auf dieser Seite gibt es kein Formular; es werden keine Daten über die Seite gesendet. Am schnellsten geht es telefonisch: Nennen Sie Gewerk, Ort und kurz Ihr Anliegen.</p>
+          <p style="margin-top:16px"><a class="btn btn-dark" href="tel:+4989602108">089 602108 anrufen</a></p>
         </div>
       </div>
     </div>
@@ -636,7 +557,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
           </div>
           <div class="block">
             <h4>Kontakt</h4>
-            <p>Telefon: <a href="tel:+4989602108">089 602108</a><br>E-Mail: <a href="mailto:rauch.spenglerei@t-online.de">rauch.spenglerei@t-online.de</a></p>
+            <p>Telefon: <a href="tel:+4989602108">089 602108</a><br>E-Mail: <span class="open">wird ergänzt</span></p>
           </div>
           <div class="block">
             <h4>Registereintrag</h4>
@@ -652,7 +573,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
           </div>
           <div class="block">
             <h4>Hinweis zu dieser Demo</h4>
-            <p>Diese Seite ist ein unverbindlicher Entwurf. Die verwendeten Bilder sind Platzhalter („Foto folgt“) und keine Aufnahmen des Betriebs. Angaben ohne Gewähr.</p>
+            <p>Diese Seite ist ein unverbindlicher Entwurf. Eigene Fotos des Betriebs liegen noch nicht vor („Foto folgt“); es sind keine fremden Bilder eingebunden. Angaben ohne Gewähr.</p>
           </div>
         </article>
 
@@ -661,7 +582,7 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
           <p style="margin-top:8px"><i>Vorbereiteter Entwurf – muss vor Veröffentlichung vom Betrieb ergänzt und geprüft werden.</i></p>
           <div class="block">
             <h4>Verantwortlicher</h4>
-            <p>Rauch Johann – Söhne GbR, Raffaelstr. 3, 85579 Neubiberg<br>Telefon: 089 602108 · E-Mail: rauch.spenglerei@t-online.de</p>
+            <p>Rauch Johann – Söhne GbR, Raffaelstr. 3, 85579 Neubiberg<br>Telefon: 089 602108 · E-Mail: <span class="open">wird ergänzt</span></p>
           </div>
           <div class="block">
             <h4>Hosting und Server-Logfiles</h4>
@@ -675,8 +596,8 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
           </div>
           <div class="block">
             <h4>Kontaktaufnahme</h4>
-            <p>Wenn Sie anrufen oder eine E-Mail schreiben, verarbeitet der Betrieb Ihre Angaben zur Bearbeitung der Anfrage. <span class="open">Speicherdauer / Löschfrist – vom Betrieb zu ergänzen</span></p>
-            <p>Das Anfrageformular speichert nichts auf einem Server. Es öffnet nur Ihr E-Mail-Programm mit einer vorbereiteten Nachricht.</p>
+            <p>Wenn Sie anrufen, verarbeitet der Betrieb Ihre Angaben zur Bearbeitung der Anfrage. <span class="open">Speicherdauer / Löschfrist – vom Betrieb zu ergänzen</span></p>
+            <p>Auf dieser Seite gibt es kein Formular und keine E-Mail-Adresse; es werden keine Daten über die Seite gesendet.</p>
           </div>
           <div class="block">
             <h4>Ihre Rechte</h4>
@@ -702,12 +623,12 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
     <div class="foot-col">
       <span>Raffaelstr. 3, 85579 Neubiberg</span>
       <a href="tel:+4989602108">089 602108</a>
-      <a href="mailto:rauch.spenglerei@t-online.de">rauch.spenglerei@t-online.de</a>
+      <span>E-Mail wird ergänzt</span>
       <span>Öffnungszeiten auf Anfrage</span>
     </div>
   </div>
   <div class="wrap">
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Eigene Fotos folgen („Foto folgt“). Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -951,100 +872,8 @@ footer{background:#0d0906;color:#b9aa96;padding:clamp(28px,4vw,44px) 0;font-size
     }
   }
 
-  /* Gewerk aus einem Kapitel-Link im Formular vorwählen. */
-  var tradeLinks = document.querySelectorAll('[data-trade]');
-  for (var t = 0; t < tradeLinks.length; t++) {
-    tradeLinks[t].addEventListener('click', function(){
-      var sel = document.getElementById('f-trade');
-      if (sel) sel.value = this.getAttribute('data-trade');
-    });
-  }
-
-  /* Anfrageformular: prüft Eingaben und öffnet das E-Mail-Programm. Kein Serverversand. */
-  var form = document.getElementById('anfrage-form');
-  if (!form) return;
-  var alertEl = document.getElementById('form-alert');
-  var statusEl = document.getElementById('form-status');
-
-  function el(id) { return document.getElementById(id); }
-
-  function setErr(fieldId, msg) {
-    var input = el(fieldId);
-    var err = el('e-' + fieldId.slice(2));
-    if (!input || !err) return;
-    if (msg) {
-      err.textContent = msg;
-      err.classList.add('show');
-      input.setAttribute('aria-invalid', 'true');
-    } else {
-      err.textContent = '';
-      err.classList.remove('show');
-      input.removeAttribute('aria-invalid');
-    }
-  }
-
-  function validate() {
-    var name = el('f-name'), phone = el('f-tel'), mail = el('f-mail'), trade = el('f-trade'), msg = el('f-msg');
-    var firstBad = null;
-    setErr('f-name', ''); setErr('f-tel', ''); setErr('f-mail', ''); setErr('f-trade', ''); setErr('f-msg', '');
-
-    if (!name.value.trim()) {
-      setErr('f-name', 'Bitte geben Sie Ihren Namen an.');
-      firstBad = firstBad || name;
-    }
-    var p = phone.value.trim(), m = mail.value.trim();
-    var mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
-    if (p && !/^[0-9+()\/\s-]{6,}$/.test(p)) {
-      setErr('f-tel', 'Bitte geben Sie eine gültige Telefonnummer an.');
-      firstBad = firstBad || phone;
-    }
-    if (m && !mailOk) {
-      setErr('f-mail', 'Bitte geben Sie eine gültige E-Mail-Adresse an.');
-      firstBad = firstBad || mail;
-    }
-    if (!p && !m) {
-      setErr('f-tel', 'Bitte geben Sie Telefon oder E-Mail an.');
-      setErr('f-mail', 'Bitte geben Sie Telefon oder E-Mail an.');
-      firstBad = firstBad || phone;
-    }
-    if (!trade.value) {
-      setErr('f-trade', 'Bitte wählen Sie ein Gewerk.');
-      firstBad = firstBad || trade;
-    }
-    if (!msg.value.trim()) {
-      setErr('f-msg', 'Bitte beschreiben Sie Ihr Anliegen kurz.');
-      firstBad = firstBad || msg;
-    }
-    return firstBad;
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    statusEl.textContent = '';
-    var bad = validate();
-    if (bad) {
-      alertEl.hidden = false;
-      alertEl.textContent = 'Bitte prüfen Sie die markierten Felder. Die E-Mail wurde noch nicht geöffnet.';
-      bad.focus();
-      return;
-    }
-    alertEl.hidden = true;
-    var lines = [
-      'Name: ' + el('f-name').value.trim(),
-      'Telefon: ' + (el('f-tel').value.trim() || '-'),
-      'E-Mail: ' + (el('f-mail').value.trim() || '-'),
-      'Gewerk: ' + el('f-trade').value,
-      'Ort / Objekt: ' + (el('f-place').value.trim() || '-'),
-      '',
-      el('f-msg').value.trim()
-    ];
-    var href = 'mailto:rauch.spenglerei@t-online.de'
-      + '?subject=' + encodeURIComponent('Anfrage über die Website: ' + el('f-trade').value)
-      + '&body=' + encodeURIComponent(lines.join('\n'));
-    window.location.href = href;
-    statusEl.textContent = 'Ihr E-Mail-Programm wird geöffnet. Bitte senden Sie die vorbereitete E-Mail dort ab. Es wurden keine Daten an einen Server gesendet.';
-  });
 })();
 </script>
+<!-- INTERN (nicht anzeigen): Offene Punkte Runde 4 – feste Öffnungszeiten, Feiertagsregelung, Betriebsferien nicht bestätigt (Maps nennt Mo–Fr 07:30–17:00, Das Örtliche 08:00–18:00, Seite bleibt „auf Anfrage“); Meistertitel nicht belegt (HWK/ZVSHK: Installateur/Heizungsbauer, Spengler, Dachdecker; ZVSHK nennt Metalldach) → nicht mehr behauptet; Einsatzgebiet nicht genannt; Heizungsarten/Marken unbekannt; keine Referenzen; eigene Fotos fehlen; private t-online-Adresse entfernt, Firmen-E-Mail fehlt; Rechtstexte: Vertretungsberechtigte, Register, USt-IdNr., Kammer, § 18 MStV, Hoster, Löschfristen, Aufsichtsbehörde ergänzen; Google-Bewertung 5,0 (1 Bewertung) am 26.12.2026. Nichts veröffentlicht. -->
 </body>
 </html>

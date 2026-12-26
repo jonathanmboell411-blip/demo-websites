@@ -13,6 +13,9 @@
 <meta property="og:title" content="Feinkost Caffè Italia in Trudering – Caffè, Feinkost, Pasta &amp; Wein">
 <meta property="og:description" content="Vier Kapitel Italien an der Kreillerstraße 172 in München-Trudering: Espresso und Cornetti, Feinkost, Pasta und Panini, Weine. 4,8 von 5 Sternen bei Google.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/feinkost-caffe-italia.html">
+<!-- og:image: lokales Foto (Runde 4, vorher externes CDN) -->
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/img/feinkost-caffe-italia-1.jpg">
+<meta property="og:image:alt" content="Gemischte Antipasti-Platte mit gegrilltem Gemüse, Pilzen und Oliven">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23f6eddc'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='44' text-anchor='middle' fill='%23b5482b'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -167,6 +170,8 @@ ul,ol{list-style:none}
 .items h3{font-family:var(--display);font-weight:700;font-size:clamp(1.4rem,2.3vw,1.9rem);line-height:1.15;letter-spacing:-.01em}
 .items p{margin-top:6px;max-width:46ch;font-size:1rem;line-height:1.65;color:var(--soft)}
 .items .tag{display:inline-block;margin-left:8px;font-family:var(--body);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;vertical-align:middle;border:1px solid var(--rule);padding:2px 7px;border-radius:2px;color:var(--soft)}
+.foto-folgt{margin-top:26px;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-family:var(--body);font-size:.95rem;line-height:1.6;color:var(--soft)}
+.foto-folgt strong{display:block;font-family:var(--display);font-size:1.25rem;color:var(--ink);margin-bottom:4px}
 .price-note{margin-top:20px;padding-left:12px;border-left:3px solid var(--accent);font-size:.9rem;line-height:1.6;color:var(--soft)}
 .chapter-phone{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:700;font-size:.94rem;color:var(--fg);border-bottom:1px solid var(--accent);padding-bottom:3px;min-height:36px}
 .chapter-phone:hover{color:var(--accent)}
@@ -280,7 +285,7 @@ footer :focus-visible{--focus:#ffd98a}
   .toc{grid-template-columns:1fr 1fr}
   .toc a:nth-child(2){border-right:0}
   .toc a:nth-child(1),.toc a:nth-child(2){border-bottom:1px solid var(--line)}
-  .visit-grid{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:720px){
   body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
@@ -327,6 +332,13 @@ footer :focus-visible{--focus:#ffd98a}
 @media print{
   .callbar,.menu-btn,.nav{display:none !important}
   body{padding-bottom:0}
+}
+@media (max-width:420px){
+  .hours-row{flex-wrap:wrap;row-gap:2px}
+  .hours-row.today{margin-left:0;margin-right:0}
+  .hours-row .dots{display:none}
+  .hours-row .time{margin-left:auto}
+  .hours-row .day{gap:6px}
 }
 </style>
 </head>
@@ -396,11 +408,11 @@ footer :focus-visible{--focus:#ffd98a}
           </span>
         </span>
       </span>
-      <span><strong>4,8</strong> von 5 · 209 Bewertungen bei Google</span>
+      <span><strong>4,8</strong> von 5 · 217 Bewertungen bei Google</span><!-- Quelle Bewertung: Google Maps Place-ID ChIJDTIFk9ThnUcRYWrU5JUtuUE, live geprüft 26.12.2026: 4,8 / 217 -->
     </p>
   </div>
   <figure class="hero-fig">
-    <img src="https://cdn.website.dish.co/media/3e/34/4644773/Feinkost-Caffe-Italia-Bearbeitet-jpeg.jpg" width="800" height="802" alt="Gemischte Antipasti-Platte mit gegrilltem Gemüse, Pilzen und Oliven" fetchpriority="high" decoding="async">
+    <img src="assets/img/feinkost-caffe-italia-1.jpg" width="800" height="802" alt="Gemischte Antipasti-Platte mit gegrilltem Gemüse, Pilzen und Oliven" fetchpriority="high" decoding="async">
     <figcaption>Antipasti-Platte · Foto: Feinkost Caffè Italia (offizielle Website)</figcaption>
   </figure>
 </section>
@@ -437,7 +449,7 @@ footer :focus-visible{--focus:#ffd98a}
           <p>Zum Kaffee, für den Start in den Tag.</p>
         </li>
       </ul>
-      <p class="price-note">Getränkekarte und Preise: auf Anfrage. Eine vollständige Karte muss der Betrieb ergänzen.</p>
+      <p class="price-note">Getränke und Preise: auf Anfrage. Eine Preiskarte ist online nicht abrufbar; fragen Sie im Café oder telefonisch.<!-- Quelle: Eatbu-Seite feinkost-caffe-italia.eatbu.com hat keine Preisliste (nur Über uns, Galerie, Kontakt), 26.12.2026 --></p>
       <a class="chapter-phone" href="tel:+498932744298">
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
         Nach der Karte fragen: 089 32744298
@@ -455,18 +467,26 @@ footer :focus-visible{--focus:#ffd98a}
       <h2 id="feinkost-title">Die Vetrina für <em>zuhause.</em></h2>
       <p class="chapter-lead">Italienische Feinkost zum Mitnehmen für die Küche zu Hause.</p>
       <figure class="chapter-fig">
-        <img src="https://cdn.website.dish.co/media/1f/7d/4644834/Feinkost-Caffe-Italia-bearbeitet1-jpeg.jpg" width="744" height="746" alt="Frühstücksplatte mit Aufschnitt, Käse, Konfitüren und Oliven" loading="lazy" decoding="async">
+        <img src="assets/img/feinkost-caffe-italia-2.jpg" width="744" height="746" alt="Frühstücksplatte mit Aufschnitt, Käse, Konfitüren und Oliven" loading="lazy" decoding="async">
         <figcaption>Frühstücksvariation · Foto: Feinkost Caffè Italia (offizielle Website)</figcaption>
       </figure>
     </div>
     <div>
       <ul class="items">
         <li>
-          <h3>Italienische Feinkost</h3>
-          <p>Zum Mitnehmen für die Küche zu Hause. Fragen Sie nach dem aktuellen Angebot.</p>
+          <h3>Antipasti und Feinkost</h3>
+          <p>Antipasti zum Mitnehmen, Panini, Tramenzzini, Focaccia und Pinza – dazu Pasticcini und Kaffeespezialitäten wie Americano, Latte Macchiato und Espresso Cremoso.<!-- Quelle: Eatbu-Seite feinkost-caffe-italia.eatbu.com, „Über Uns“/„Unsere Services“, 26.12.2026 --></p>
+        </li>
+        <li>
+          <h3>Frühstück und Mittag</h3>
+          <p>Frühstücksteller (auch vegetarisch) und jeden Tag neue Mittagsmenüs. Alles auch zum Mitnehmen.<!-- Quelle: Eatbu-Seite, 26.12.2026 --></p>
+        </li>
+        <li>
+          <h3>Gut zu wissen</h3>
+          <p>Barrierefrei, Außenbereich, Parkplätze, Catering, private Veranstaltungen und kostenloses WLAN. Zahlung mit Bar oder Debitkarte.<!-- Quelle: Eatbu-Seite, „Unsere Services“/„Zahlungsmöglichkeiten“, 26.12.2026 --></p>
         </li>
       </ul>
-      <p class="price-note">Sortiment und Preise: auf Anfrage. Eine vollständige Produktliste muss der Betrieb ergänzen.</p>
+      <p class="price-note">Sortiment und Preise: auf Anfrage. Was gerade in der Vetrina liegt, sehen Sie im Laden.<!-- Quelle: Eatbu-Seite, 26.12.2026: Antipasti, Panini, Tramenzzini, Focaccia, Pinza, Pasticcini, Frühstücksteller, wechselnde Mittagsmenüs; ohne Preise --></p>
     </div>
   </div>
 </section>
@@ -481,11 +501,11 @@ footer :focus-visible{--focus:#ffd98a}
       <p class="chapter-lead">Pasta und Panini für den Mittag und für unterwegs.</p>
       <div class="chapter-fig duo">
         <figure>
-          <img src="https://cdn.website.dish.co/media/4f/5c/4647977/Feinkost-Caffe-Italia-Pasta-Schinken-jpeg.jpg" width="800" height="869" alt="Teller Rigatoni mit Schinken und Parmesan" loading="lazy" decoding="async">
+          <img src="assets/img/feinkost-caffe-italia-3.jpg" width="800" height="869" alt="Teller Rigatoni mit Schinken und Parmesan" loading="lazy" decoding="async">
           <figcaption>Mittagsangebot Pasta · Foto: Feinkost Caffè Italia (offizielle Website)</figcaption>
         </figure>
         <figure>
-          <img src="https://cdn.website.dish.co/media/07/c0/4644753/Feinkost-Caffe-Italia-Pinza-jpeg.jpg" width="724" height="697" alt="Pinza mit Mozzarella, Rucola und Prosciutto" loading="lazy" decoding="async">
+          <img src="assets/img/feinkost-caffe-italia-4.jpg" width="724" height="697" alt="Pinza mit Mozzarella, Rucola und Prosciutto" loading="lazy" decoding="async">
           <figcaption>Pinza · Foto: Feinkost Caffè Italia (offizielle Website)</figcaption>
         </figure>
       </div>
@@ -501,7 +521,7 @@ footer :focus-visible{--focus:#ffd98a}
           <p>Belegt, warm gepresst und perfekt für unterwegs.</p>
         </li>
       </ul>
-      <p class="price-note">Tagesangebote und Preise: auf Anfrage. Eine Tageskarte muss der Betrieb ergänzen.</p>
+      <p class="price-note">Tagesangebote und Preise: auf Anfrage. Die Mittagsmenüs wechseln täglich und stehen im Café aus.<!-- Quelle: Eatbu-Seite, 26.12.2026: „jeden Tag neue Mittagsmenüs“ --></p>
     </div>
   </div>
 </section>
@@ -514,10 +534,7 @@ footer :focus-visible{--focus:#ffd98a}
       <p class="chapter-kicker">Capitolo 04 · Wein</p>
       <h2 id="wein-title">Ein Glas für den <em>Abend.</em></h2>
       <p class="chapter-lead">Weine für zu Hause – mit Empfehlung, wenn Sie fragen.</p>
-      <figure class="chapter-fig">
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201000%20750%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221000%22%20height%3D%22750%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22410%22%20y%3D%22229%22%20width%3D%22179%22%20height%3D%22129%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22461%22%20cy%3D%22271%22%20r%3D%2216%22%2F%3E%3Cpath%20d%3D%22M427%20339%20l45%20-39%20l34%2031%20l28%20-22%20l45%2036%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22484%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1000" height="750" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
-      </figure>
+      <p class="foto-folgt"><strong>Foto folgt</strong>Eine eigene Aufnahme der Weinauswahl ergänzt der Betrieb. Die übrigen Fotos zeigen den Betrieb.</p>
     </div>
     <div>
       <ul class="items">
@@ -526,7 +543,7 @@ footer :focus-visible{--focus:#ffd98a}
           <p>Ein paar Flaschen für den Abend. Fragen Sie ruhig nach einer Empfehlung.</p>
         </li>
       </ul>
-      <p class="price-note">Weinkarte und Preise: auf Anfrage. Eine Auswahl mit Preisen muss der Betrieb ergänzen.</p>
+      <p class="price-note">Weinkarte und Preise: auf Anfrage. Die Weinauswahl steht im Laden; fragen Sie nach einer Empfehlung.<!-- Quelle: keine Weinkarte mit Preisen auffindbar, 26.12.2026 --></p>
       <a class="chapter-phone" href="tel:+498932744298">
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
         Nach einer Empfehlung fragen: 089 32744298
@@ -540,7 +557,7 @@ footer :focus-visible{--focus:#ffd98a}
   <div class="rating-in">
     <p class="rating-num">4,8<small>von 5</small></p>
     <div class="rating-copy">
-      <h2 id="rating-title">209 Bewertungen bei Google</h2>
+      <h2 id="rating-title">217 Bewertungen bei Google</h2>
       <p>
         <span class="stars" style="--pct:96%" role="img" aria-label="4,8 von 5 Sternen">
           <span class="bg" aria-hidden="true">
@@ -561,8 +578,8 @@ footer :focus-visible{--focus:#ffd98a}
           </span>
         </span>
         Grazie an alle, die sich die Zeit genommen haben.
-      </p>
-      <a class="rating-link" href="https://www.google.com/maps/search/?api=1&amp;query=Feinkost%20Caff%C3%A8%20Italia%2C%20Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&amp;query_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">→</span></a>
+      </p><!-- Quelle Bewertung: Google Maps Place-ID ChIJDTIFk9ThnUcRYWrU5JUtuUE, 26.12.2026: 4,8 / 217 -->
+      <a class="rating-link" href="https://www.google.com/maps/search/?api=1&amp;query=Feinkost%20Caff%C3%A8%20Italia%2C%20Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&amp;query_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -610,7 +627,7 @@ footer :focus-visible{--focus:#ffd98a}
             </div>
             <div>
               <small>E-Mail</small>
-              <a href="mailto:feinkostcaffeitalia@gmail.com">feinkostcaffeitalia@gmail.com</a>
+              <span>wird ergänzt – bitte anrufen</span>
             </div>
             <div>
               <small>Website</small>
@@ -623,22 +640,12 @@ footer :focus-visible{--focus:#ffd98a}
           </div>
           <div class="contact-actions">
             <a class="btn btn-solid" href="tel:+498932744298">Anrufen</a>
-            <a class="btn btn-outline" href="mailto:feinkostcaffeitalia@gmail.com">E-Mail schreiben</a>
-            <a class="btn btn-outline" href="https://feinkost-caffe-italia.eatbu.com/" target="_blank" rel="noopener">Website mit Speisekarte</a>
+            <a class="btn btn-outline" href="https://feinkost-caffe-italia.eatbu.com/" target="_blank" rel="noopener">Website bei Eatbu (Galerie &amp; Kontakt)</a>
             <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&amp;destination_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE" target="_blank" rel="noopener">Route in Google Maps</a>
           </div>
-          <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Feinkost%20Caff%C3%A8%20Italia%2C%20Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&amp;query_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">→</span></a>
+          <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Feinkost%20Caff%C3%A8%20Italia%2C%20Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&amp;query_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
         </div>
 
-        <details class="open-points">
-          <summary>Was für die echte Website noch fehlt</summary>
-          <ul>
-            <li>Preise, Getränkekarte, Tagesangebote und Sortimentsliste</li>
-            <li>Ob es Vorbestellung, Sitzplätze oder eine Terrasse gibt</li>
-            <li>Firmen-E-Mail statt der Gmail-Adresse</li>
-            <li>Weitere eigene Fotos (ergänzend zu den Fotos mit Quellenangabe) sowie die Angaben für Impressum und Datenschutz</li>
-          </ul>
-        </details>
       </div>
     </div>
   </div>
@@ -656,7 +663,7 @@ footer :focus-visible{--focus:#ffd98a}
       <p>Inhaber / Geschäftsführung: <span class="todo">vom Betrieb zu ergänzen</span></p>
 
       <h3>Kontakt</h3>
-      <p>Telefon: <a href="tel:+498932744298">089 32744298</a><br>E-Mail: <a href="mailto:feinkostcaffeitalia@gmail.com">feinkostcaffeitalia@gmail.com</a></p>
+      <p>Telefon: <a href="tel:+498932744298">089 32744298</a><br>E-Mail: wird ergänzt (bitte telefonisch kontaktieren)</p>
 
       <h3>Register und Steuern</h3>
       <p>Registereintrag / Registernummer: <span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
@@ -672,7 +679,7 @@ footer :focus-visible{--focus:#ffd98a}
       <p>Teilnahmebereitschaft an einem Streitbeilegungsverfahren: <span class="todo">vom Betrieb zu ergänzen</span></p>
 
       <h3>Urheberrecht und Bilder</h3>
-      <p>Texte und Gestaltung dieses Entwurfs dürfen nur mit Zustimmung verwendet werden. Die gezeigten Fotos sind Platzhalter („Foto folgt“) oder Fotos des Betriebs von seiner Website und seinem Facebook-Profil (Quelle in der Bildunterschrift). Sie werden durch eigene Fotos ergänzt bzw. ersetzt.</p>
+      <p>Texte und Gestaltung dieses Entwurfs dürfen nur mit Zustimmung verwendet werden. Die gezeigten Fotos sind Fotos des Betriebs von seiner Website und seinem Facebook-Profil (Quelle in der Bildunterschrift) sowie Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift). Eine Nutzungslizenz für die Fotos wird nicht behauptet; sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ergänzt bzw. ersetzt. Wo ein Motiv fehlt, steht „Foto folgt“.</p>
     </article>
 
     <article id="datenschutz" aria-labelledby="datenschutz-title">
@@ -680,7 +687,7 @@ footer :focus-visible{--focus:#ffd98a}
       <p class="legal-note">Vorbereiteter Entwurf. Die Datenschutzerklärung muss vor der Veröffentlichung vom Betrieb geprüft und ergänzt werden.</p>
 
       <h3>Verantwortlicher</h3>
-      <p>Feinkost Caffè Italia, Kreillerstraße 172, 81825 München<br>E-Mail: <a href="mailto:feinkostcaffeitalia@gmail.com">feinkostcaffeitalia@gmail.com</a></p>
+      <p>Feinkost Caffè Italia, Kreillerstraße 172, 81825 München<br>Telefon: <a href="tel:+498932744298">089 32744298</a><br>E-Mail: wird ergänzt (bitte telefonisch kontaktieren)</p>
 
       <h3>Hosting und Server-Logfiles</h3>
       <p>Hoster und Auftragsverarbeitungsvertrag: <span class="todo">vom Betrieb zu ergänzen</span></p>
@@ -688,12 +695,12 @@ footer :focus-visible{--focus:#ffd98a}
 
       <h3>Externe Dienste auf dieser Seite</h3>
       <p>Schriften: Die Seite lädt die Schriften Playfair Display und Karla von Google Fonts. Dabei wird die IP-Adresse an Google übertragen. Vor der Veröffentlichung sollten die Schriften lokal eingebunden oder eine Einwilligung eingeholt werden.</p>
-      <p>Bilder: Die Fotos werden von cdn.website.dish.co (Eatbu / Dish) geladen. Dabei wird Ihre IP-Adresse an den Anbieter übertragen. <span class="todo">Einwilligung bzw. eigene Fotos auf dem eigenen Webspace – vom Betrieb zu ergänzen</span></p>
+      <p><strong>Fotos:</strong> Die Fotos des Betriebs (Quelle: offizielle Website/Eatbu, in der Bildunterschrift genannt) sowie die Vorschau-Fotos aus dem Google-Maps-Eintrag sind als lokale Dateien eingebunden. Beim Aufruf der Seite werden dafür keine Daten an Dritte übertragen. Die Vorschau-Fotos werden vor der Veröffentlichung durch eigene Fotos des Betriebs ersetzt.</p>
       <p>Google Maps: Die Karte wird nicht eingebettet. Google Maps wird nur als Link geöffnet, wenn Sie klicken. Dabei gelten die Datenschutzbestimmungen von Google.</p>
       <p>Cookies, Tracking und Reichweitenmessung werden auf dieser Seite nicht eingesetzt.</p>
 
       <h3>Kontaktaufnahme</h3>
-      <p>Wenn Sie anrufen oder eine E-Mail schreiben, verarbeitet der Betrieb Ihre Angaben, um die Anfrage zu beantworten. Auf dieser Seite gibt es kein Formular; es werden keine Eingaben an einen Server gesendet. Speicherdauer der E-Mails: <span class="todo">Löschfrist – vom Betrieb zu ergänzen</span></p>
+      <p>Wenn Sie anrufen, verarbeitet der Betrieb Ihre Angaben, um die Anfrage zu beantworten. Auf dieser Seite gibt es kein Formular; es werden keine Eingaben an einen Server gesendet. Eine E-Mail-Adresse des Betriebs wird ergänzt. Speicherdauer telefonischer Anfragen: <span class="todo">Löschfrist – vom Betrieb zu ergänzen</span></p>
 
       <h3>Ihre Rechte</h3>
       <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren: <span class="todo">zuständige Behörde – vom Betrieb zu ergänzen</span></p>
@@ -720,11 +727,11 @@ footer :focus-visible{--focus:#ffd98a}
       </nav>
       <div class="foot-meta">
         Kreillerstraße 172, 81825 München<br>
-        <a href="tel:+498932744298">089 32744298</a> · <a href="mailto:feinkostcaffeitalia@gmail.com">feinkostcaffeitalia@gmail.com</a><br>
+        <a href="tel:+498932744298">089 32744298</a> · E-Mail: wird ergänzt<br>
         <a href="https://feinkost-caffe-italia.eatbu.com/" target="_blank" rel="noopener">Website</a> · <a href="https://www.facebook.com/100897059254907" target="_blank" rel="noopener">Facebook</a>
       </div>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) oder Fotos laut Bildunterschrift mit Quelle. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Fotos des Betriebs bzw. Vorschau-Fotos von Google Maps laut Bildunterschrift mit Quelle; fehlende Motive sind als „Foto folgt“ gekennzeichnet. Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -734,15 +741,16 @@ footer :focus-visible{--focus:#ffd98a}
   <span>Anrufen · 089 32744298</span>
 </a>
 
+<!-- Quelle Bewertung: Google Maps Place-ID ChIJDTIFk9ThnUcRYWrU5JUtuUE, live geprüft 26.12.2026: 4,8 / 217 Bewertungen -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CafeOrCoffeeShop",
   "name": "Feinkost Caffè Italia",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/img/feinkost-caffe-italia-1.jpg",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/feinkost-caffe-italia.html",
   "sameAs": ["https://feinkost-caffe-italia.eatbu.com/", "https://www.facebook.com/100897059254907"],
   "telephone": "+49 89 32744298",
-  "email": "feinkostcaffeitalia@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Kreillerstraße 172",
@@ -767,7 +775,7 @@ footer :focus-visible{--focus:#ffd98a}
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
-    "reviewCount": "209",
+    "reviewCount": "217",
     "bestRating": "5"
   },
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Feinkost%20Caff%C3%A8%20Italia%2C%20Kreillerstra%C3%9Fe%20172%2C%2081825%20M%C3%BCnchen&query_place_id=ChIJDTIFk9ThnUcRYWrU5JUtuUE"
@@ -995,5 +1003,13 @@ BusinessHours.init({
   });
 })();
 </script>
+<!-- INTERN (nicht anzeigen), offene Punkte Runde 4:
+  - Preise, Getränkekarte, Tagesangebote und Sortimentsliste: auf Eatbu/Website nicht vorhanden -> „auf Anfrage“
+  - Ob es Vorbestellung, Sitzplätze oder eine Terrasse gibt: nicht belegt (Eatbu nennt Außenbereich)
+  - Firmen-E-Mail statt der privaten Gmail-Adresse (von der Seite entfernt)
+  - Impressum/Datenschutz: markierte Angaben (Inhaber, Register, USt-IdNr., Hoster) vom Betrieb ergänzen; Google Fonts lokal einbinden
+  - Weitere eigene Fotos (Wein-Kapitel als „Foto folgt“)
+  - Hinweis: Eatbu-Link ist die Plattformseite des Betriebs, keine eigene Speisekarte; keine Eatbu-Inhalte als eigene ausgegeben
+-->
 </body>
 </html>

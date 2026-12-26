@@ -23,9 +23,8 @@
   "@type": "Electrician",
   "name": "Elektro Maximilian Wieser",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/elektro-wieser.html",
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Elektro%20Maximilian%20Wieser%2C%20Kastanienweg%2027%2C%2085598%20Baldham&query_place_id=ChIJcfbL_HLinUcRKWh1mqfJCLg",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJcfbL_HLinUcRKWh1mqfJCLg",
   "telephone": "+49 175 2034280",
-  "email": "elektro-wieser@gmx.de",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Kastanienweg 27",
@@ -42,6 +41,7 @@
   "knowsAbout": ["Elektroinstallation", "Geräte-Service", "Reparaturen"]
 }
 </script>
+<!-- Quelle Bewertung: Google Maps "Elektro Wieser", 4,6 (12 Bewertungen), 26.12.2026; Google-Link = Eintrag (place_id ChIJcfbL_HLinUcRKWh1mqfJCLg). -->
 <style>
 :root{
   --night:#07101f;
@@ -264,6 +264,8 @@ ul,ol{list-style:none}
 .gal-grid figcaption{margin-top:10px;font-size:.86rem;line-height:1.5;color:var(--p-muted)}
 .gal-grid figcaption b{display:block;margin-bottom:3px;font-family:var(--mono);font-size:.62rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#0b4f96}
 .symnote{margin-top:16px;padding-left:12px;border-left:3px solid #0b4f96;font-size:.85rem;line-height:1.65;color:var(--p-muted)}
+.foto-folgt{display:flex;align-items:center;justify-content:center;min-height:180px;padding:22px 18px;text-align:center;border:1px dashed rgba(11,23,48,.32);border-radius:8px;background:rgba(11,23,48,.03);font-size:.92rem;line-height:1.55;color:var(--p-muted)}
+.c-note{display:inline-block;margin-top:12px;font-size:.98rem;font-weight:500;color:var(--muted)}
 
 /* ---------- FAQ ---------- */
 .faq{background:var(--night-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -500,7 +502,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
         <a href="#anfrage">Anfrage &amp; Rückruf</a>
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a class="m-cta" href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a>
+        <a class="m-cta" href="tel:+491752034280">0175 2034280 anrufen</a>
         <a class="btn btn-y" href="tel:+491752034280">0175 2034280 anrufen</a>
       </nav>
     </details>
@@ -555,10 +557,10 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
 
     <!-- Schaltplan (dekorativ) -->
     <div class="plan" aria-hidden="true">
-      <div class="plan-top"><span>Schaltplan <b>// Ablauf</b></span><span>Baldham · 85598</span></div>
+      <div class="plan-top"><span>Ablauf <b>in drei Schritten</b></span><span>Baldham · 85598</span></div>
       <div class="plan-body">
         <svg viewBox="0 0 480 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-          <text x="18" y="30" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#93a6c6">PLAN_EW_01 // ABLAUF</text>
+          <text x="18" y="30" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#93a6c6">SO GEHT EIN AUFTRAG</text>
           <text x="462" y="30" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#93a6c6">STANDORT 85598</text>
           <g stroke="#63c9f5" stroke-width="2" stroke-linecap="round">
             <path d="M140 107h40"/>
@@ -574,7 +576,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
           <rect x="180" y="78" width="120" height="58" rx="6" fill="#10223f" stroke="#63c9f5" stroke-width="1.6" stroke-opacity=".7"/>
           <rect x="340" y="78" width="120" height="58" rx="6" fill="#10223f" stroke="#63c9f5" stroke-width="1.6" stroke-opacity=".7"/>
           <text x="34" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".4" fill="#ffd23f">01 · ANRUF</text>
-          <text x="34" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">Telefon / E-Mail</text>
+          <text x="34" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">Telefon</text>
           <text x="194" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".4" fill="#e9effa">02 · TERMIN</text>
           <text x="194" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">Blick vor Ort</text>
           <text x="354" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".3" fill="#e9effa">03 · UMSETZUNG</text>
@@ -589,9 +591,9 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
         </svg>
       </div>
       <div class="plan-foot">
-        <span><b>Modul 01</b> Installation</span>
-        <span>Modul 02 Geräte-Service</span>
-        <span>Modul 03 Reparaturen</span>
+        <span><b>Bereich 01</b> Installation</span>
+        <span>Bereich 02 Geräte-Service</span>
+        <span>Bereich 03 Reparaturen</span>
       </div>
     </div>
   </div>
@@ -620,41 +622,40 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
     <div class="modules">
       <article class="mod">
         <div class="mod-top">
-          <span class="no">MOD 01</span>
+          <span class="no">Bereich 01</span>
           <span class="ico" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M12 8.5l-2.4 4.2h2.6l-.8 3.3 3.4-4.6h-2.6z"/></svg>
           </span>
         </div>
         <h3>Elektroinstallation</h3>
         <p>Neue Steckdosen, Leitungen oder ein ganzer Raum: Wir installieren und prüfen die Anlage.</p>
-        <span class="code">// planen · installieren · prüfen</span>
+        <span class="code">Planen, installieren, prüfen.</span>
       </article>
       <article class="mod">
         <div class="mod-top">
-          <span class="no">MOD 02</span>
+          <span class="no">Bereich 02</span>
           <span class="ico" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 10h8M8 14h4"/><circle cx="17" cy="14" r="1.2" fill="currentColor" stroke="none"/></svg>
           </span>
         </div>
         <h3>Geräte-Service</h3>
         <p>Vom Anschluss bis zur Fehlersuche: Wir kümmern uns um Ihre Elektrogeräte.</p>
-        <span class="code">// anschließen · prüfen · betreuen</span>
+        <span class="code">Anschließen, prüfen, betreuen.</span>
       </article>
       <article class="mod">
         <div class="mod-top">
-          <span class="no">MOD 03</span>
+          <span class="no">Bereich 03</span>
           <span class="ico" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.8 6.6a4.4 4.4 0 0 0-5.9 5.5l-5 5a1.9 1.9 0 0 0 2.7 2.7l5-5a4.4 4.4 0 0 0 5.5-5.9l-2.6 2.6-2.4-.5-.5-2.4z"/></svg>
           </span>
         </div>
         <h3>Reparaturen</h3>
         <p>Etwas funktioniert nicht mehr richtig? Wir sehen es uns an und reparieren es.</p>
-        <span class="code">// ansehen · finden · beheben</span>
+        <span class="code">Ansehen, Ursache finden, beheben.</span>
       </article>
     </div>
     <p class="after-note">
       <span>Preise: auf Anfrage – bitte telefonisch erfragen.</span>
-      <a href="#offene-punkte">Offene Angaben im Entwurf ansehen</a>
     </p>
   </div>
 </section>
@@ -671,7 +672,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <li class="node">
         <span class="lbl">01 · Anruf</span>
         <h3>Anrufen</h3>
-        <p>Schildern Sie kurz, worum es geht – telefonisch oder per E-Mail.</p>
+        <p>Schildern Sie kurz, worum es geht – am besten telefonisch.</p>
       </li>
       <li class="node">
         <span class="lbl">02 · Termin</span>
@@ -693,29 +694,14 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
     <div class="sec-head">
       <span class="tag">Einblicke</span>
       <h2 class="h2" id="einblicke-h">Elektrik in <em>Bildern.</em></h2>
-      <p class="lead">Drei Platzhalter aus dem Bereich Elektro. Eigene Projektfotos liegen für diesen Entwurf noch nicht vor.</p>
+      <p class="lead">Eigene Projektfotos liegen noch nicht vor. Sobald der Betrieb Aufnahmen schickt, zeigen wir sie hier.</p>
     </div>
     <div class="gal-grid">
-      <figure>
-        <div class="ph">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-        </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
-      </figure>
-      <figure>
-        <div class="ph">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-        </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
-      </figure>
-      <figure>
-        <div class="ph">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20533%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22533%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22338%22%20y%3D%22165%22%20width%3D%22125%22%20height%3D%2290%22%20rx%3D%228%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22194%22%20r%3D%2211%22%2F%3E%3Cpath%20d%3D%22M349%20241%20l31%20-27%20l23%2021%20l20%20-16%20l31%2025%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22315%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2239%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22343%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2219%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="533" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-        </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
-      </figure>
-    </div>
-    <p class="symnote">Foto folgt – Platzhalter, keine Aufnahmen eigener Projekte. Sie werden durch eigene Fotos ersetzt.</p>
+      <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
+      <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
+      <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
+
+    <p class="symnote">Eigene Fotos des Betriebs folgen. Bis dahin zeigt die Seite keine fremden Bilder.</p>
   </div>
 </section>
 
@@ -751,11 +737,11 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
         </details>
         <details>
           <summary>Wie bekomme ich einen Termin?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">Am einfachsten telefonisch unter <strong>0175 2034280</strong>. Sie können auch das <a href="#anfrage" style="color:var(--yellow);text-decoration:underline">Anfrageformular</a> nutzen oder an <a href="mailto:elektro-wieser@gmx.de" style="color:var(--yellow);text-decoration:underline">elektro-wieser@gmx.de</a> schreiben. Feste Öffnungszeiten sind nicht bestätigt; Termine stimmen wir mit Ihnen ab.</div>
+          <div class="a">Am einfachsten telefonisch unter <strong>0175 2034280</strong>. Eine E-Mail-Adresse wird ergänzt. Feste Öffnungszeiten sind nicht bestätigt; Termine stimmen wir mit Ihnen ab.</div>
         </details>
         <details>
           <summary>Gibt es einen Notdienst?<span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">Ein Notdienst ist für diesen Entwurf nicht bestätigt und wird daher nicht zugesagt. In dringenden Fällen rufen Sie an und fragen Sie nach, ob kurzfristig etwas möglich ist.</div>
+          <div class="a">Einen Notdienst bestätigt der Betrieb nicht. In dringenden Fällen rufen Sie an und fragen Sie nach, ob kurzfristig etwas möglich ist.</div>
         </details>
       </div>
       <p class="safety"><b>Sicherheit geht vor:</b> An Leitungen, Verteilern, Sicherungen und Steckdosen dürfen nur fachkundige Personen arbeiten. Bei Brandgeruch, Funken oder warmen Bauteilen den Stromkreis abschalten und Abstand halten. Wenn es brennt: Feuerwehr unter 112 rufen.</p>
@@ -793,7 +779,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <p>Danke an alle Kundinnen und Kunden, die sich die Zeit für eine Bewertung genommen haben.</p>
     </div>
     <div class="rate-actions">
-      <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Elektro%20Maximilian%20Wieser%2C%20Kastanienweg%2027%2C%2085598%20Baldham&amp;query_place_id=ChIJcfbL_HLinUcRKWh1mqfJCLg" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+      <a class="btn btn-o" href="https://www.google.com/maps/place/?q=place_id:ChIJcfbL_HLinUcRKWh1mqfJCLg" target="_blank" rel="noopener">Bei Google ansehen</a>
     </div>
   </div>
 </section>
@@ -804,21 +790,21 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
     <div class="sec-head">
       <span class="tag">Kontakt</span>
       <h2 class="h2" id="kontakt-h">Leitung frei – <em>fragen Sie einfach.</em></h2>
-      <p class="lead">Rufen Sie an oder schreiben Sie eine E-Mail. Am direktesten geht es übers Telefon.</p>
+      <p class="lead">Rufen Sie an – die E-Mail-Adresse wird ergänzt. Am direktesten geht es übers Telefon.</p>
     </div>
     <div class="contact-grid">
       <div class="c-card">
         <span class="tag">Maximilian Wieser</span>
         <p class="c-addr">Kastanienweg 27<br>85598 Baldham</p>
         <a class="c-phone" href="tel:+491752034280">0175 2034280</a>
-        <a class="c-mail" href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a>
+        <span class="c-note">E-Mail: wird ergänzt – bitte rufen Sie an.</span>
         <div class="c-actions">
           <a class="btn btn-y" href="tel:+491752034280">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
             Anrufen
           </a>
-          <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kastanienweg%2027%2C%2085598%20Baldham&amp;destination_place_id=ChIJcfbL_HLinUcRKWh1mqfJCLg" target="_blank" rel="noopener">Route in Google Maps</a>
-          <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Elektro%20Maximilian%20Wieser%2C%20Kastanienweg%2027%2C%2085598%20Baldham&amp;query_place_id=ChIJcfbL_HLinUcRKWh1mqfJCLg" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+          <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kastanienweg%2027%2C%2085598%20Baldham" target="_blank" rel="noopener">Route in Google Maps</a>
+          <a class="btn btn-o" href="https://www.google.com/maps/place/?q=place_id:ChIJcfbL_HLinUcRKWh1mqfJCLg" target="_blank" rel="noopener">Bei Google ansehen</a>
         </div>
       </div>
       <div class="hours-card">
@@ -834,83 +820,18 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       </div>
     </div>
 
-    <!-- Anfrageformular -->
+    <!-- Anfrage & Rückruf -->
     <div class="form-card" id="anfrage">
       <div class="form-head">
-        <span class="tag">Anfrage &amp; Rückruf</span>
-        <h3>Schildern Sie kurz Ihr Anliegen.</h3>
-        <p>Das Formular öffnet eine E-Mail an Elektro Wieser. Für eine Rückrufanfrage wählen Sie beim Anliegen „Rückruf erbeten“ und geben Ihre Telefonnummer an.</p>
+        <span class="tag">Kontakt</span>
+        <h3>Rufen Sie an – wir stimmen den Termin mit Ihnen ab.</h3>
+        <p>Die E-Mail-Adresse des Betriebs wird ergänzt. Auf dieser Seite gibt es kein Formular; es werden keine Daten über die Seite gesendet.</p>
       </div>
-      <form id="requestForm" class="form-grid" novalidate>
-        <p class="form-alert" id="formError" role="alert" hidden></p>
-        <div class="field">
-          <label for="f-name">Name <span class="opt">(Pflicht)</span></label>
-          <input type="text" id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-err">
-          <p class="err" id="f-name-err" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-phone">Telefon <span class="opt">(für Rückruf)</span></label>
-          <input type="tel" id="f-phone" name="telefon" autocomplete="tel" inputmode="tel" aria-describedby="f-phone-err">
-          <p class="err" id="f-phone-err" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-email">E-Mail <span class="opt">(oder Telefon angeben)</span></label>
-          <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" aria-describedby="f-email-err">
-          <p class="err" id="f-email-err" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-topic">Anliegen <span class="opt">(Pflicht)</span></label>
-          <select id="f-topic" name="anliegen" required aria-describedby="f-topic-err">
-            <option value="">Bitte auswählen</option>
-            <option>Elektroinstallation</option>
-            <option>Geräte-Service</option>
-            <option>Reparatur</option>
-            <option>Rückruf erbeten</option>
-            <option>Sonstiges</option>
-          </select>
-          <p class="err" id="f-topic-err" hidden></p>
-        </div>
-        <div class="field full">
-          <label for="f-msg">Nachricht <span class="opt">(Pflicht)</span></label>
-          <textarea id="f-msg" name="nachricht" required aria-describedby="f-msg-err" placeholder="Worum geht es? Gern mit Ort und Wunschtermin."></textarea>
-          <p class="err" id="f-msg-err" hidden></p>
-        </div>
-        <div class="field full">
-          <label for="f-photo">Fotos vorbereiten <span class="opt">(optional)</span></label>
-          <input type="file" id="f-photo" name="fotos" accept="image/*" multiple aria-describedby="photoHint">
-          <ul class="photo-names" id="photoNames" aria-live="polite"></ul>
-          <p class="hint" id="photoHint">Fotos werden hier nicht hochgeladen. Die Auswahl zeigt nur die Dateinamen. Bitte hängen Sie die Fotos danach im E-Mail-Programm an die E-Mail an.</p>
-        </div>
-        <div class="form-actions">
-          <button type="submit" class="btn btn-y">Anfrage per E-Mail öffnen</button>
-          <a class="btn btn-o" href="tel:+491752034280">Oder anrufen</a>
-        </div>
-        <p class="form-note">Beim Absenden öffnet sich Ihr E-Mail-Programm. Es werden keine Daten an einen Server gesendet. Bitte senden Sie die E-Mail dort ab.</p>
-        <p class="form-status" id="formStatus" role="status" hidden></p>
-        <noscript><p class="noscript">JavaScript ist ausgeschaltet. Bitte rufen Sie <a href="tel:+491752034280">0175 2034280</a> an oder schreiben Sie direkt an <a href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a>.</p></noscript>
-      </form>
+      <div class="form-actions">
+        <a class="btn btn-y" href="tel:+491752034280">0175 2034280 anrufen</a>
+        <a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kastanienweg%2027%2C%2085598%20Baldham" target="_blank" rel="noopener">Route in Google Maps</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<!-- Offene Punkte -->
-<section class="sec light open" id="offene-punkte" aria-labelledby="offene-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="tag">Stand des Entwurfs</span>
-      <h2 class="h2" id="offene-h">Was der Betrieb noch <em>ergänzen muss.</em></h2>
-      <p class="lead">Diese Angaben sind für den Entwurf nicht belegt. Wir haben nichts erfunden und markieren sie hier offen.</p>
-    </div>
-    <ol class="open-list">
-      <li><b>Feste Öffnungszeiten je Wochentag:</b> bisher nicht veröffentlicht („auf Anfrage“).</li>
-      <li><b>Notdienst:</b> nicht bestätigt, daher nicht angeboten.</li>
-      <li><b>Qualifikationen und Nachweise:</b> z. B. Meistertitel, Eintragung, Versicherung – nicht belegt.</li>
-      <li><b>Genaues Einsatzgebiet:</b> auf der bisherigen Seite nur „Baldham und Umgebung“.</li>
-      <li><b>Preise und Anfahrtsregelung:</b> nicht veröffentlicht.</li>
-      <li><b>Firmen-E-Mail:</b> elektro-wieser@gmx.de wirkt privat – bitte prüfen. Die Adresse wurde nicht geändert.</li>
-      <li><b>Eigene Fotos</b> und Referenzprojekte mit Freigabe statt der Platzhalter.</li>
-      <li><b>Rechtstexte:</b> Inhaber, Register, USt-IdNr., Kammer, § 18 MStV, Hoster und Löschfristen.</li>
-    </ol>
   </div>
 </section>
 
@@ -925,7 +846,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <h3>Angaben gemäß § 5 DDG</h3>
       <p>Elektro Maximilian Wieser<br>Kastanienweg 27<br>85598 Baldham<br>Deutschland</p>
       <p><b>Inhaber / Vertretungsberechtigte:</b> <span class="todo">vom Betrieb zu ergänzen</span></p>
-      <p><b>Kontakt:</b> Telefon <a href="tel:+491752034280">0175 2034280</a><br>E-Mail <a href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a></p>
+      <p><b>Kontakt:</b> Telefon <a href="tel:+491752034280">0175 2034280</a><br>E-Mail <span class="todo">wird ergänzt</span></p>
       <p><b>Registereintrag und Registernummer:</b> <span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
       <p><b>Umsatzsteuer-Identifikationsnummer:</b> <span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
       <p><b>Berufsbezeichnung, zuständige Kammer, Aufsichtsbehörde:</b> <span class="todo">falls einschlägig – vom Betrieb zu ergänzen</span></p>
@@ -937,7 +858,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <p>Ob der Betrieb zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle bereit ist: <span class="todo">vom Betrieb zu ergänzen</span>. Eine Teilnahme wird hier nicht zugesagt.</p>
 
       <h3>Haftung und Urheberrecht</h3>
-      <p>Diese Website ist ein unverbindlicher Demo-Entwurf. Die Bilder sind Platzhalter („Foto folgt“) und zeigen keine eigenen Projekte. Die Inhalte wurden mit Sorgfalt erstellt; Angaben ohne Gewähr. Die für die endgültige Website nötigen Haftungs- und Urheberrechtsabschnitte sind vom Betrieb zu ergänzen.</p>
+      <p>Diese Website ist ein unverbindlicher Demo-Entwurf. Eigene Fotos des Betriebs liegen noch nicht vor („Foto folgt“); es sind keine fremden Bilder eingebunden. Die Inhalte wurden mit Sorgfalt erstellt; Angaben ohne Gewähr. Die für die endgültige Website nötigen Haftungs- und Urheberrechtsabschnitte sind vom Betrieb zu ergänzen.</p>
 
       <p class="legal-meta">Entwurf · Stand Dezember 2026</p>
     </div>
@@ -953,7 +874,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <p class="lead">Vorbereiteter Entwurf. Die markierten Stellen muss der Betrieb vor der Veröffentlichung ergänzen und prüfen lassen.</p>
 
       <h3>1. Verantwortlicher</h3>
-      <p>Elektro Maximilian Wieser, Kastanienweg 27, 85598 Baldham<br>Telefon <a href="tel:+491752034280">0175 2034280</a> · E-Mail <a href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a></p>
+      <p>Elektro Maximilian Wieser, Kastanienweg 27, 85598 Baldham<br>Telefon <a href="tel:+491752034280">0175 2034280</a> · E-Mail <span class="todo">wird ergänzt</span></p>
 
       <h3>2. Hosting und Server-Logfiles</h3>
       <p>Beim Aufruf dieser Website verarbeitet der Webserver technisch notwendige Daten, zum Beispiel IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite und den Browsertyp. <span class="todo">Hoster und Auftragsverarbeitungsvertrag – vom Betrieb zu ergänzen</span>. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Speicherdauer der Logfiles: <span class="todo">vom Betrieb zu ergänzen</span>.</p>
@@ -963,8 +884,8 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <p><b>Google Maps:</b> Karten werden nur als Link geöffnet. Es ist kein Karten-iframe eingebunden. Daten werden erst beim Klick auf einen Link an Google übertragen.</p>
       <p><b>Cookies, Tracking, Analyse:</b> Diese Seite setzt keine Cookies, kein Tracking und keine Analysewerkzeuge ein.</p>
 
-      <h3>4. Kontaktaufnahme (Telefon, E-Mail, Formular)</h3>
-      <p>Das Anfrageformular speichert keine Daten auf einem Server. Es öffnet nach dem Absenden nur das E-Mail-Programm auf Ihrem Gerät und trägt die eingegebenen Angaben in eine E-Mail ein. Fotos werden nicht hochgeladen. Die E-Mail wird erst mit dem Absenden in Ihrem E-Mail-Programm an den Betrieb übermittelt. Die Angaben werden zur Bearbeitung der Anfrage verwendet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Speicherdauer im E-Mail-Postfach: <span class="todo">Löschfrist – vom Betrieb zu ergänzen</span></p>
+      <h3>4. Kontaktaufnahme (Telefon)</h3>
+      <p>Sie erreichen den Betrieb telefonisch. Auf dieser Seite gibt es kein Formular und keine E-Mail-Adresse; es werden keine Daten an einen Server der Seite gesendet. Die Angaben werden zur Bearbeitung der Anfrage verwendet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Speicherdauer: <span class="todo">Löschfrist – vom Betrieb zu ergänzen</span></p>
 
       <h3>5. Ihre Rechte</h3>
       <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. <span class="todo">Zuständige Aufsichtsbehörde – vom Betrieb zu ergänzen</span></p>
@@ -990,16 +911,15 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
       <nav class="foot-links" aria-label="Rechtliches und Übersicht">
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a href="#offene-punkte">Offene Punkte</a>
         <a href="index.html">Demo-Übersicht</a>
       </nav>
     </div>
     <p class="foot-meta">
       <span>Kastanienweg 27, 85598 Baldham</span>
       <a href="tel:+491752034280">0175 2034280</a>
-      <a href="mailto:elektro-wieser@gmx.de">elektro-wieser@gmx.de</a>
+      <span>E-Mail wird ergänzt</span>
     </p>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Eigene Fotos folgen („Foto folgt“). Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -1227,111 +1147,8 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
     window.BusinessHours.init(HOURS);
   }
 
-  /* ---------- Anfrageformular (mailto, kein Server) ---------- */
-  var form = document.getElementById('requestForm');
-  if (!form) return;
-  var fName = document.getElementById('f-name');
-  var fPhone = document.getElementById('f-phone');
-  var fMail = document.getElementById('f-email');
-  var fTopic = document.getElementById('f-topic');
-  var fMsg = document.getElementById('f-msg');
-  var fPhoto = document.getElementById('f-photo');
-  var photoNames = document.getElementById('photoNames');
-  var formError = document.getElementById('formError');
-  var formStatus = document.getElementById('formStatus');
-  var fields = [fName, fPhone, fMail, fTopic, fMsg];
-  var MAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  function errEl(field) { return document.getElementById(field.id + '-err'); }
-  function setError(field, msg) {
-    field.setAttribute('aria-invalid', 'true');
-    var e = errEl(field);
-    if (e) { e.textContent = msg; e.hidden = false; }
-  }
-  function clearError(field) {
-    field.removeAttribute('aria-invalid');
-    var e = errEl(field);
-    if (e) { e.hidden = true; e.textContent = ''; }
-  }
-  function clearAll() {
-    for (var i = 0; i < fields.length; i++) clearError(fields[i]);
-    formError.hidden = true;
-    formError.textContent = '';
-    formStatus.hidden = true;
-    formStatus.textContent = '';
-  }
-  for (var fi = 0; fi < fields.length; fi++) {
-    fields[fi].addEventListener('input', function () { clearError(this); });
-    fields[fi].addEventListener('change', function () { clearError(this); });
-  }
-
-  if (fPhoto && photoNames) {
-    fPhoto.addEventListener('change', function () {
-      photoNames.textContent = '';
-      var files = fPhoto.files || [];
-      for (var i = 0; i < files.length; i++) {
-        var li = document.createElement('li');
-        li.textContent = files[i].name;
-        photoNames.appendChild(li);
-      }
-    });
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    clearAll();
-    var firstBad = null;
-    function bad(field, msg) {
-      setError(field, msg);
-      if (!firstBad) firstBad = field;
-    }
-
-    if (!fName.value.trim()) bad(fName, 'Bitte geben Sie Ihren Namen an.');
-    var phone = fPhone.value.trim();
-    var mail = fMail.value.trim();
-    if (!phone && !mail) {
-      bad(fPhone, 'Bitte geben Sie Telefon oder E-Mail an, damit wir antworten können.');
-    }
-    if (mail && !MAIL_RE.test(mail)) bad(fMail, 'Die E-Mail-Adresse sieht nicht vollständig aus (z. B. name@beispiel.de).');
-    if (!fTopic.value) bad(fTopic, 'Bitte wählen Sie ein Anliegen aus.');
-    if (!fMsg.value.trim()) bad(fMsg, 'Bitte beschreiben Sie Ihr Anliegen kurz.');
-    else if (fMsg.value.trim().length < 5) bad(fMsg, 'Bitte beschreiben Sie Ihr Anliegen in ein paar Worten.');
-
-    if (firstBad) {
-      formError.textContent = 'Bitte prüfen Sie die markierten Felder.';
-      formError.hidden = false;
-      firstBad.focus();
-      return;
-    }
-
-    var lines = [];
-    lines.push('Name: ' + fName.value.trim());
-    if (phone) lines.push('Telefon: ' + phone);
-    if (mail) lines.push('E-Mail: ' + mail);
-    lines.push('Anliegen: ' + fTopic.value);
-    lines.push('');
-    lines.push('Nachricht:');
-    lines.push(fMsg.value.trim());
-    var files = (fPhoto && fPhoto.files) ? fPhoto.files : [];
-    if (files.length) {
-      var names = [];
-      for (var i = 0; i < files.length; i++) names.push(files[i].name);
-      lines.push('');
-      lines.push('Fotos (bitte vor dem Senden anhängen): ' + names.join(', '));
-    }
-    var subject = 'Anfrage über die Website: ' + fTopic.value + ' – ' + fName.value.trim();
-    var href = 'mailto:elektro-wieser@gmx.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
-
-    formStatus.textContent = 'Ihr E-Mail-Programm wird geöffnet. Bitte senden Sie die Nachricht dort ab – es wurden keine Daten an einen Server gesendet. Falls sich nichts öffnet: ';
-    var fallback = document.createElement('a');
-    fallback.href = href;
-    fallback.textContent = 'E-Mail direkt öffnen';
-    formStatus.appendChild(fallback);
-    formStatus.hidden = false;
-    formStatus.focus();
-    window.location.href = href;
-  });
 })();
 </script>
+<!-- INTERN (nicht anzeigen): Offene Punkte Runde 4 – feste Öffnungszeiten je Wochentag nicht veröffentlicht („auf Anfrage“); Notdienst nicht bestätigt; Qualifikationen/Nachweise (Meistertitel, Eintragung, Versicherung) nicht belegt; Einsatzgebiet: Seite nennt „Baldham und Umgebung“, Maps nennt abweichend Johann-Sebastian-Bach-Straße 10 in Vaterstetten (nicht geändert); Preise/Anfahrtsregelung nicht veröffentlicht; private gmx-Adresse entfernt, Firmen-E-Mail fehlt; eigene Fotos fehlen; Rechtstexte: Inhaber, Register, USt-IdNr., Kammer, § 18 MStV, Hoster, Löschfristen, Aufsichtsbehörde ergänzen. Nichts veröffentlicht. -->
 </body>
 </html>

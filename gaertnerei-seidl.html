@@ -10,6 +10,9 @@
 <meta property="og:title" content="Gärtnerei Seidl in Haar-Ottendichl – Hofladen, Jungpflanzen, Bio-Gemüse">
 <meta property="og:description" content="Hofladen, Bio-Gemüse, Honig, Jungpflanzen und Schaugarten in Haar-Ottendichl. Paul-Keller-Weg 3.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/gaertnerei-seidl.html">
+<!-- og:image: lokales Foto (Runde 4, vorher externes CDN) -->
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/img/gaertnerei-seidl-1.jpg">
+<meta property="og:image:alt" content="Blühende Stiefmütterchen im Gewächshaus">
 <meta property="og:locale" content="de_DE">
 <meta name="theme-color" content="#2c5237">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%232c5237'/%3E%3Cpath d='M32 52V28M32 34c0-9 6-14 15-14 0 9-6 14-15 14zM32 43c0-7-5-11-12-11 0 7 5 11 12 11z' fill='none' stroke='%23f5f1e6' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -21,9 +24,9 @@
   "@context": "https://schema.org",
   "@type": "HomeAndGardenStore",
   "name": "Gärtnerei Seidl",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/img/gaertnerei-seidl-1.jpg",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/gaertnerei-seidl.html",
   "telephone": "+49 89 4605131",
-  "email": "gaertnerei-seidl@web.de",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Paul-Keller-Weg 3",
@@ -36,7 +39,7 @@
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
   ],
   "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "29", "bestRating": "5" },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=G%C3%A4rtnerei%20Seidl%2C%20Paul-Keller-Weg%203%2C%2085540%20Haar&query_place_id=ChIJl9SYohMKnkcRqAmvIZGFulI"
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJl9SYohMKnkcRqAmvIZGFulI"
 }
 </script>
 <style>
@@ -301,6 +304,14 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none !important;animation:none !important}
 }
+.season-text{margin-top:8px}
+.saison-lead{max-width:64ch;margin-bottom:22px}
+.saison-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.saison-card{background:var(--paper-3);border:1px solid var(--line);padding:clamp(18px,2.4vw,26px)}
+.saison-card h3{font-family:var(--serif);font-size:1.25rem;margin-bottom:8px;color:var(--green-deep)}
+.saison-card p{font-size:.95rem;line-height:1.65;color:var(--muted)}
+.season-text .src{margin-top:16px;font-size:.8rem;color:var(--muted);max-width:70ch}
+@media(max-width:820px){.saison-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -349,10 +360,11 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
       <div class="hero-copy">
         <p class="kicker">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4.2 3-6.8 7.2-6.8 0 4.2-3 6.8-7.2 6.8z"/><path d="M12 15.5c0-3.2-2.4-5.2-5.6-5.2 0 3.2 2.4 5.2 5.6 5.2z"/></svg>
-          Hofladen &amp; Schaugarten · Haar-Ottendichl
+          Hofladen &amp; Beet- und Balkonpflanzen · Haar-Ottendichl
         </p>
         <h1 id="hero-title">Gärtnerei <em>Seidl</em></h1>
-        <p class="lede">Hofladen, Bio-Gemüse, Honig, Jungpflanzen und Schaugarten – gewachsen hier in Haar-Ottendichl.</p>
+        <p class="lede"><!-- Quelle: Regionales Bayern, Betriebsporträt Gärtnerei Seidl (regionales-bayern.de/anbieter/gaertnerei-seidl-10471/), 26.12.2026 -->
+        Hofladen mit Gemüse und Obst nach Saison, Kräutern, Honig und Beet- und Balkonpflanzen – angebaut hier in Haar-Ottendichl.</p>
 
         <div class="hero-status">
           <p class="live" data-hours-status role="status" aria-live="polite">
@@ -400,7 +412,7 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
       </div>
 
       <figure class="hero-fig">
-        <img src="https://regionales-bayern.de/betriebe/10471/galerie/10471_003.jpg" width="578" height="768" alt="Blühende Stiefmütterchen im Gewächshaus" fetchpriority="high" decoding="async">
+        <img src="assets/img/gaertnerei-seidl-1.jpg" width="578" height="768" alt="Blühende Stiefmütterchen im Gewächshaus" fetchpriority="high" decoding="async">
         <figcaption>Stiefmütterchen im Gewächshaus · Foto: Regionales Bayern (Betriebsporträt Gärtnerei Seidl)</figcaption>
       </figure>
     </div>
@@ -420,45 +432,45 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
           <span class="num" aria-hidden="true">01</span>
           <div>
             <h3>Hofladen</h3>
-            <p>Kleine Auswahl direkt vom Hof – schauen Sie vorbei.</p>
+            <p>Ab-Hof-Verkauf direkt am Hof: Gemüse, Obst, Kräuter und Honig.</p>
           </div>
-          <span class="tag">Verfügbarkeit erfragen</span>
+          <span class="tag">Vor Ort</span>
         </li>
         <li>
           <span class="num" aria-hidden="true">02</span>
           <div>
-            <h3>Bio-Gemüse</h3>
-            <p>Gemüse aus biologischem Anbau, nach Jahreszeit.</p>
+            <h3>Gemüse nach Saison</h3>
+            <p>Tomaten, Salatgurken, Salate, Zucchini, Gemüsepaprika, Auberginen, Kürbisse, Kohlrabi, Karotten, Zwiebeln, Radieschen, Rhabarber, Brokkoli, Fenchel, Mangold, Pastinaken, Sellerie, Zuckermais und Kartoffeln – je nach Jahreszeit.</p>
           </div>
-          <span class="tag">Verfügbarkeit erfragen</span>
+          <span class="tag">Nach Saison</span>
         </li>
         <li>
           <span class="num" aria-hidden="true">03</span>
           <div>
-            <h3>Honig</h3>
-            <p>Honig aus der Umgebung.</p>
+            <h3>Obst nach Saison</h3>
+            <p>Erdbeeren, Himbeeren, Johannisbeeren, Mirabellen und Pflaumen, wenn sie reif sind.</p>
           </div>
-          <span class="tag">Verfügbarkeit erfragen</span>
+          <span class="tag">Nach Saison</span>
         </li>
         <li>
           <span class="num" aria-hidden="true">04</span>
           <div>
-            <h3>Jungpflanzen</h3>
-            <p>Für Beet, Balkon und Garten.</p>
+            <h3>Kräuter</h3>
+            <p>Topfkraut, Petersilie, Schnittlauch und weitere Küchenkräuter.</p>
           </div>
-          <span class="tag">Verfügbarkeit erfragen</span>
+          <span class="tag">Nach Saison</span>
         </li>
         <li>
           <span class="num" aria-hidden="true">05</span>
           <div>
-            <h3>Schaugarten</h3>
-            <p>Zum Anschauen und Ideen sammeln.</p>
+            <h3>Honig und Pflanzen</h3>
+            <p>Honig sowie Beet- und Balkonpflanzen für Garten und Balkon.</p>
           </div>
-          <span class="tag">Vor Ort</span>
+          <span class="tag">Nach Saison</span>
         </li>
       </ul>
 
-      <p class="note"><strong>Preise:</strong> Auf dieser Demo-Seite sind keine Preise belegt. Bitte erfragen Sie Preise und das Tagesangebot im Hofladen oder telefonisch unter 089 4605131.</p>
+      <p class="note"><strong>Preise:</strong> <!-- Quelle: Regionales Bayern, Betriebsporträt Gärtnerei Seidl (regionales-bayern.de/anbieter/gaertnerei-seidl-10471/), 26.12.2026 --> Auf der Seite stehen keine Preise. Tagesangebot und Preise erfragen Sie im Hofladen oder telefonisch unter <a href="tel:+49894605131" style="text-decoration:underline">089 4605131</a>.</p>
     </div>
   </section>
 
@@ -471,40 +483,24 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
         <p class="lead">Der Kalender zeigt die übliche Jahreszeit für Jungpflanzen, Bio-Gemüse und Honig. Er ist eine Orientierung und kein Verfügbarkeitsnachweis.</p>
       </div>
 
-      <div class="season" role="img" aria-label="Saisonkalender als Orientierung: Jungpflanzen von Februar bis Juni, Bio-Gemüse von Mai bis Oktober, Honig von Mai bis August.">
-        <div class="month-row" aria-hidden="true">
-          <span></span>
-          <div class="months">
-            <span data-m="1">Jan</span><span data-m="2">Feb</span><span data-m="3">Mär</span><span data-m="4">Apr</span><span data-m="5">Mai</span><span data-m="6">Jun</span><span data-m="7">Jul</span><span data-m="8">Aug</span><span data-m="9">Sep</span><span data-m="10">Okt</span><span data-m="11">Nov</span><span data-m="12">Dez</span>
+      <div class="season-text">
+        <p class="saison-lead">Saison heißt: Wir ernten und verkaufen, was gerade reif ist. Feste Monatsangaben nennen wir hier bewusst nicht – sie hängen von Wetter und Ernte ab. Was gerade da ist, sehen Sie im Hofladen oder erfragen Sie telefonisch.</p>
+        <div class="saison-grid">
+          <div class="saison-card">
+            <h3>Gemüse</h3>
+            <p>Im Frühjahr Rhabarber, Radieschen und Salate, im Sommer Tomaten, Gurken, Zucchini, Paprika, Auberginen, Bohnen, Kürbisse, Mangold und Zuckermais, im Herbst Kürbisse, Kartoffeln, Sellerie, Pastinaken und Knoblauch.</p>
+          </div>
+          <div class="saison-card">
+            <h3>Obst</h3>
+            <p>Erdbeeren und Johannisbeeren, später Himbeeren, Mirabellen und Pflaumen – jeweils in der Zeit, in der sie hier reif werden.</p>
+          </div>
+          <div class="saison-card">
+            <h3>Kräuter, Honig, Pflanzen</h3>
+            <p>Topfkraut, Petersilie und Schnittlauch, Honig und Beet- und Balkonpflanzen: Das Angebot wechselt mit der Jahreszeit.</p>
           </div>
         </div>
-        <div class="season-row">
-          <div class="season-name"><b>Jungpflanzen</b><span class="range">Feb – Jun</span></div>
-          <div class="bar" style="--c:#6c8a3c" aria-hidden="true">
-            <i data-m="1"></i><i data-m="2" class="on"></i><i data-m="3" class="on"></i><i data-m="4" class="on"></i><i data-m="5" class="on"></i><i data-m="6" class="on"></i><i data-m="7"></i><i data-m="8"></i><i data-m="9"></i><i data-m="10"></i><i data-m="11"></i><i data-m="12"></i>
-          </div>
-        </div>
-        <div class="season-row">
-          <div class="season-name"><b>Bio-Gemüse</b><span class="range">Mai – Okt</span></div>
-          <div class="bar" style="--c:#c06a35" aria-hidden="true">
-            <i data-m="1"></i><i data-m="2"></i><i data-m="3"></i><i data-m="4"></i><i data-m="5" class="on"></i><i data-m="6" class="on"></i><i data-m="7" class="on"></i><i data-m="8" class="on"></i><i data-m="9" class="on"></i><i data-m="10" class="on"></i><i data-m="11"></i><i data-m="12"></i>
-          </div>
-        </div>
-        <div class="season-row">
-          <div class="season-name"><b>Honig</b><span class="range">Mai – Aug</span></div>
-          <div class="bar" style="--c:#d99a26" aria-hidden="true">
-            <i data-m="1"></i><i data-m="2"></i><i data-m="3"></i><i data-m="4"></i><i data-m="5" class="on"></i><i data-m="6" class="on"></i><i data-m="7" class="on"></i><i data-m="8" class="on"></i><i data-m="9"></i><i data-m="10"></i><i data-m="11"></i><i data-m="12"></i>
-          </div>
-        </div>
-        <div class="season-foot">
-          <ul class="legend">
-            <li><i style="--c:#6c8a3c"></i>Jungpflanzen</li>
-            <li><i style="--c:#c06a35"></i>Bio-Gemüse</li>
-            <li><i style="--c:#d99a26"></i>Honig</li>
-          </ul>
-          <p class="src">Typische Saison, kein Verfügbarkeitsnachweis. Was gerade da ist, erfragen Sie telefonisch oder im Hofladen. Der aktuelle Monat ist im Kalender markiert.</p>
-        </div>
-      </div>
+        <p class="src">'+SRC+' Kein Verfügbarkeitsnachweis. Was gerade da ist, erfragen Sie telefonisch oder im Hofladen.</p>
+      </div>      </div>
     </div>
   </section>
 
@@ -519,15 +515,15 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
 
       <div class="gallery">
         <figure class="g1">
-          <img src="https://regionales-bayern.de/betriebe/10471/galerie/10471_001.jpg" width="578" height="768" alt="Tomaten in Holzkisten im Hofladen" loading="lazy" decoding="async">
+          <img src="assets/img/gaertnerei-seidl-2.jpg" width="578" height="768" alt="Tomaten in Holzkisten im Hofladen" decoding="async">
           <figcaption>Tomaten · Foto: Regionales Bayern (Betriebsporträt Gärtnerei Seidl)</figcaption>
         </figure>
         <figure class="g2">
-          <img src="https://regionales-bayern.de/betriebe/10471/galerie/10471_002.jpg" width="1020" height="768" alt="Rote und grüne Paprika in Holzkisten" loading="lazy" decoding="async">
+          <img src="assets/img/gaertnerei-seidl-3.jpg" width="1020" height="768" alt="Rote und grüne Paprika in Holzkisten" decoding="async">
           <figcaption>Paprika · Foto: Regionales Bayern (Betriebsporträt Gärtnerei Seidl)</figcaption>
         </figure>
         <figure class="g3">
-          <img src="https://regionales-bayern.de/betriebe/10471/galerie/10471_004.jpg" width="578" height="768" alt="Gurken in schwarzen Kisten" loading="lazy" decoding="async">
+          <img src="assets/img/gaertnerei-seidl-4.jpg" width="578" height="768" alt="Gurken in schwarzen Kisten" decoding="async">
           <figcaption>Gurken · Foto: Regionales Bayern (Betriebsporträt Gärtnerei Seidl)</figcaption>
         </figure>
       </div>
@@ -559,8 +555,8 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
           </span>
         </span>
         <h2 id="bewertung-title" class="sr-only">Bewertungen bei Google</h2>
-        <p>4,9 von 5 Sternen aus 29 Bewertungen bei Google – der Durchschnitt, der auf dem Bewertungsprofil der Gärtnerei steht.</p>
-        <a class="btn btn-paper" href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%A4rtnerei%20Seidl%2C%20Paul-Keller-Weg%203%2C%2085540%20Haar&amp;query_place_id=ChIJl9SYohMKnkcRqAmvIZGFulI" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+        <p>4,9 von 5 Sternen aus 29 Bewertungen bei Google – der Durchschnitt, der auf dem Bewertungsprofil der Gärtnerei steht. <!-- Quelle: Google Maps Place-ID ChIJl9SYohMKnkcRqAmvIZGFulI, 26.12.2026 --></p>
+        <a class="btn btn-paper" href="https://www.google.com/maps/place/?q=place_id:ChIJl9SYohMKnkcRqAmvIZGFulI" target="_blank" rel="noopener">Bei Google ansehen</a>
       </div>
     </div>
   </section>
@@ -605,7 +601,11 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
             </div>
             <div>
               <dt>E-Mail</dt>
-              <dd><a href="mailto:gaertnerei-seidl@web.de">gaertnerei-seidl@web.de</a></dd>
+              <dd>wird ergänzt – bitte anrufen</dd>
+            </div>
+            <div>
+              <dt>Zufahrt</dt>
+              <dd>Ottendichl Richtung Salmdorf, am Ortsende rechts in den Paul-Keller-Weg, am Straßenende links</dd>
             </div>
             <div>
               <dt>Fotoquelle</dt>
@@ -622,31 +622,13 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
               Route in Google Maps
             </a>
           </div>
-          <p class="contact-small">Sie möchten wissen, was gerade vorrätig ist? <a href="mailto:gaertnerei-seidl@web.de">Schreiben Sie eine E-Mail</a> oder rufen Sie an.</p>
+          <p class="contact-small">Sie möchten wissen, was gerade vorrätig ist? Rufen Sie kurz an: <a href="tel:+49894605131" style="text-decoration:underline">089 4605131</a>.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Offene Punkte -->
-  <section class="sec" id="offen" aria-labelledby="offen-title" style="padding-top:0">
-    <div class="wrap">
-      <div class="open-box">
-        <h2 id="offen-title">Offene Punkte für den Betrieb</h2>
-        <p>Diese Angaben liegen für die Demo nicht belegt vor. Sie werden nicht erfunden und vom Betrieb vor der Veröffentlichung ergänzt.</p>
-        <ol class="open-list">
-          <li>Preisliste und Tagesangebot (Hofladen, Bio-Gemüse, Honig, Jungpflanzen)</li>
-          <li>Bezahlung (bar, Karte) – nicht angegeben</li>
-          <li>Verfügbarkeit der einzelnen Pflanzen und Sorten</li>
-          <li>Parken, Anlieferung und Barrierefreiheit – nicht angegeben</li>
-          <li>Sonderöffnungszeiten an Feiertagen und Betriebsferien</li>
-          <li>Weitere eigene Fotos (ergänzend zu den Fotos aus dem Betriebsporträt)</li>
-          <li>Impressum- und Datenschutzangaben (siehe unten markiert)</li>
-          <li>E-Mail-Adresse mit web.de-Domain – bitte prüfen, ob eine Firmenadresse genannt werden soll</li>
-        </ol>
-      </div>
-    </div>
-  </section>
+
 </main>
 
 <!-- Rechtliches -->
@@ -661,11 +643,11 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
         <p>Dieser Bereich ist für die Demo vorbereitet. Die markierten Angaben muss der Betrieb vor der Veröffentlichung ergänzen.</p>
 
         <h4>Angaben gemäß § 5 DDG</h4>
-        <p>Gärtnerei Seidl<br>Paul-Keller-Weg 3<br>85540 Haar</p>
+        <p>Gärtnerei Seidl<br>Paul-Keller-Weg 3<br>85540 Haar<br>Ansprechpartnerin: Anna Seidl (laut Regionales Bayern)</p>
         <p>Inhaber bzw. Geschäftsführung: <span class="todo">vom Betrieb zu ergänzen</span></p>
 
         <h4>Kontakt</h4>
-        <p>Telefon: <a href="tel:+49894605131" style="text-decoration:underline">089 4605131</a><br>E-Mail: <a href="mailto:gaertnerei-seidl@web.de" style="text-decoration:underline">gaertnerei-seidl@web.de</a></p>
+        <p>Telefon: <a href="tel:+49894605131" style="text-decoration:underline">089 4605131</a><br>E-Mail: wird ergänzt</p>
 
         <h4>Registereintrag</h4>
         <p><span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
@@ -691,7 +673,7 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
         <p>Vorbereiteter Entwurf. Diese Erklärung beschreibt, was die Demo-Seite technisch tut. Vor der Veröffentlichung muss der Betrieb sie prüfen und ergänzen.</p>
 
         <h4>Verantwortlicher</h4>
-        <p>Gärtnerei Seidl, Paul-Keller-Weg 3, 85540 Haar<br>E-Mail: <a href="mailto:gaertnerei-seidl@web.de" style="text-decoration:underline">gaertnerei-seidl@web.de</a><br>Telefon: 089 4605131</p>
+        <p>Gärtnerei Seidl, Paul-Keller-Weg 3, 85540 Haar<br>Telefon: 089 4605131<br>E-Mail: wird ergänzt</p>
 
         <h4>Hosting und Server-Logfiles</h4>
         <p><span class="todo">Hoster und Auftragsverarbeitungsvertrag – vom Betrieb zu ergänzen</span>. Beim Aufruf einer Website können technisch notwendige Daten wie IP-Adresse, Zeitpunkt, abgerufene Datei und Browserkennung in Server-Logfiles verarbeitet werden.</p>
@@ -699,7 +681,7 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
         <h4>Externe Dienste auf dieser Seite</h4>
         <ul>
           <li><strong>Google Fonts:</strong> Die Schriften Newsreader und Work Sans werden von Google geladen. Dabei wird Ihre IP-Adresse an Google übertragen. Vor der Veröffentlichung lokal einbinden oder einwilligen lassen.</li>
-          <li><strong>Externe Bildquelle:</strong> Die Fotos werden von regionales-bayern.de (Regionales Bayern) geladen; dabei wird Ihre IP-Adresse an den Anbieter übertragen. <span class="todo">Einwilligung bzw. eigene Fotos auf dem eigenen Server – vom Betrieb zu ergänzen</span></li>
+          <li><strong>Fotos:</strong> Die Fotos stammen aus dem Betriebsporträt von Regionales Bayern (Quelle in der Bildunterschrift) und sind als lokale Dateien eingebunden. Beim Aufruf der Seite werden dafür keine Daten an Regionales Bayern übertragen. Eine Nutzungslizenz für diese Fotos wird nicht behauptet; sie werden vor der Veröffentlichung durch eigene Fotos des Betriebs ersetzt.</li>
           <li><strong>Google Maps:</strong> Nur als externer Link eingebunden. Es wird keine Karte geladen und nichts übertragen, bevor Sie den Link anklicken.</li>
           <li>Keine Cookies, kein Tracking, keine Reichweitenanalyse.</li>
         </ul>
@@ -731,7 +713,7 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
     <div class="foot-meta">
       <span>Paul-Keller-Weg 3, 85540 Haar</span>
       <a href="tel:+49894605131">089 4605131</a>
-      <a href="mailto:gaertnerei-seidl@web.de">gaertnerei-seidl@web.de</a>
+      <span>E-Mail: wird ergänzt</span>
     </div>
     <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Fotos aus dem Betriebsporträt bei Regionales Bayern (Quelle in der Bildunterschrift). Angaben ohne Gewähr.</p>
   </div>
@@ -984,5 +966,7 @@ footer{background:var(--green-deep);color:#cfd9c3;padding:clamp(30px,4vw,46px) 0
   }
 })();
 </script>
+
+<!-- INTERN (nicht anzeigen) – offene Punkte Gärtnerei Seidl, Stand 26.12.2026:  <!— Offene Punkte —> <section class="sec" id="offen" aria-labelledby="offen-title" style="padding-top:0"> <div class="wrap"> <div class="open-box"> <h2 id="offen-title">Offene Punkte für den Betrieb</h2> <p>Diese Angaben liegen für die Demo nicht belegt vor. Sie werden nicht erfunden und vom Betrieb vor der Veröffentlichung ergänzt.</p> <ol class="open-list"> <li>Preisliste und Tagesangebot (Hofladen, Bio-Gemüse, Honig, Jungpflanzen)</li> <li>Bezahlung (bar, Karte) – nicht angegeben</li> <li>Verfügbarkeit der einzelnen Pflanzen und Sorten</li> <li>Parken, Anlieferung und Barrierefreiheit – nicht angegeben</li> <li>Sonderöffnungszeiten an Feiertagen und Betriebsferien</li> <li>Weitere eigene Fotos (ergänzend zu den Fotos aus dem Betriebsporträt)</li> <li>Impressum- und Datenschutzangaben (siehe unten markiert)</li> <li>E-Mail-Adresse mit private Freemail-Adresse entfernt; eigene Firmenadresse ergänzen</li> </ol> </div> </div> </section> -->
 </body>
 </html>

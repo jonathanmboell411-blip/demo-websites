@@ -23,9 +23,8 @@
   "@type": "Plumber",
   "name": "Martin Kugelmann – Installateur & Heizung",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/kugelmann-vaterstetten.html",
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Martin%20Kugelmann%2C%20Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten&query_place_id=ChIJ8X33CHHinUcRvuqsPZO8zA",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Martin+Kugelmann+Sanit%C3%A4rinstallateur+Heinrich-Marschner-Stra%C3%9Fe+53+Vaterstetten",
   "telephone": "+49 8106 997462",
-  "email": "martin-kugelmann@t-online.de",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Heinrich-Marschner-Straße 53",
@@ -40,9 +39,10 @@
     "reviewCount": "8",
     "bestRating": "5"
   },
-  "knowsAbout": ["Heizung", "Sanitär", "Reparaturen", "Wartung"]
+  "knowsAbout": ["Sanitärinstallateur", "Klempner", "Sanitär", "Heizung", "Reparaturen", "Wartung"]
 }
 </script>
+<!-- Quelle Bewertung/Leistungen: Google Maps "Martin Kugelmann", Heinrich-Marschner-Straße 53, 4,8 (8 Bewertungen), Kategorie Sanitärinstallateur, 26.12.2026. Google-Link ist ein Suchlink: die frühere Place-ID führt zu einem Gebiet, nicht zum Eintrag. -->
 <style>
 :root{
   --paper:#f5f9fc;
@@ -178,6 +178,8 @@ h2{font-family:var(--head);font-weight:800;font-size:clamp(1.8rem,3.6vw,2.9rem);
 .strip .tall img{aspect-ratio:4/3}
 .strip figcaption{margin-top:9px;font-size:.82rem;color:var(--muted)}
 .strip-note{margin-top:14px;font-size:.82rem;color:var(--muted)}
+.foto-folgt{margin-top:20px;max-width:640px;border:1.5px dashed var(--line-2);border-radius:6px;padding:22px 24px;color:var(--muted);font-size:.95rem;background:#fff}
+.panel .mail-note{display:inline-block;margin-top:12px;font-weight:500;color:var(--muted);overflow-wrap:anywhere}
 
 /* Bewertung */
 .rate-box{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;background:var(--tint);border:1px solid var(--line);padding:clamp(22px,3vw,38px)}
@@ -396,7 +398,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         </div>
         <div class="hero-cta">
           <a class="btn btn-blue" href="tel:+498106997462"><svg aria-hidden="true"><use href="#ic-phone"/></svg>Anrufen: 08106 997462</a>
-          <a class="btn btn-line" href="#anfrage">Anfrage vorbereiten</a>
+          <a class="btn btn-line" href="#anfrage">Kontakt &amp; Anfrage</a>
         </div>
         <span class="hours-badge"><svg aria-hidden="true"><use href="#ic-clock"/></svg>Öffnungszeiten auf Anfrage</span>
         <p class="hero-addr"><svg aria-hidden="true"><use href="#ic-pin"/></svg><span><b>Heinrich-Marschner-Straße 53</b><br>85591 Vaterstetten</span></p>
@@ -407,7 +409,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <a class="sheet-phone" href="tel:+498106997462">08106 997462</a>
         <dl class="sheet-list">
           <div><dt>Telefon</dt><dd><a href="tel:+498106997462">08106 997462</a></dd></div>
-          <div><dt>E-Mail</dt><dd><a href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a></dd></div>
+          <div><dt>E-Mail</dt><dd>wird ergänzt – bitte telefonisch anfragen</dd></div>
           <div><dt>Adresse</dt><dd>Heinrich-Marschner-Straße 53<br>85591 Vaterstetten</dd></div>
           <div><dt>Zeiten</dt><dd>auf Anfrage</dd></div>
         </dl>
@@ -422,7 +424,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
       <div class="sec-head">
         <span class="eyebrow">Leistungen</span>
         <h2 id="h-leistungen">Vier Bereiche, ein Ansprechpartner.</h2>
-        <p class="lead">Diese vier Bereiche nennt der Betrieb auf seiner bisherigen Seite. Für Haus und Wohnung in Vaterstetten.</p>
+        <p class="lead">Diese vier Bereiche nennt der Betrieb auf seiner bisherigen Seite. Im Google-Maps-Profil sind dazu konkrete Sanitärarbeiten aufgeführt.</p>
       </div>
       <ol class="dir">
         <li class="dir-item">
@@ -433,7 +435,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <li class="dir-item">
           <span class="dir-num" aria-hidden="true">02</span>
           <h3>Sanitär</h3>
-          <div><p>Sanitär rund ums Wasser – von der Armatur bis zum Abfluss. Beschreiben Sie das Problem, dann klären wir das Weitere telefonisch.</p><span class="dir-tag">Preis auf Anfrage</span></div>
+          <div><p>Armaturen montieren, Lecks in Wasserleitungen auffinden, Toiletten, Duschen, Rohrleitungen und Wasserhähne reparieren, Warmwasserbereiter installieren und reparieren. Beschreiben Sie das Problem, dann klären wir das Weitere telefonisch.</p><span class="dir-tag">Preis auf Anfrage</span></div>
         </li>
         <li class="dir-item">
           <span class="dir-num" aria-hidden="true">03</span>
@@ -446,6 +448,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
           <div><p>Regelmäßige Wartung Ihrer Anlage. Fragen Sie telefonisch nach einem Termin.</p><span class="dir-tag">Preis auf Anfrage</span></div>
         </li>
       </ol>
+      <!-- Quelle der Sanitärarbeiten: Google-Maps-Leistungen zu "Martin Kugelmann" (Kategorie Klempner & Sanitär, Armaturenmontage, Leckortung in Wasserleitungen, Toiletten, Warmwasserbereiter, Duschen, Rohrleitungen, Wasserhähne), Stand 30.11.2026, 26.12.2026 -->
     </div>
   </section>
 
@@ -483,17 +486,8 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <span class="eyebrow">Einblick</span>
         <h2 id="h-bilder">Handwerk rund um Wasser und Wärme.</h2>
       </div>
-      <div class="strip">
-        <figure>
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20750%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22750%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22510%22%20y%3D%22229%22%20width%3D%22179%22%20height%3D%22129%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22561%22%20cy%3D%22271%22%20r%3D%2216%22%2F%3E%3Cpath%20d%3D%22M527%20339%20l45%20-39%20l34%2031%20l28%20-22%20l45%2036%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22445%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2256%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22484%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="750" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-        <figure class="tall">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20600%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22328%22%20y%3D%22183%22%20width%3D%22144%22%20height%3D%22103%22%20rx%3D%229%22%2F%3E%3Ccircle%20cx%3D%22368%22%20cy%3D%22217%22%20r%3D%2213%22%2F%3E%3Cpath%20d%3D%22M342%20271%20l36%20-31%20l27%2025%20l22%20-18%20l36%2029%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22356%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2245%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22388%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2222%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="600" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
-          <figcaption>Foto folgt · Platzhalter</figcaption>
-        </figure>
-      </div>
-      <p class="strip-note">Foto folgt – diese Platzhalter werden durch eigene Fotos des Betriebs ersetzt.</p>
+      <p class="foto-folgt">Foto folgt – eigene Aufnahme des Betriebs. Sobald Fotos vorliegen, zeigen wir sie hier.</p>
+
     </div>
   </section>
 
@@ -512,7 +506,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <div class="rate-txt">
           <h3 id="h-bewertung">4,8 aus 5 Sternen – darüber freuen wir uns.</h3>
           <p>Danke an alle Kundinnen und Kunden, die sich die Zeit für eine Bewertung genommen haben. Die Bewertungen stehen bei Google.</p>
-          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Martin%20Kugelmann%2C%20Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten&amp;query_place_id=ChIJ8X33CHHinUcRvuqsPZO8zA" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Martin+Kugelmann+Sanit%C3%A4rinstallateur+Heinrich-Marschner-Stra%C3%9Fe+53+Vaterstetten" target="_blank" rel="noopener">Auf Google Maps suchen</a>
         </div>
       </div>
     </div>
@@ -524,7 +518,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
       <div class="sec-head">
         <span class="eyebrow">Kontakt &amp; Anfahrt</span>
         <h2 id="h-kontakt">So erreichen Sie uns.</h2>
-        <p class="lead">Rufen Sie an oder schreiben Sie eine E-Mail. Der schnellste Weg ist das Telefon.</p>
+        <p class="lead">Rufen Sie an – die E-Mail-Adresse wird ergänzt. Der schnellste Weg ist das Telefon.</p>
       </div>
       <div class="visit-grid">
         <div class="panel">
@@ -532,10 +526,10 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
           <p class="sub">Installateur &amp; Heizung</p>
           <p class="addr">Heinrich-Marschner-Straße 53<br>85591 Vaterstetten</p>
           <a class="big-link" href="tel:+498106997462">08106 997462</a><br>
-          <a class="mail" href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a>
+          <span class="mail-note">E-Mail: wird ergänzt – bitte rufen Sie an.</span>
           <div class="panel-actions">
             <a class="btn btn-blue" href="tel:+498106997462"><svg aria-hidden="true"><use href="#ic-phone"/></svg>Anrufen</a>
-            <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten&amp;destination_place_id=ChIJ8X33CHHinUcRvuqsPZO8zA" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ic-pin"/></svg>Route in Google Maps</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Heinrich-Marschner-Stra%C3%9Fe%2053%2C%2085591%20Vaterstetten" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ic-pin"/></svg>Route in Google Maps</a>
           </div>
           <p class="sheet-note">Die Route öffnet Google Maps in einem neuen Tab. Auf dieser Seite ist keine Karte eingebettet.</p>
         </div>
@@ -561,18 +555,6 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         </div>
       </div>
 
-      <div class="openpoints">
-        <h3>Offene Punkte – vom Betrieb zu ergänzen</h3>
-        <ul>
-          <li>Feste Öffnungszeiten pro Wochentag (bisher nur „auf Anfrage“).</li>
-          <li>Qualifikationen und Nachweise (z. B. Meistertitel, Kammer, Versicherung) – auf der bisherigen Seite nicht belegt.</li>
-          <li>Preis- und Anfahrtsinfos.</li>
-          <li>Notdienst: nicht bestätigt. Bitte beim Betrieb erfragen, ob es außerhalb der üblichen Zeiten einen Notdienst gibt.</li>
-          <li>E-Mail-Adresse mit t-online-Domain: bitte prüfen, ob eine Firmenadresse gewünscht ist (nicht geändert).</li>
-          <li>Eigene Fotos statt der Platzhalter.</li>
-          <li>Impressum- und Datenschutzangaben (unten markiert).</li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -581,51 +563,20 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
     <div class="wrap">
       <div class="form-wrap">
         <div class="form-info">
-          <span class="eyebrow">Anfrage</span>
-          <h2 id="h-anfrage">Anfrage vorbereiten.</h2>
-          <p>Füllen Sie die Felder aus. Das Formular öffnet eine E-Mail mit Ihren Angaben an den Betrieb. Sie senden die E-Mail dann selbst ab.</p>
-          <p class="callout">Beim Absenden öffnet sich Ihr E-Mail-Programm. Es werden keine Daten an einen Server gesendet.</p>
-          <p>Eilig? Dann rufen Sie direkt an: <a href="tel:+498106997462"><strong>08106 997462</strong></a>.</p>
+          <span class="eyebrow">Kontakt</span>
+          <h2 id="h-anfrage">Anrufen ist der direkteste Weg.</h2>
+          <p>Die E-Mail-Adresse des Betriebs wird ergänzt. Bis dahin erreichen Sie Martin Kugelmann telefonisch – schildern Sie kurz, worum es geht.</p>
+          <p class="callout">Auf dieser Seite gibt es kein Formular. Es werden keine Daten über die Seite gesendet.</p>
         </div>
-        <form class="form-card" id="anfrageForm" novalidate>
-          <div class="field">
-            <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
-            <p class="field-err" id="err-name" role="alert" hidden></p>
+        <div class="panel">
+          <h3>Martin Kugelmann</h3>
+          <p class="sub">Installateur &amp; Heizung · Heinrich-Marschner-Straße 53, 85591 Vaterstetten</p>
+          <a class="big-link" href="tel:+498106997462">08106 997462</a>
+          <div class="panel-actions">
+            <a class="btn btn-blue" href="tel:+498106997462"><svg aria-hidden="true"><use href="#ic-phone"/></svg>Anrufen: 08106 997462</a>
           </div>
-          <div class="field">
-            <label for="f-contact">Telefon oder E-Mail <span class="req" aria-hidden="true">*</span></label>
-            <input id="f-contact" name="contact" type="text" autocomplete="tel" required aria-describedby="err-contact">
-            <p class="field-err" id="err-contact" role="alert" hidden></p>
-          </div>
-          <div class="field">
-            <label for="f-topic">Anliegen <span class="req" aria-hidden="true">*</span></label>
-            <select id="f-topic" name="topic" required aria-describedby="err-topic">
-              <option value="">Bitte wählen</option>
-              <option>Heizung</option>
-              <option>Sanitär</option>
-              <option>Reparatur</option>
-              <option>Wartung</option>
-              <option>Sonstiges</option>
-            </select>
-            <p class="field-err" id="err-topic" role="alert" hidden></p>
-          </div>
-          <div class="field">
-            <label for="f-msg">Nachricht <span class="req" aria-hidden="true">*</span></label>
-            <textarea id="f-msg" name="message" required aria-describedby="err-msg" placeholder="Kurz: Was ist das Problem? Wo? Wann erreichen wir Sie?"></textarea>
-            <p class="field-err" id="err-msg" role="alert" hidden></p>
-          </div>
-          <div class="field">
-            <div class="check">
-              <input id="f-ok" name="consent" type="checkbox" required aria-describedby="err-ok">
-              <label for="f-ok">Ich weiß, dass beim Absenden nur mein E-Mail-Programm geöffnet wird und keine Daten an einen Server gesendet werden. Hinweise im <a href="#datenschutz">Datenschutz</a>.</label>
-            </div>
-            <p class="field-err" id="err-ok" role="alert" hidden></p>
-          </div>
-          <p class="form-hint">Pflichtfelder sind mit * markiert. Es werden keine Daten gespeichert.</p>
-          <button class="btn btn-blue" type="submit"><svg aria-hidden="true"><use href="#ic-mail"/></svg>E-Mail vorbereiten</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
+          <p class="sheet-note">Termine werden telefonisch abgestimmt.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -640,7 +591,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
       <div class="faq">
         <details>
           <summary>Wie erreiche ich Martin Kugelmann am besten?</summary>
-          <p class="faq-a">Telefonisch unter 08106 997462. Alternativ per E-Mail an martin-kugelmann@t-online.de. Das Formular auf dieser Seite bereitet nur eine E-Mail in Ihrem E-Mail-Programm vor.</p>
+          <p class="faq-a">Telefonisch unter 08106 997462. Eine E-Mail-Adresse wird ergänzt; auf dieser Seite gibt es kein Formular.</p>
         </details>
         <details>
           <summary>Welche Leistungen werden angeboten?</summary>
@@ -653,10 +604,6 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <details>
           <summary>Was kostet ein Einsatz oder die Anfahrt?</summary>
           <p class="faq-a">Dazu liegen auf dieser Seite keine Angaben vor. Bitte fragen Sie die Preise und Anfahrtskosten vorab telefonisch nach.</p>
-        </details>
-        <details>
-          <summary>Gibt es einen Notdienst?</summary>
-          <p class="faq-a">Ein Notdienst ist nicht bestätigt. Bitte fragen Sie telefonisch nach, ob außerhalb der üblichen Zeiten jemand erreichbar ist.</p>
         </details>
         <details>
           <summary>Welche Qualifikationen hat der Betrieb?</summary>
@@ -685,7 +632,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
           <p>Martin Kugelmann<br>Installateur &amp; Heizung<br>Heinrich-Marschner-Straße 53<br>85591 Vaterstetten</p>
           <p>Inhaber / Vertretungsberechtigte: <span class="todo">Name – vom Betrieb zu ergänzen</span></p>
           <h3>Kontakt</h3>
-          <p>Telefon: <a href="tel:+498106997462">08106 997462</a><br>E-Mail: <a href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a></p>
+          <p>Telefon: <a href="tel:+498106997462">08106 997462</a><br>E-Mail: <span class="todo">wird ergänzt</span></p>
           <h3>Register und Steuern</h3>
           <p>Registereintrag und Registernummer: <span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
           <p>Umsatzsteuer-Identifikationsnummer: <span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></p>
@@ -695,14 +642,14 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
           <h3>Verbraucherstreitbeilegung</h3>
           <p>Bereitschaft zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle: <span class="todo">vom Betrieb zu ergänzen</span></p>
           <h3>Haftung und Urheberrecht</h3>
-          <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Die Bilder sind Platzhalter („Foto folgt“) und nicht im Betrieb aufgenommen. Texte und Gestaltung dienen der Vorschau; vor einer Veröffentlichung sind die Angaben zu prüfen und zu ergänzen.</p>
+          <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Eigene Fotos des Betriebs liegen noch nicht vor („Foto folgt“); es sind keine fremden Bilder eingebunden. Texte und Gestaltung dienen der Vorschau; vor einer Veröffentlichung sind die Angaben zu prüfen und zu ergänzen.</p>
         </article>
 
         <article class="legal-block" id="datenschutz" aria-labelledby="h-datenschutz">
           <h2 id="h-datenschutz">Datenschutz</h2>
           <div class="legal-hint">Vorbereiteter Entwurf. Die Datenschutzerklärung muss vor Veröffentlichung geprüft und ergänzt werden.</div>
           <h3>Verantwortlicher</h3>
-          <p>Martin Kugelmann, Heinrich-Marschner-Straße 53, 85591 Vaterstetten<br>E-Mail: <a href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a>, Telefon: 08106 997462</p>
+          <p>Martin Kugelmann, Heinrich-Marschner-Straße 53, 85591 Vaterstetten<br>Telefon: 08106 997462 · E-Mail: <span class="todo">wird ergänzt</span></p>
           <h3>Hosting und Server-Logfiles</h3>
           <p>Hoster und Auftragsverarbeitungsvertrag: <span class="todo">vom Betrieb zu ergänzen</span>. Beim Aufruf dieser Seite verarbeitet der Hoster technisch notwendige Daten, zum Beispiel IP-Adresse, Zeitpunkt des Abrufs und aufgerufene Datei.</p>
           <h3>Externe Dienste auf dieser Seite</h3>
@@ -712,7 +659,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
           </ul>
           <p>Keine Cookies, kein Tracking, keine Analyse-Werkzeuge.</p>
           <h3>Kontaktaufnahme</h3>
-          <p>Sie können per Telefon oder E-Mail Kontakt aufnehmen. Das Formular auf dieser Seite öffnet nur Ihr E-Mail-Programm; es werden keine Daten an einen Server der Seite gesendet. Für E-Mails im Postfach des Betriebs gilt: <span class="todo">Speicherdauer und Löschfrist – vom Betrieb zu ergänzen</span>.</p>
+          <p>Sie erreichen den Betrieb telefonisch. Auf dieser Seite gibt es kein Formular; es werden keine Daten an einen Server der Seite gesendet. Für Anfragen per E-Mail oder Telefon gilt: <span class="todo">Speicherdauer und Löschfrist – vom Betrieb zu ergänzen</span>.</p>
           <h3>Ihre Rechte</h3>
           <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Aufsichtsbehörde beschweren: <span class="todo">zuständige Behörde – vom Betrieb zu ergänzen</span>.</p>
         </article>
@@ -729,7 +676,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
       <div>
         <div class="foot-brand">Martin Kugelmann · Installateur &amp; Heizung</div>
         <p class="foot-lines">Heinrich-Marschner-Straße 53, 85591 Vaterstetten<br>
-          <a href="tel:+498106997462">08106 997462</a> · <a href="mailto:martin-kugelmann@t-online.de">martin-kugelmann@t-online.de</a></p>
+          <a href="tel:+498106997462">08106 997462</a> · E-Mail wird ergänzt</p>
       </div>
       <nav class="foot-links" aria-label="Rechtliches und Übersicht">
         <a href="#impressum">Impressum</a>
@@ -737,7 +684,7 @@ footer{background:var(--navy-2);color:#b7cfe3;padding:clamp(28px,4vw,44px) 0 cal
         <a href="index.html">Demo-Übersicht</a>
       </nav>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr. Nicht bestätigte Angaben sind als offene Punkte markiert.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Eigene Fotos folgen („Foto folgt“) – sie werden durch Aufnahmen des Betriebs ergänzt. Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -965,54 +912,7 @@ BusinessHours.init({
   });
 })();
 
-/* ===== Anfrageformular: baut eine E-Mail und öffnet das E-Mail-Programm ===== */
-(function () {
-  var form = document.getElementById('anfrageForm');
-  if (!form) return;
-  var fields = [
-    { id: 'f-name', err: 'err-name', test: function (v) { return v.trim().length >= 2; }, msg: 'Bitte geben Sie Ihren Namen an.' },
-    { id: 'f-contact', err: 'err-contact', test: function (v) { return v.trim().length >= 5; }, msg: 'Bitte geben Sie eine Telefonnummer oder E-Mail-Adresse an.' },
-    { id: 'f-topic', err: 'err-topic', test: function (v) { return v !== ''; }, msg: 'Bitte wählen Sie ein Anliegen.' },
-    { id: 'f-msg', err: 'err-msg', test: function (v) { return v.trim().length >= 10; }, msg: 'Bitte beschreiben Sie Ihr Anliegen mit mindestens 10 Zeichen.' },
-    { id: 'f-ok', err: 'err-ok', test: function (v, el) { return el.checked; }, msg: 'Bitte bestätigen Sie den Hinweis zum Datenschutz.' }
-  ];
-  function validateField(f) {
-    var el = document.getElementById(f.id);
-    var errEl = document.getElementById(f.err);
-    var ok = f.test(el.value, el);
-    errEl.hidden = ok;
-    errEl.textContent = ok ? '' : f.msg;
-    if (ok) el.removeAttribute('aria-invalid'); else el.setAttribute('aria-invalid', 'true');
-    return ok;
-  }
-  fields.forEach(function (f) {
-    var el = document.getElementById(f.id);
-    el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) validateField(f); });
-    el.addEventListener('change', function () { if (el.getAttribute('aria-invalid')) validateField(f); });
-  });
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var firstBad = null;
-    fields.forEach(function (f) {
-      if (!validateField(f) && !firstBad) firstBad = document.getElementById(f.id);
-    });
-    var status = document.getElementById('formStatus');
-    if (firstBad) {
-      status.textContent = 'Bitte prüfen Sie die markierten Felder.';
-      firstBad.focus();
-      return;
-    }
-    var name = document.getElementById('f-name').value.trim();
-    var contact = document.getElementById('f-contact').value.trim();
-    var topicEl = document.getElementById('f-topic');
-    var topic = topicEl.options[topicEl.selectedIndex].text;
-    var msg = document.getElementById('f-msg').value.trim();
-    var subject = 'Anfrage über die Website – ' + topic;
-    var body = 'Name: ' + name + '\nKontakt: ' + contact + '\nAnliegen: ' + topic + '\n\n' + msg + '\n\nGesendet über die Demo-Website.';
-    status.textContent = 'Ihr E-Mail-Programm wird geöffnet. Bitte senden Sie die E-Mail dort ab.';
-    window.location.href = 'mailto:martin-kugelmann@t-online.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  });
-})();
 </script>
+<!-- INTERN (nicht anzeigen): Offene Punkte Runde 4 – feste Öffnungszeiten pro Wochentag (bisher nur „auf Anfrage“); Qualifikationen/Nachweise (Meistertitel, Kammer, Versicherung) nicht belegt; Preis- und Anfahrtsinfos fehlen; Notdienst nicht bestätigt (daher nicht mehr auf der Seite erwähnt); private t-online-Adresse entfernt, Firmen-E-Mail fehlt; eigene Fotos fehlen; Impressum/Datenschutz: Inhaber, Register, USt-IdNr., Kammer, § 18 MStV, Hoster, Löschfristen, Aufsichtsbehörde ergänzen; Place-ID der alten Seite ist defekt (führt zu einem Gebiet) → Google-Link ist Suchlink. Leistungen Sanitär laut Google-Maps-Profil (Stand 30.11.2026). Nichts veröffentlicht. -->
 </body>
 </html>

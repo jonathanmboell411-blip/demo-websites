@@ -13,6 +13,9 @@
 <meta property="og:title" content="Nguyen's Bistro Pliening – Vietnamesische Küche &amp; Sushi">
 <meta property="og:description" content="Vietnamesische Küche, Sushi, Pho und Sommerrollen in Pliening. Öffnungszeiten, Reservierung per Telefon und Anfahrt.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/nguyens-bistro.html">
+<!-- og:image: lokales Foto (Runde 4, vorher externes CDN) -->
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/img/nguyens-bistro-1.jpg">
+<meta property="og:image:alt" content="Gastraum von Nguyen&#x27;s Bistro mit grüner Wand, Sitzbänken und gedeckten Tischen">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='40' text-anchor='middle' fill='%23c9a45f'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,6 +25,7 @@
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "Nguyen's Bistro",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/img/nguyens-bistro-1.jpg",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/nguyens-bistro.html",
   "telephone": "+49 89 904981114",
   "servesCuisine": ["Vietnamesisch", "Sushi"],
@@ -49,10 +53,10 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
-    "reviewCount": "454",
+    "reviewCount": "499",
     "bestRating": "5"
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Nguyen%27s%20Bistro%2C%20Erdinger%20Stra%C3%9Fe%208%2C%2085652%20Pliening&query_place_id=ChIJBVtNQfwLnkcRxzScRozLedc",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJBVtNQfwLnkcRxzScRozLedc",
   "sameAs": ["https://www.hotelkoeniger.de/nguyens/"]
 }
 </script>
@@ -243,6 +247,14 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
   font-family:var(--display);font-style:italic;font-size:1.02rem;color:var(--gold-soft);
   white-space:nowrap;align-self:center;
 }
+.menu-cat{
+  margin-top:26px;padding-bottom:6px;border-bottom:1px solid var(--line-2);
+  font-family:var(--display);font-style:italic;font-weight:500;font-size:1.45rem;color:var(--gold-soft);
+}
+.menu-list .dish{font-size:clamp(1.02rem,1.5vw,1.18rem);font-family:var(--body);font-weight:500;color:var(--ink);line-height:1.35}
+.menu-list li{padding:16px 0}
+.menu-list p{margin-top:3px;font-size:.9rem;line-height:1.6}
+.menu-list .price{font-size:1rem}
 .menu-notes{margin-top:22px;display:grid;gap:14px;font-size:.9rem;line-height:1.7;color:var(--muted)}
 .menu-notes strong{color:var(--ink);font-weight:500}
 .tag{
@@ -466,7 +478,7 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
           <p><strong>Nguyen's Bistro</strong><br>Erdinger Straße 8, 85652 Pliening</p>
           <p>Mo–Fr 11:30–14:30 &amp; 17:30–22:00<br>Sa geschlossen · So 17:30–22:00</p>
           <a href="tel:+4989904981114">089 904981114 anrufen</a>
-          <a href="mailto:NguyensBistro@gmail.com">NguyensBistro@gmail.com</a>
+          <a href="tel:+4989904981114">E-Mail wird ergänzt</a>
         </div>
         <button class="mnav-close" type="button" data-close-menu>Menü schließen</button>
       </nav>
@@ -498,53 +510,73 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
     </div>
     <figure class="hero-fig">
       <div class="frame">
-        <img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1200x10000:format=jpg/path/sd4ee49e863683e1a/image/i0781e60935ccaafa/version/1626840236/image.jpg" alt="Gastraum von Nguyen's Bistro mit grüner Wand, Sitzbänken und gedeckten Tischen" width="1200" height="1131" fetchpriority="high">
+        <img src="assets/img/nguyens-bistro-1.jpg" alt="Gastraum von Nguyen's Bistro mit grüner Wand, Sitzbänken und gedeckten Tischen" width="1200" height="1131" fetchpriority="high">
       </div>
       <figcaption>Gastraum · Foto: Nguyen's Bistro / Hotel Köninger (offizielle Website)</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- Karte -->
+<!-- Karte: Auszug aus der Speisekarte (PDF Stand 01/2026) -->
 <section class="sec karte" id="karte" aria-labelledby="karte-title">
   <div class="wrap">
     <header class="sec-head">
       <p class="kicker">Die Karte</p>
-      <h2 id="karte-title">Vier Bereiche, <em>eine Küche.</em></h2>
-      <p class="sec-lead">Unsere Karte ist in diesem Entwurf als Gerüst angelegt. Bestätigt sind die vier Bereiche, die unsere Küche ausmachen. Gerichte und Preise ergänzt der Betrieb.</p>
+      <h2 id="karte-title">Auszug aus <em>unserer Karte.</em></h2>
+      <p class="sec-lead">Vorspeisen, Suppen und Salate, Hauptgerichte, Sushi und Dessert – ein Auszug aus der Speisekarte (Stand 01/2026). Die vollständige Karte mit allen Gerichten und Allergenangaben steht als PDF bereit.</p>
     </header>
 
     <div class="menu-sheet">
+      <!-- Quelle: Speisekarte Nguyen's Bistro, PDF Stand 01/2026, https://www.hotelkoeniger.de/app/download/13305379931/Speisekarte_NguyensBistro_01-2026.pdf, 26.12.2026 -->
       <div class="menu-sheet-head">
         <span class="sheet-title">Nguyen's Bistro</span>
-        <span class="sheet-sub">Pliening · Karte im Aufbau</span>
+        <span class="sheet-sub">Pliening · Auszug · Stand 01/2026</span>
       </div>
-      <ol class="menu-list">
-        <li>
-          <span class="no" aria-hidden="true">I</span>
-          <div><h3>Vietnamesische Küche</h3><p>Klare Aromen und frische Kräuter.</p></div>
-          <span class="price">Preis auf Anfrage</span>
-        </li>
-        <li>
-          <span class="no" aria-hidden="true">II</span>
-          <div><h3>Sushi</h3><p>Ruhig gerollt, sauber geschnitten, schön angerichtet.</p></div>
-          <span class="price">Preis auf Anfrage</span>
-        </li>
-        <li>
-          <span class="no" aria-hidden="true">III</span>
-          <div><h3>Pho</h3><p>Heiß und würzig, gut für kühle Tage.</p></div>
-          <span class="price">Preis auf Anfrage</span>
-        </li>
-        <li>
-          <span class="no" aria-hidden="true">IV</span>
-          <div><h3>Sommerrollen</h3><p>Leicht, knackig und der frische Auftakt.</p></div>
-          <span class="price">Preis auf Anfrage</span>
-        </li>
-      </ol>
+
+      <h3 class="menu-cat">Vorspeisen</h3>
+      <ul class="menu-list">
+        <li><span class="no" aria-hidden="true">V1</span><div><h4 class="dish">Gỏi Cuốn · Sommerrollen</h4><p>2 Sommerrollen mit Reisnudeln, Salat, Gurke, Koriander, Omelett und hausgemachter Fischsoße – mit Tofu, Hühnerfleisch, Rindfleisch oder Garnelen.</p></div><span class="price">5,50 – 6,90 €</span></li>
+        <li><span class="no" aria-hidden="true">V2</span><div><h4 class="dish">Chả Giò Vietnam</h4><p>2 vietnamesische Frühlingsrollen aus Reispapier, gefüllt mit Schweinehackfleisch, Glasnudeln, Morcheln, Zwiebeln und Gemüse.</p></div><span class="price">5,50 €</span></li>
+        <li><span class="no" aria-hidden="true">V3</span><div><h4 class="dish">Chả Giò Chay</h4><p>6 vegetarische Mini-Frühlingsrollen.</p></div><span class="price">4,50 €</span></li>
+        <li><span class="no" aria-hidden="true">V6</span><div><h4 class="dish">Edamame</h4><p>Grüne gekochte Sojabohnen mit Meersalz.</p></div><span class="price">4,90 €</span></li>
+      </ul>
+
+      <h3 class="menu-cat">Suppen &amp; Salate</h3>
+      <ul class="menu-list">
+        <li><span class="no" aria-hidden="true">S1</span><div><h4 class="dish">Súp Rau</h4><p>Gemüsesuppe mit frischem Gemüse und vietnamesischen Kräutern.</p></div><span class="price">4,50 €</span></li>
+        <li><span class="no" aria-hidden="true">S2</span><div><h4 class="dish">Súp Miến Gà</h4><p>Glasnudelsuppe mit Hühnerfleisch, Frühlingszwiebeln und frischem Gemüse.</p></div><span class="price">4,90 €</span></li>
+        <li><span class="no" aria-hidden="true">S3</span><div><h4 class="dish">Súp Wan Tan</h4><p>Teigtaschensuppe mit Schweinefleisch und frischem Gemüse.</p></div><span class="price">5,90 €</span></li>
+        <li><span class="no" aria-hidden="true">S5</span><div><h4 class="dish">Nộm Nguyen's</h4><p>Salat mit Garnelen, Tomaten, Paprika, Erdnüssen, vietnamesischen Kräutern und hausgemachter Soße.</p></div><span class="price">7,90 €</span></li>
+        <li><span class="no" aria-hidden="true">S6</span><div><h4 class="dish">Nôm Xoài</h4><p>Salat mit Mango, Garnelen, Erdnüssen, vietnamesischen Kräutern und hausgemachter Soße.</p></div><span class="price">7,90 €</span></li>
+      </ul>
+
+      <h3 class="menu-cat">Hauptgerichte</h3>
+      <ul class="menu-list">
+        <li><span class="no" aria-hidden="true">N21</span><div><h4 class="dish">Phở Nguyen's</h4><p>Reisbandnudel-Suppe mit vietnamesischen Kräutern – mit Hühnerfleisch, Rindfleisch oder gemischt.</p></div><span class="price">14,50 – 17,50 €</span></li>
+        <li><span class="no" aria-hidden="true">N19</span><div><h4 class="dish">Bún Thịt Nướng</h4><p>Lauwarme Reisnudeln mit gegrilltem Schweinefleisch, vietnamesischen Kräutern, Erdnüssen und hausgemachter Soße.</p></div><span class="price">15,50 €</span></li>
+        <li><span class="no" aria-hidden="true">N17</span><div><h4 class="dish">Bún Nem</h4><p>Lauwarme Reisnudeln mit vietnamesischen Frühlingsrollen, Kräutern, Erdnüssen und hausgemachter Soße.</p></div><span class="price">14,90 €</span></li>
+        <li><span class="no" aria-hidden="true">N1</span><div><h4 class="dish">Mì Xào</h4><p>Vietnamesisch gebratene Eiernudeln mit Gemüse der Saison – mit Huhn, Rind, Ente oder Garnelen.</p></div><span class="price">12,50 – 17,50 €</span></li>
+        <li><span class="no" aria-hidden="true">N8</span><div><h4 class="dish">Rau xào</h4><p>Gemüse, Frühlingszwiebeln, Koriander und eine Reisbeilage (vegetarisch).</p></div><span class="price">11,50 €</span></li>
+      </ul>
+
+      <h3 class="menu-cat">Sushi</h3>
+      <ul class="menu-list">
+        <li><span class="no" aria-hidden="true">N1</span><div><h4 class="dish">Kappa Maki</h4><p>6 Stück Nori-Maki mit Gurke.</p></div><span class="price">4,50 €</span></li>
+        <li><span class="no" aria-hidden="true">N5</span><div><h4 class="dish">Sake Maki</h4><p>6 Stück Nori-Maki mit Lachs.</p></div><span class="price">5,50 €</span></li>
+        <li><span class="no" aria-hidden="true">U1</span><div><h4 class="dish">California Uramaki</h4><p>6 Stück Inside-Outside-Roll mit Surimi, Avocado und Sesam.</p></div><span class="price">6,90 €</span></li>
+        <li><span class="no" aria-hidden="true">U5</span><div><h4 class="dish">Rainbow Uramaki</h4><p>6 Stück Inside-Outside-Roll mit Thunfisch, Avocado, Lachs, Surimi und Sesam.</p></div><span class="price">10,90 €</span></li>
+      </ul>
+
+      <h3 class="menu-cat">Dessert</h3>
+      <ul class="menu-list">
+        <li><span class="no" aria-hidden="true">D1</span><div><h4 class="dish">Chuối Chiên</h4><p>Gebackene Banane mit Honig und Kokosflocken.</p></div><span class="price">5,90 €</span></li>
+        <li><span class="no" aria-hidden="true">D3</span><div><h4 class="dish">Chuối Chiên Và Kem</h4><p>Gebackene Banane (oder Ananas) mit Honig, Kokosflocken und Eis.</p></div><span class="price">6,90 €</span></li>
+      </ul>
+
       <div class="menu-notes">
-        <p><span class="tag">Stand 01/2026</span>Die Speisekarte mit Gerichten und Mittagsgerichten steht als PDF auf der Website des Bistros bereit: <a href="https://www.hotelkoeniger.de/app/download/13305379931/Speisekarte_NguyensBistro_01-2026.pdf?t=1767877158" target="_blank" rel="noopener" style="color:var(--gold-soft);border-bottom:1px solid var(--line-2)">Speisekarte als PDF öffnen</a>. Preise und Beilagen entnehmen Sie bitte der Karte; bei Fragen hilft das Team telefonisch unter <a href="tel:+4989904981114" style="color:var(--gold-soft);border-bottom:1px solid var(--line-2)">089 904981114</a>.</p>
-        <p><strong>Allergene und Zusatzstoffe:</strong> Eine Kennzeichnung auf der Karte liegt noch nicht vor. Bitte fragen Sie vor Ort oder telefonisch nach.</p>
-        <p><strong>Vegetarisch und vegan:</strong> Eine Kennzeichnung zeigen wir erst, wenn der Betrieb sie bestätigt hat. Bitte fragen Sie nach.</p>
+        <p><span class="tag">Stand 01/2026</span>Preise und Gerichte können sich ändern. Die vollständige Speisekarte mit allen Positionen steht als PDF auf der Website des Bistros bereit: <a href="https://www.hotelkoeniger.de/app/download/13305379931/Speisekarte_NguyensBistro_01-2026.pdf?t=1767877158" target="_blank" rel="noopener" style="color:var(--gold-soft);border-bottom:1px solid var(--line-2)">Speisekarte als PDF öffnen</a>. Bei Fragen hilft das Team telefonisch unter <a href="tel:+4989904981114" style="color:var(--gold-soft);border-bottom:1px solid var(--line-2)">089 904981114</a>.</p>
+        <p><strong>Allergene und Zusatzstoffe:</strong> Die Kennzeichnung steht in der PDF-Karte; bitte fragen Sie zusätzlich vor Ort oder telefonisch nach.</p>
+        <p><strong>Vegetarisch:</strong> Vegetarische Gerichte sind auf der Karte gekennzeichnet, zum Beispiel Rau xào (11,50 €) und Bún Chay mit Mini-Frühlingsrollen (12,90 €).</p>
       </div>
     </div>
   </div>
@@ -556,15 +588,15 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
     <header class="sec-head">
       <p class="kicker">Einblicke</p>
       <h2 id="looks-title">Sushi und <em>Pho.</em></h2>
-      <p class="sec-lead">Die Fotos unten stammen von der offiziellen Website des Bistros (Hotel Köninger) und zeigen den Gastraum und Gerichte.</p>
+      <p class="sec-lead">Die Fotos unten stammen von der offiziellen Website des Bistros (Hotel Köninger) und zeigen Gerichte.</p>
     </header>
     <div class="looks">
       <figure class="l1">
-        <div class="pic"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1200x10000:format=jpg/path/sd4ee49e863683e1a/image/i5fc8050c393033ed/version/1626840236/image.jpg" alt="Sushi-Platte mit Rollen, Ingwer und Wasabi auf schwarzem Teller" width="1200" height="900" loading="lazy" decoding="async"></div>
+        <div class="pic"><img src="assets/img/nguyens-bistro-2.jpg" alt="Sushi-Platte mit Rollen, Ingwer und Wasabi auf schwarzem Teller" width="1200" height="900" decoding="async"></div>
         <figcaption>Sushi-Platte · Foto: Nguyen's Bistro / Hotel Köninger (offizielle Website)</figcaption>
       </figure>
       <figure class="l2">
-        <div class="pic"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1200x10000:format=jpg/path/sd4ee49e863683e1a/image/ia246c31533069838/version/1626840236/image.jpg" alt="Vietnamesische Nudelsuppe (Phở) mit Kräutern und Stäbchen" width="1200" height="1345" loading="lazy" decoding="async"></div>
+        <div class="pic"><img src="assets/img/nguyens-bistro-3.jpg" alt="Vietnamesische Nudelsuppe (Phở) mit Kräutern und Stäbchen" width="1160" height="1300" decoding="async"></div>
         <figcaption>Phở · Foto: Nguyen's Bistro / Hotel Köninger (offizielle Website)</figcaption>
       </figure>
     </div>
@@ -614,9 +646,9 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
         <span class="bg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
         <span class="fg" aria-hidden="true"><span class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></span>
       </span>
-      <p>4,8 von 5 Sternen aus 454 Bewertungen bei Google (Stand 11/2026). Vielen Dank an alle, die sich die Zeit genommen haben.</p>
+      <p>4,8 von 5 Sternen aus 499 Bewertungen bei Google <!-- Quelle: Google Maps Place-ID ChIJBVtNQfwLnkcRxzScRozLedc, 26.12.2026 -->. Vielen Dank an alle, die sich die Zeit genommen haben.</p>
     </div>
-    <a class="rating-link" href="https://www.google.com/maps/search/?api=1&amp;query=Nguyen%27s%20Bistro%2C%20Erdinger%20Stra%C3%9Fe%208%2C%2085652%20Pliening&amp;query_place_id=ChIJBVtNQfwLnkcRxzScRozLedc" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">↗</span></a>
+    <a class="rating-link" href="https://www.google.com/maps/place/?q=place_id:ChIJBVtNQfwLnkcRxzScRozLedc" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
@@ -645,7 +677,7 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
           <li class="hours-row" data-day="0"><span class="hday">Sonntag <span class="badge">Heute</span></span><span class="htimes"><span><em>Abend</em><b>17:30 – 22:00</b></span></span></li>
         </ul>
         <p class="hours-note" data-hours-note>An gesetzlichen Feiertagen ist geschlossen, solange keine Sonderöffnung bestätigt ist.</p>
-        <p class="hours-note">Sonderöffnungszeiten und Betriebsferien sind im Entwurf als Daten hinterlegt und derzeit leer. Feiertage wie Karfreitag, Ostermontag, Christi Himmelfahrt, Pfingstmontag und Fronleichnam werden automatisch berücksichtigt.</p>
+        <p class="hours-note">Sonderöffnungszeiten an Feiertagen, an Heiligabend und Silvester sind nicht bestätigt. Fällt ein Feiertag auf einen Öffnungstag, bleibt das Bistro nach unserer Kenntnis geschlossen.</p>
       </div>
 
       <div class="panel" id="kontakt" aria-labelledby="kontakt-title">
@@ -653,41 +685,18 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
         <dl class="contact-list">
           <div><dt>Adresse</dt><dd>Erdinger Straße 8<br>85652 Pliening</dd></div>
           <div><dt>Telefon</dt><dd><a href="tel:+4989904981114">089 904981114</a></dd></div>
-          <div><dt>E-Mail</dt><dd><a href="mailto:NguyensBistro@gmail.com">NguyensBistro@gmail.com</a></dd></div>
+          <div><dt>E-Mail</dt><dd>wird ergänzt – bitte anrufen</dd></div>
           <div><dt>Website</dt><dd><a href="https://www.hotelkoeniger.de/nguyens/" target="_blank" rel="noopener">hotelkoeniger.de/nguyens</a></dd></div>
           <div><dt>Speisekarte</dt><dd><a href="https://www.hotelkoeniger.de/app/download/13305379931/Speisekarte_NguyensBistro_01-2026.pdf?t=1767877158" target="_blank" rel="noopener">Speisekarte als PDF (Stand 01/2026)</a></dd></div>
         </dl>
         <div class="contact-actions">
           <a class="btn btn-gold" href="tel:+4989904981114">Anrufen</a>
           <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Erdinger%20Stra%C3%9Fe%208%2C%2085652%20Pliening&amp;destination_place_id=ChIJBVtNQfwLnkcRxzScRozLedc" target="_blank" rel="noopener">Route in Google Maps <span aria-hidden="true">↗</span></a>
-          <a class="btn btn-line" href="mailto:NguyensBistro@gmail.com">E-Mail schreiben</a>
           <a class="btn btn-line" href="https://www.hotelkoeniger.de/nguyens/" target="_blank" rel="noopener">Website mit Speisekarte <span aria-hidden="true">↗</span></a>
         </div>
         <p class="hours-note">Abholung und Lieferung: Auf der Website des Bistros gibt es den Button „Speisekarte ansehen &amp; direkt online bestellen“ (Stand 26.12.2026). Ob Sie abholen oder liefern lassen können, fragen Sie bitte beim Bestellen oder telefonisch nach.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- Offene Punkte -->
-<section class="sec openpoints" id="offene-punkte" aria-labelledby="open-title">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="kicker">Transparenz</p>
-      <h2 id="open-title">Offene Punkte <em>vor Veröffentlichung.</em></h2>
-      <p class="sec-lead">Diese Demo enthält nur Angaben, die belegt sind. Was noch fehlt, ist hier gesammelt. Der Betrieb ergänzt es vor dem Livegang.</p>
-    </header>
-    <ol class="open-list">
-      <li><span aria-hidden="true">01</span><div><strong>Speisekarte auf dieser Seite</strong>Die Karte (Stand 01/2026) ist als PDF auf der Website verlinkt. Gerichte und Preise auf dieser Seite ergänzt der Betrieb.</div></li>
-      <li><span aria-hidden="true">02</span><div><strong>Allergene und Zusatzstoffe</strong>Kennzeichnung der Gerichte auf dieser Seite, abgestimmt auf die Karte.</div></li>
-      <li><span aria-hidden="true">03</span><div><strong>Vegetarisch und vegan</strong>Bestätigte Kennzeichnung der passenden Gerichte.</div></li>
-      <li><span aria-hidden="true">04</span><div><strong>Mittagsangebot</strong>Ob es ein festes Mittagsangebot gibt und wie es heißt.</div></li>
-      <li><span aria-hidden="true">05</span><div><strong>Abholung und Lieferung</strong>Die Website nennt „direkt online bestellen“. Ob Abholung oder Lieferung gilt und in welchem Gebiet, ist dort nicht beschrieben.</div></li>
-      <li><span aria-hidden="true">06</span><div><strong>Sonderzeiten</strong>Öffnung an Feiertagen, an Heiligabend und Silvester, Betriebsferien.</div></li>
-      <li><span aria-hidden="true">07</span><div><strong>Rechtliche Angaben</strong>Inhaber/Geschäftsführung, Registereintrag, USt-IdNr., Verantwortliche nach § 18 Abs. 2 MStV, Hoster.</div></li>
-      <li><span aria-hidden="true">08</span><div><strong>E-Mail-Adresse</strong>Derzeit NguyensBistro@gmail.com. Eine Adresse mit eigener Domain wäre für den Betrieb besser.</div></li>
-      <li><span aria-hidden="true">09</span><div><strong>Weitere eigene Fotos</strong>Ergänzend zu den Fotos mit Quellenangabe (Gastraum, Sushi, Phở) und den Platzhaltern.</div></li>
-    </ol>
   </div>
 </section>
 
@@ -708,7 +717,7 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
         <p>Inhaber / Geschäftsführung / Vertretungsberechtigte: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h4>Kontakt</h4>
         <p>Telefon: <a href="tel:+4989904981114" style="color:var(--gold-soft)">089 904981114</a><br>
-        E-Mail: <a href="mailto:NguyensBistro@gmail.com" style="color:var(--gold-soft);overflow-wrap:anywhere">NguyensBistro@gmail.com</a></p>
+        E-Mail: wird ergänzt</p>
         <h4>Registereintrag und Steuern</h4>
         <p>Registereintrag und Registernummer: <span class="open">falls vorhanden – vom Betrieb zu ergänzen</span></p>
         <p>Umsatzsteuer-Identifikationsnummer: <span class="open">falls vorhanden – vom Betrieb zu ergänzen</span></p>
@@ -719,26 +728,26 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
         <h4>Verbraucherstreitbeilegung</h4>
         <p>Bereitschaft zur Teilnahme an einem Streitbeilegungsverfahren: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h4>Haftung und Urheberrecht</h4>
-        <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Die verwendeten Bilder sind Platzhalter („Foto folgt“) oder Fotos des Betriebs bzw. seiner offiziellen Website (Quelle in der Bildunterschrift). Sie werden durch eigene Fotos ergänzt bzw. ersetzt. Für Inhalte externer Links ist der jeweilige Anbieter verantwortlich.</p>
+        <p>Die Fotos auf dieser Seite stammen von der offiziellen Website des Betriebs (Quelle in der Bildunterschrift) und werden durch eigene Aufnahmen ergänzt. Für Inhalte externer Links ist der jeweilige Anbieter verantwortlich. Angaben ohne Gewähr.</p>
       </article>
 
       <article class="legal-card" id="datenschutz" aria-labelledby="datenschutz-title">
         <h3 id="datenschutz-title">Datenschutzerklärung</h3>
         <p><em>Stand: vorbereiteter Entwurf – vor Veröffentlichung prüfen und ergänzen.</em></p>
         <h4>Verantwortlicher</h4>
-        <p>Nguyen's Bistro, Erdinger Straße 8, 85652 Pliening. E-Mail: NguyensBistro@gmail.com. Weitere Pflichtangaben: <span class="open">vom Betrieb zu ergänzen</span></p>
+        <p>Nguyen's Bistro, Erdinger Straße 8, 85652 Pliening. E-Mail: wird ergänzt. Weitere Pflichtangaben: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h4>Hosting und Server-Logfiles</h4>
         <p>Die Seite wird bei einem Webhoster betrieben. Beim Aufruf fallen technisch notwendige Daten an, zum Beispiel IP-Adresse, Zeitpunkt, abgerufene Datei und Browserkennung. Hoster und Auftragsverarbeitungsvertrag: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h4>Externe Dienste auf dieser Seite</h4>
         <ul>
           <li><strong>Google Fonts:</strong> Die Schriften werden beim Aufruf von Google geladen. Dabei wird die IP-Adresse an Google übertragen. Vor Veröffentlichung lokal einbinden oder eine Einwilligung einholen.</li>
-          <li><strong>Externe Bildquellen:</strong> Die Fotos werden von image.jimcdn.com (Jimdo, Website des Hotel Köninger) geladen. Dabei wird Ihre IP-Adresse an den Anbieter übertragen. <span class="open">vom Betrieb zu ergänzen</span></li>
+          <li><strong>Fotos:</strong> Die Fotos sind als lokale Dateien eingebunden (Quelle: offizielle Website des Betriebs, Hotel Köninger). Beim Aufruf der Seite werden dafür keine Daten an Drittanbieter übertragen.</li>
           <li><strong>Google Maps:</strong> Wir binden keine Karte ein. Der Link zu Google Maps öffnet die Seite erst nach Ihrem Klick.</li>
         </ul>
         <h4>Cookies, Tracking, Analyse</h4>
         <p>Diese Seite setzt keine Cookies, kein Tracking und keine Analyse-Werkzeuge ein.</p>
         <h4>Kontaktaufnahme</h4>
-        <p>Sie erreichen uns per Telefon und E-Mail. Ein Formular gibt es auf dieser Seite nicht. E-Mails werden beim Betrieb gespeichert, bis das Anliegen erledigt ist. Speicherdauer und Löschfrist: <span class="open">vom Betrieb zu ergänzen</span></p>
+        <p>Sie erreichen uns telefonisch. Ein Formular gibt es auf dieser Seite nicht. Eine E-Mail-Adresse wird ergänzt. Speicherdauer und Löschfrist: <span class="open">vom Betrieb zu ergänzen</span></p>
         <h4>Ihre Rechte</h4>
         <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Aufsichtsbehörde beschweren. Zuständige Aufsichtsbehörde: <span class="open">vom Betrieb zu ergänzen</span></p>
       </article>
@@ -766,11 +775,10 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
         <h2>Informationen</h2>
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a href="#offene-punkte">Offene Punkte</a>
         <a href="index.html">Demo-Übersicht</a>
       </nav>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) oder Fotos laut Bildunterschrift mit Quelle. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Fotos: laut Bildunterschrift mit Quelle (offizielle Website des Betriebs). Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -1016,5 +1024,15 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
   });
 })();
 </script>
+<!-- INTERN (nicht anzeigen), offene Punkte für den Betrieb:
+  - Allergene/Zusatzstoffe auf der Seite: Kennzeichnung nur in der PDF-Karte.
+  - Mittagsangebot: nicht belegt.
+  - Abholung/Lieferung: Website nennt „direkt online bestellen“; Umfang nicht beschrieben.
+  - Sonderzeiten (Feiertage, Heiligabend, Silvester), Betriebsferien.
+  - Rechtliche Angaben: Inhaber, Register, USt-IdNr., § 18 Abs. 2 MStV, Hoster.
+  - E-Mail-Adresse: bisher NguyensBistro@gmail.com (am 26.12.2026 entfernt) -> Kontakt nur Telefon.
+  - Weitere eigene Fotos.
+  - Speisekarte auf der Seite = Auszug (PDF Stand 01/2026); vollständige Karte als PDF verlinkt.
+-->
 </body>
 </html>

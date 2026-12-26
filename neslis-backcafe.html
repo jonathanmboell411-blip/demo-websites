@@ -12,16 +12,20 @@
 <meta property="og:title" content="Nesli's Backcafé Grasbrunn – Bäckerei, Café &amp; Post">
 <meta property="og:description" content="Brot, Gebäck, Kuchen, Frühstück und Kaffee in Grasbrunn. Mo–Fr ab 6 Uhr. Postfiliale im Haus.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/neslis-backcafe.html">
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/maps/neslis-backcafe-1.jpg">
+<meta property="og:image:alt" content="Gefüllte Kuchenvitrine mit Torten und Gebäck">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e8782a'/%3E%3Ctext x='32' y='46' font-family='Arial,Helvetica,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%2335210f'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+<!-- Quelle Bewertung: Google Maps Place-ID ChIJk8pdmPzjnUcRD9Vk232v28I, live geprüft 26.12.2026: 4,8 / 213 Bewertungen -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Bakery",
   "name": "Nesli's Backcafé",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/neslis-backcafe.html",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/maps/neslis-backcafe-1.jpg",
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Nesli%27s%20Backcaf%C3%A9%2C%20Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I",
   "telephone": "+49 89 54029207",
   "address": {
@@ -36,7 +40,7 @@
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "13:00"},
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "14:00"}
   ],
-  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "211", "bestRating": "5"}
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "213", "bestRating": "5"}
 }
 </script>
 <style>
@@ -118,6 +122,7 @@ ul,ol{list-style:none}
 .btn-dark{background:var(--ink);color:var(--paper-2)}
 .btn-dark:hover{background:#4a2f18}
 .rating{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:.94rem}
+.rating .stars-svg{color:var(--crust);flex:none;vertical-align:middle}
 .rating .stars{color:var(--crust);letter-spacing:1px;font-size:1rem}
 .rating strong{font-family:var(--display);font-size:1.2rem;font-weight:800}
 .rating a{font-weight:600;color:var(--crust);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
@@ -178,6 +183,11 @@ h3{font-family:var(--display);font-weight:800;letter-spacing:-.015em}
 .post-card .big{font-family:var(--display);font-weight:800;font-size:clamp(2rem,3.6vw,2.8rem);line-height:1;margin-top:14px;color:var(--crust)}
 .post-card p{margin-top:12px;color:var(--muted);font-size:.94rem}
 .post-card .btn{margin-top:18px}
+.post-hours{margin-top:14px;border-top:1px solid rgba(59,36,21,.25)}
+.post-hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(59,36,21,.16);font-size:.95rem;color:var(--ink)}
+.post-hours li span:first-child{font-weight:700}
+.post-hours li.closed span:last-child{color:var(--muted)}
+.post-card .post-src{margin-top:12px;font-size:.84rem;color:var(--muted);line-height:1.55}
 
 /* Bewertung */
 .rating-band{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(24px,3.4vw,40px);background:var(--butter);border:2px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink)}
@@ -350,16 +360,16 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       </div>
 
       <div class="rating">
-        <span class="stars" aria-hidden="true">★★★★★</span>
+        <svg class="stars-svg" width="110" height="22" viewBox="0 0 120 24" aria-hidden="true"><g fill="currentColor"><path transform="translate(0 0)" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/><path transform="translate(24 0)" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/><path transform="translate(48 0)" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/><path transform="translate(72 0)" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/><path transform="translate(96 0)" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></g></svg>
         <strong>4,8</strong>
-        <span class="count">von 5 · 211 Bewertungen bei Google</span>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Nesli%27s%20Backcaf%C3%A9%2C%20Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+        <span class="count">von 5 · 213 Bewertungen bei Google</span><!-- Quelle: Google Maps Place-ID ChIJk8pdmPzjnUcRD9Vk232v28I, 26.12.2026 -->
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Nesli%27s%20Backcaf%C3%A9%2C%20Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Bei Google ansehen</a>
       </div>
     </div>
 
     <figure class="hero-fig">
-      <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%201380%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221380%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22456%22%20y%3D%22456%22%20width%3D%22288%22%20height%3D%22207%22%20rx%3D%2218%22%2F%3E%3Ccircle%20cx%3D%22537%22%20cy%3D%22524%22%20r%3D%2225%22%2F%3E%3Cpath%20d%3D%22M483%20632%20l72%20-63%20l54%2050%20l45%20-36%20l72%2058%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22802%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2290%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22866%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2245%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="1380" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" fetchpriority="high" decoding="async">
-      <figcaption>Foto folgt · Platzhalter</figcaption>
+      <img src="assets/maps/neslis-backcafe-1.jpg" width="1200" height="900" alt="Gefüllte Kuchenvitrine mit Torten und Gebäck" fetchpriority="high" decoding="async">
+      <figcaption>Kuchenvitrine · Foto: Google Maps · Vorschau-Foto</figcaption>
     </figure>
   </div>
 </section>
@@ -370,7 +380,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
     <div class="sec-head">
       <span class="eyebrow">Aus der Backstube</span>
       <h2 id="backstube-title">Was es bei uns gibt.</h2>
-      <p>Die Auswahl an der Theke wechselt. Eine vollständige Preisliste liegt für diese Demo noch nicht vor – Preise daher auf Anfrage.</p>
+      <p>Die Auswahl an der Theke wechselt. Eine Preisliste ist online nicht abrufbar – Preise daher auf Anfrage.</p>
     </div>
 
     <div class="board-wrap">
@@ -408,7 +418,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
           <li>Öffnungszeiten: Mo–Fr 06:00–18:00, Sa 07:00–13:00, So 07:00–14:00 Uhr.</li>
           <li>Die Öffnungszeiten der Postfiliale können abweichen – siehe Abschnitt <a href="#post">Post</a>.</li>
         </ul>
-        <p><span class="open-tag">vom Betrieb zu ergänzen</span> Vollständige Preisliste, Tagesangebot, Vorbestellung sowie Sitzplätze und Terrasse.</p>
+        <p>Ob es Sitzplätze oder eine Terrasse gibt und ob Sie vorbestellen können, erfahren Sie telefonisch oder vor Ort.</p>
       </aside>
     </div>
   </div>
@@ -420,20 +430,20 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
     <div class="sec-head">
       <span class="eyebrow">Bilder</span>
       <h2 id="galerie-title">Ein Blick in die Backstube.</h2>
-      <p>Foto folgt – diese Platzhalter werden durch eigene Aufnahmen aus dem Geschäft ersetzt.</p>
+      <p>Vorschau-Fotos von Google Maps – jedes Bild wird durch eine eigene Aufnahme aus dem Geschäft ersetzt.</p>
     </div>
     <div class="gallery">
       <figure>
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20960%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%22960%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22485%22%20y%3D%22293%22%20width%3D%22230%22%20height%3D%22166%22%20rx%3D%2214%22%2F%3E%3Ccircle%20cx%3D%22550%22%20cy%3D%22347%22%20r%3D%2220%22%2F%3E%3Cpath%20d%3D%22M506%20433%20l58%20-50%20l43%2040%20l36%20-29%20l58%2047%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22570%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2272%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22620%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2236%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="960" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <img src="assets/maps/neslis-backcafe-2.jpg" width="1200" height="900" alt="Eistheke mit verschiedenen Eissorten" loading="lazy" decoding="async">
+        <figcaption>Eisvitrine · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
       <figure>
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20900%20720%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22900%22%20height%3D%22720%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22364%22%20y%3D%22220%22%20width%3D%22173%22%20height%3D%22124%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22412%22%20cy%3D%22260%22%20r%3D%2215%22%2F%3E%3Cpath%20d%3D%22M380%20325%20l43%20-38%20l32%2030%20l27%20-22%20l43%2035%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2227%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="900" height="720" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <img src="assets/maps/neslis-backcafe-3.jpg" width="675" height="1200" alt="Blech mit Gebäck in der Auslage" loading="lazy" decoding="async">
+        <figcaption>Gebäckauslage · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
       <figure>
-        <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20900%20720%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22900%22%20height%3D%22720%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22364%22%20y%3D%22220%22%20width%3D%22173%22%20height%3D%22124%22%20rx%3D%2211%22%2F%3E%3Ccircle%20cx%3D%22412%22%20cy%3D%22260%22%20r%3D%2215%22%2F%3E%3Cpath%20d%3D%22M380%20325%20l43%20-38%20l32%2030%20l27%20-22%20l43%2035%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22465%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2227%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="900" height="720" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs" loading="lazy" decoding="async">
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <img src="assets/maps/neslis-backcafe-4.jpg" width="900" height="1200" alt="Eiskaffee mit Sahne im Glas" loading="lazy" decoding="async">
+        <figcaption>Eiskaffee · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
     </div>
   </div>
@@ -455,9 +465,19 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
     <div class="post-card" aria-labelledby="postzeiten-title">
       <span class="k">Postfiliale</span>
       <h3 id="postzeiten-title">Öffnungszeiten der Post</h3>
-      <p class="big">auf Anfrage</p>
-      <p><span class="open-tag">vom Betrieb zu ergänzen</span> Die genauen Post-Öffnungszeiten liegen für diese Demo noch nicht vor. Sie können von den Café-Zeiten abweichen.</p>
-      <a class="btn btn-dark" href="tel:+498954029207">Post-Zeiten telefonisch erfragen</a>
+      <p class="post-src" style="margin-top:10px">Postfiliale 481 im Nesli's Backcafé, Gartenstraße 22. Die Post-Zeiten sind nicht die Café-Zeiten (Café: siehe <a href="#besuch">Öffnungszeiten &amp; Anfahrt</a>).</p>
+      <!-- Quelle Postzeiten: Google Maps, Eintrag „Deutsche Post Filiale 481“, Place-ID ChIJZSp7tA_jnUcR-Hmi1E62IRE, Adresse Neslis Backcafe, Gartenstraße 22, live geprüft 26.12.2026 -->
+      <ul class="post-hours">
+        <li><span>Montag</span><span>08:00 – 12:00, 15:00 – 18:00</span></li>
+        <li><span>Dienstag</span><span>08:00 – 12:00</span></li>
+        <li><span>Mittwoch</span><span>08:00 – 12:00, 15:00 – 18:00</span></li>
+        <li><span>Donnerstag</span><span>08:00 – 12:00, 15:00 – 18:00</span></li>
+        <li><span>Freitag</span><span>08:00 – 12:00, 15:00 – 18:00</span></li>
+        <li><span>Samstag</span><span>09:00 – 13:00</span></li>
+        <li class="closed"><span>Sonntag</span><span>geschlossen</span></li>
+      </ul>
+      <p class="post-src">Zeiten laut Google Maps, Stand 26.12.2026 – Änderungen möglich. An Feiertagen können die Post-Zeiten abweichen.</p>
+      <a class="btn btn-dark" href="tel:+498954029207">Frage zu den Post-Zeiten: 089 54029207</a>
     </div>
   </div>
 </section>
@@ -469,9 +489,9 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       <span class="num" aria-hidden="true">4,8</span>
       <div>
         <h2 id="bewertung-title">4,8 von 5 Sternen bei Google.</h2>
-        <p>211 Bewertungen. Vielen Dank an alle, die sich die Zeit genommen haben.</p>
+        <p>213 Bewertungen (Stand 26.12.2026). Vielen Dank an alle, die sich die Zeit genommen haben.</p><!-- Quelle: Google Maps Place-ID ChIJk8pdmPzjnUcRD9Vk232v28I, 26.12.2026 -->
       </div>
-      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Nesli%27s%20Backcaf%C3%A9%2C%20Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Nesli%27s%20Backcaf%C3%A9%2C%20Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Bei Google ansehen</a>
     </div>
   </div>
 </section>
@@ -512,14 +532,13 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
           </div>
           <div class="kitem">
             <small>E-Mail</small>
-            <a href="mailto:fakhrya.taha@gmx.de">fakhrya.taha@gmx.de</a>
+            <span>wird ergänzt – bitte anrufen</span>
           </div>
         </div>
         <div class="visit-cta">
           <a class="btn btn-orange" href="https://www.google.com/maps/dir/?api=1&amp;destination=Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;destination_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Route in Google Maps</a>
-          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Gartenstra%C3%9Fe%2022%2C%2085630%20Grasbrunn&amp;query_place_id=ChIJk8pdmPzjnUcRD9Vk232v28I" target="_blank" rel="noopener">Bei Google ansehen</a>
         </div>
-        <p class="note"><span class="open-tag">vom Betrieb zu ergänzen</span> Die E-Mail-Adresse läuft über einen privaten Anbieter (GMX). Für die Website empfiehlt sich eine eigene Adresse der Bäckerei.</p>
       </div>
     </div>
   </div>
@@ -539,7 +558,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       </details>
       <details>
         <summary>Hat die Postfiliale dieselben Öffnungszeiten wie das Café?</summary>
-        <p>Das ist nicht bestätigt und kann abweichen. Die Post-Öffnungszeiten sind in dieser Demo als offener Punkt markiert. Bitte fragen Sie vor Ort oder telefonisch nach.</p>
+        <p>Nein, die Postfiliale 481 hat eigene Zeiten: Montag, Mittwoch bis Freitag 8–12 und 15–18 Uhr, Dienstag 8–12 Uhr, Samstag 9–13 Uhr, Sonntag geschlossen (laut Google Maps, Stand 26.12.2026). Das Café ist länger geöffnet.</p>
       </details>
       <details>
         <summary>Kann ich Brot, Kuchen oder ein Frühstück vorbestellen?</summary>
@@ -547,26 +566,8 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       </details>
       <details>
         <summary>Gibt es eine Preisliste?</summary>
-        <p>Für diese Demo liegt keine vollständige Preisliste vor. Deshalb steht bei den Angeboten „auf Anfrage“. Die aktuelle Preisliste ist vor Ort erhältlich.</p>
+        <p>Eine Preisliste ist online nicht abrufbar. Deshalb steht bei den Angeboten „auf Anfrage“. Die aktuelle Preisliste ist vor Ort erhältlich.</p>
       </details>
-    </div>
-  </div>
-</section>
-
-<!-- Offene Punkte -->
-<section class="sec sec-alt" aria-labelledby="offen-title">
-  <div class="wrap">
-    <div class="openpoints">
-      <h3 id="offen-title">Offene Punkte <span class="open-tag">vom Betrieb zu ergänzen</span></h3>
-      <ul>
-        <li>Vollständige Preisliste und Tagesangebot</li>
-        <li>Öffnungszeiten der Postfiliale</li>
-        <li>Vorbestellung von Gebäck, Kuchen oder Frühstück</li>
-        <li>Sitzplätze und Terrasse</li>
-        <li>Sonderöffnungszeiten an Feiertagen und Betriebsferien</li>
-        <li>Eigene Fotos statt der Platzhalter</li>
-        <li>Eigene E-Mail-Adresse statt des privaten GMX-Postfachs</li>
-      </ul>
     </div>
   </div>
 </section>
@@ -585,7 +586,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       <p>Nesli's Backcafé<br>Gartenstraße 22<br>85630 Grasbrunn</p>
       <p>Inhaber / Vertretungsberechtigte: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
       <h3>Kontakt</h3>
-      <p>Telefon: <a href="tel:+498954029207">089 54029207</a><br>E-Mail: <a href="mailto:fakhrya.taha@gmx.de">fakhrya.taha@gmx.de</a></p>
+      <p>Telefon: <a href="tel:+498954029207">089 54029207</a><br>E-Mail: wird ergänzt (bitte telefonisch kontaktieren)</p>
       <h3>Registereintrag</h3>
       <p>Register und Registernummer: <span class="open-tag">falls vorhanden – vom Betrieb zu ergänzen</span></p>
       <h3>Umsatzsteuer</h3>
@@ -597,24 +598,25 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
       <h3>Verbraucherstreitbeilegung</h3>
       <p>Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
       <h3>Haftung und Urheberrecht</h3>
-      <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Die verwendeten Bilder sind Platzhalter („Foto folgt“) und keine Aufnahmen des Betriebs; sie werden durch eigene Fotos ersetzt. Für Inhalte, die der Betrieb ergänzt, gelten die gesetzlichen Haftungsregeln. Texte und Gestaltung dürfen ohne Zustimmung nicht übernommen werden.</p>
+      <p>Diese Seite ist ein unverbindlicher Demo-Entwurf. Die Demo zeigt derzeit Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift). Sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt; eine Nutzungslizenz für diese Fotos wird nicht behauptet. Für Inhalte, die der Betrieb ergänzt, gelten die gesetzlichen Haftungsregeln. Texte und Gestaltung dürfen ohne Zustimmung nicht übernommen werden.</p>
     </div>
 
     <div class="legal-block" id="datenschutz" aria-labelledby="datenschutz-title">
       <h2 id="datenschutz-title">Datenschutz</h2>
       <p>Vorbereiteter Entwurf. Die Datenschutzerklärung muss vor der Veröffentlichung geprüft und durch die markierten Angaben ergänzt werden.</p>
       <h3>Verantwortlicher</h3>
-      <p>Nesli's Backcafé, Gartenstraße 22, 85630 Grasbrunn. E-Mail: <a href="mailto:fakhrya.taha@gmx.de">fakhrya.taha@gmx.de</a>, Telefon: <a href="tel:+498954029207">089 54029207</a>. Weitere Angaben: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
+      <p>Nesli's Backcafé, Gartenstraße 22, 85630 Grasbrunn. Telefon: <a href="tel:+498954029207">089 54029207</a>, E-Mail: wird ergänzt. Weitere Angaben: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
       <h3>Hosting und Server-Logs</h3>
       <p>Beim Aufruf dieser Seite werden technisch notwendige Daten durch den Hoster verarbeitet (z. B. IP-Adresse, Zeitpunkt, aufgerufene Datei). Hoster und Auftragsverarbeitungsvertrag: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
       <h3>Externe Dienste auf dieser Seite</h3>
       <ul>
         <li>Schriften werden von Google Fonts geladen. Dabei wird Ihre IP-Adresse an Google übertragen. Vor der Veröffentlichung sollten die Schriften lokal eingebunden oder eine Einwilligung eingeholt werden.</li>
         <li>Google Maps wird nur als Link geöffnet. Es ist keine Karte eingebettet; Daten werden erst beim Klick an Google übertragen.</li>
+        <li><strong>Fotos:</strong> Die Vorschaufotos auf dieser Seite stammen aus dem Google-Maps-Eintrag des Betriebs und sind als lokale Dateien eingebunden. Beim Aufruf der Seite werden dafür keine Daten an Google übertragen. Die Fotos werden vor der Veröffentlichung durch eigene Fotos des Betriebs ersetzt.</li>
         <li>Diese Seite verwendet keine Cookies, kein Tracking und keine Analyse-Werkzeuge.</li>
       </ul>
       <h3>Kontaktaufnahme</h3>
-      <p>Wenn Sie anrufen oder eine E-Mail schreiben, werden Ihre Angaben zur Bearbeitung der Anfrage verarbeitet. Es gibt auf dieser Seite kein Eingabeformular mit Server-Speicherung. Speicherdauer und Löschfristen: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
+      <p>Wenn Sie anrufen, werden Ihre Angaben zur Bearbeitung der Anfrage verarbeitet. Es gibt auf dieser Seite kein Eingabeformular mit Server-Speicherung; eine E-Mail-Adresse des Betriebs wird ergänzt. Speicherdauer und Löschfristen: <span class="open-tag">vom Betrieb zu ergänzen</span></p>
       <h3>Ihre Rechte</h3>
       <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Sie können sich bei einer Aufsichtsbehörde beschweren: <span class="open-tag">zuständige Behörde – vom Betrieb zu ergänzen</span></p>
     </div>
@@ -631,7 +633,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
         <div class="foot-contact" style="margin-top:10px">
           <span>Gartenstraße 22 · 85630 Grasbrunn</span>
           <a href="tel:+498954029207">089 54029207</a>
-          <a href="mailto:fakhrya.taha@gmx.de">fakhrya.taha@gmx.de</a>
+          <span>E-Mail: wird ergänzt</span>
         </div>
       </div>
       <nav class="foot-nav" aria-label="Fußzeile">
@@ -641,7 +643,7 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
         <a href="index.html">Demo-Übersicht</a>
       </nav>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr. Nicht bestätigte Angaben sind als „vom Betrieb zu ergänzen“ markiert.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr. Nicht bestätigte Angaben sind als „vom Betrieb zu ergänzen“ markiert.</p>
   </div>
 </footer>
 
@@ -860,5 +862,14 @@ footer{background:var(--ink);color:rgba(255,250,240,.82);padding:clamp(36px,5vw,
   }
 })();
 </script>
+<!-- INTERN (nicht anzeigen), offene Punkte Runde 4:
+  - Vollständige Preisliste und Tagesangebot: online nicht abrufbar -> „auf Anfrage“
+  - Vorbestellung von Gebäck, Kuchen oder Frühstück: nicht belegt
+  - Sitzplätze und Terrasse: nicht belegt
+  - Sonderöffnungszeiten an Feiertagen und Betriebsferien: nicht bestätigt
+  - Eigene Fotos statt der Vorschau-Fotos aus Google Maps
+  - Eigene E-Mail-Adresse statt des privaten GMX-Postfachs (von der Seite entfernt)
+  - Postfiliale 481: Zeiten laut Google Maps (26.12.2026), Quelle im Code; örtliche Aushänge können abweichen
+-->
 </body>
 </html>

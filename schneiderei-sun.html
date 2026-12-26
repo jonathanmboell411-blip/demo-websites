@@ -12,6 +12,8 @@
 <meta property="og:title" content="Schneiderei Sun in Haar – Änderungen, Reparaturen &amp; Brautkleider">
 <meta property="og:description" content="Änderungen, Brautkleider, Anzüge und Reparaturen in Haar. Münchener Straße 26, Telefon 089 20318776.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/schneiderei-sun.html">
+<meta property="og:image" content="https://jonathanmboell411-blip.github.io/demo-websites/assets/maps/schneiderei-sun-1.jpg">
+<meta property="og:image:alt" content="Arbeitsraum mit Zuschneidetisch und Nähmaschinen">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23efe6d5'/%3E%3Cpath d='M10 52h44' stroke='%23a63d24' stroke-width='3' stroke-dasharray='6 5'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='36' font-style='italic' text-anchor='middle' fill='%2318150f'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,9 +26,9 @@
   "name": "Schneiderei Sun",
   "description": "Änderungsschneiderei in Haar: Änderungen, Brautkleider, Anzüge und Reparaturen.",
   "url": "https://jonathanmboell411-blip.github.io/demo-websites/schneiderei-sun.html",
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Schneiderei%20Sun%2C%20M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar&query_place_id=ChIJ8ZJxzPHhnUcR0iQm5yaWZgE",
+  "image": "https://jonathanmboell411-blip.github.io/demo-websites/assets/maps/schneiderei-sun-1.jpg",
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJ8ZJxzPHhnUcR0iQm5yaWZgE",
   "telephone": "+49 89 20318776",
-  "email": "schneidereisun@gmail.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Münchener Straße 26",
@@ -41,7 +43,7 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5.0",
-    "reviewCount": "29",
+    "reviewCount": "31",
     "bestRating": "5"
   }
 }
@@ -163,6 +165,7 @@ ul,ol{list-style:none}
 .hero-hours{margin-top:8px;font-size:.86rem;color:var(--muted)}
 .rating-line{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-top:16px;font-size:.9rem}
 .stars{color:var(--thread);font-size:1.05rem;letter-spacing:.08em;line-height:1}
+.stars .star-glyphs::before{content:"★★★★★"}
 .rating-line strong{font-family:var(--serif);font-size:1.5rem;font-weight:600;line-height:1}
 .rating-line .cnt{color:var(--muted)}
 
@@ -250,7 +253,11 @@ h2.h2 em{font-style:italic;font-weight:500;color:var(--thread)}
 
 /* Beratung / Formular */
 .consult-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,4vw,58px);align-items:start;margin-top:clamp(26px,3.4vw,42px)}
-.form{background:var(--paper-2);border:1px solid var(--ink);padding:clamp(20px,3vw,34px);box-shadow:8px 8px 0 rgba(24,21,15,.1)}
+.form,.phone-card{background:var(--paper-2);border:1px solid var(--ink);padding:clamp(20px,3vw,34px);box-shadow:8px 8px 0 rgba(24,21,15,.1)}
+.phone-card p{margin-bottom:14px;max-width:46ch}
+.phone-card .kicker{margin-bottom:8px}
+.phone-card .btn-call{width:100%;justify-content:center;white-space:normal}
+.phone-card .form-note{margin-bottom:0}
 .field{margin-bottom:18px}
 .field label{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px}
 .req{color:var(--thread);font-weight:600}
@@ -425,7 +432,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
   .slip li{grid-template-columns:20px minmax(0,1fr) auto;gap:4px 8px}
   .slip .svc{font-size:1.18rem}
   .slip .price{font-size:.66rem}
-  .hours-card,.form{padding:18px 14px}
+  .hours-card,.form,.phone-card{padding:18px 14px}
   .hours-row .day{gap:6px}
   .hours-row .badge{font-size:.54rem;padding:2px 5px}
 }
@@ -511,9 +518,10 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
       </p>
       <p class="hero-hours">Münchener Straße 26 · 85540 Haar · Freitag und Sonntag geschlossen</p>
       <p class="rating-line">
-        <span class="stars" role="img" aria-label="5,0 von 5 Sternen bei Google"><span aria-hidden="true">★★★★★</span></span>
+        <span class="stars" role="img" aria-label="5,0 von 5 Sternen bei Google"><span class="star-glyphs" aria-hidden="true"></span></span>
         <strong>5,0</strong>
-        <span class="cnt">29 Bewertungen bei Google</span>
+        <!-- Quelle: Google Maps Place-ID ChIJ8ZJxzPHhnUcR0iQm5yaWZgE, 26.12.2026 -->
+        <span class="cnt">31 Bewertungen bei Google</span>
       </p>
     </div>
     <aside class="slip" aria-label="Leistungsübersicht">
@@ -539,7 +547,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
     <header class="sec-head">
       <p class="kicker">Leistungen</p>
       <h2 class="h2" id="leistungen-title">Was wir an Ihrem Stück <em>ändern.</em></h2>
-      <p class="lead">Diese vier Bereiche stehen für die Schneiderei Sun fest. Eine Preisliste liegt uns nicht vor. Deshalb steht überall „auf Anfrage“ – Sie bekommen den Preis ehrlich genannt, bevor gearbeitet wird.</p>
+      <p class="lead">Diese vier Bereiche stehen für die Schneiderei Sun fest. Eine Preisliste liegt uns nicht vor. Deshalb steht überall „auf Anfrage“ – Sie bekommen den Preis genannt, bevor gearbeitet wird.</p>
     </header>
     <ol class="slip-list">
       <li>
@@ -575,7 +583,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
         <p class="price">Preis<strong>auf Anfrage</strong></p>
       </li>
     </ol>
-    <p class="hint"><strong>Maßarbeiten oder ein besonderer Wunsch?</strong> Ob und wie Ihr Wunsch möglich ist, klären wir am Stück. Bitte fragen Sie kurz telefonisch oder im Atelier an – auf der bisherigen Seite sind Maßarbeiten nicht ausdrücklich genannt.</p>
+    <p class="hint"><strong>Maßarbeiten oder ein besonderer Wunsch?</strong> Ob und wie Ihr Wunsch möglich ist, klären wir am Stück. Fragen Sie kurz telefonisch oder im Atelier an.</p>
   </div>
 </section>
 
@@ -619,29 +627,29 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
     <header class="sec-head">
       <p class="kicker">Werkstatt</p>
       <h2 class="h2" id="werkstatt-title">Einblicke in die <em>Arbeit.</em></h2>
-      <p class="lead">Schneiderei ist Handarbeit: messen, abstecken, nähen, prüfen. Die Bilder hier sind Platzhalter und zeigen noch keine Aufträge von Kundinnen und Kunden der Schneiderei Sun.</p>
+      <p class="lead">Schneiderei ist Handarbeit: messen, abstecken, nähen, prüfen. Die Fotos stammen aus dem Google-Maps-Eintrag und zeigen Laden und Werkstatt der Schneiderei Sun.</p>
     </header>
     <div class="mosaic">
       <figure class="m-wide">
         <div class="frame">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%201320%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221320%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22456%22%20y%3D%22426%22%20width%3D%22288%22%20height%3D%22207%22%20rx%3D%2218%22%2F%3E%3Ccircle%20cx%3D%22537%22%20cy%3D%22494%22%20r%3D%2225%22%2F%3E%3Cpath%20d%3D%22M483%20602%20l72%20-63%20l54%2050%20l45%20-36%20l72%2058%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22772%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2290%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22836%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2245%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="1200" height="1320" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
+          <img src="assets/maps/schneiderei-sun-1.jpg" width="900" height="1200" alt="Arbeitsraum mit Zuschneidetisch und Nähmaschinen" loading="lazy" decoding="async">
         </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <figcaption>Werkstatt · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
       <figure>
         <div class="frame">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20580%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22580%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22331%22%20y%3D%22178%22%20width%3D%22138%22%20height%3D%2299%22%20rx%3D%229%22%2F%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22210%22%20r%3D%2212%22%2F%3E%3Cpath%20d%3D%22M344%20262%20l34%20-30%20l26%2024%20l22%20-17%20l34%2028%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22344%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2243%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22374%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2221%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="580" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
+          <img src="assets/maps/schneiderei-sun-2.jpg" width="1200" height="795" alt="Schaufenster und Eingang der Schneiderei Sun mit Schild" loading="lazy" decoding="async">
         </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <figcaption>Schaufenster mit Schild · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
       <figure>
         <div class="frame">
-          <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20580%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9e5dc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9c3b5%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22800%22%20height%3D%22580%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%236b665b%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%22331%22%20y%3D%22178%22%20width%3D%22138%22%20height%3D%2299%22%20rx%3D%229%22%2F%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22210%22%20r%3D%2212%22%2F%3E%3Cpath%20d%3D%22M344%20262%20l34%20-30%20l26%2024%20l22%20-17%20l34%2028%22%2F%3E%3C%2Fg%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22344%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2243%22%20font-weight%3D%22600%22%20fill%3D%22%234a463d%22%3EFoto%20folgt%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%22374%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2CArial%2Csans-serif%22%20font-size%3D%2221%22%20letter-spacing%3D%221%22%20fill%3D%22%235d584d%22%3EPlatzhalter%20%E2%80%93%20noch%20kein%20Foto%20des%20Betriebs%3C%2Ftext%3E%3C%2Fsvg%3E" width="800" height="580" loading="lazy" decoding="async" alt="Platzhalter: Foto folgt – noch kein Foto des Betriebs">
+          <img src="assets/maps/schneiderei-sun-3.jpg" width="1200" height="900" alt="Schaufenster der Schneiderei Sun von außen" decoding="async">
         </div>
-        <figcaption>Foto folgt · Platzhalter</figcaption>
+        <figcaption>Schaufenster von außen · Foto: Google Maps · Vorschau-Foto</figcaption>
       </figure>
     </div>
-    <p class="img-note">Foto folgt – diese Platzhalter werden durch eigene Fotos des Betriebs ersetzt.</p>
+    <p class="img-note">Vorschau-Fotos von Google Maps – jedes Bild wird durch ein eigenes Foto des Betriebs ersetzt.</p>
     <aside class="beforeafter" aria-labelledby="ba-title">
       <h3 id="ba-title">Vorher &amp; Nachher</h3>
       <p>Echte Vorher-Nachher-Aufnahmen zeigen wir erst, wenn der Betrieb sie freigibt und die Kundschaft der Veröffentlichung zustimmt. Bis dahin steht hier bewusst kein gestelltes Vergleichspaar, das wie eine echte Kundenarbeit wirken könnte.</p>
@@ -654,10 +662,10 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
   <div class="wrap rating-in">
     <p class="rating-big" id="rating-title">5,0</p>
     <div class="rating-copy">
-      <span class="stars" role="img" aria-label="5,0 von 5 Sternen bei Google"><span aria-hidden="true">★★★★★</span></span>
-      <p><strong>29 Bewertungen bei Google.</strong> Diese Bewertung stammt von Google Maps und wird hier unverändert wiedergegeben.</p>
+      <span class="stars" role="img" aria-label="5,0 von 5 Sternen bei Google"><span class="star-glyphs" aria-hidden="true"></span></span>
+      <p><strong>31 Bewertungen bei Google.</strong><!-- Quelle: Google Maps Place-ID ChIJ8ZJxzPHhnUcR0iQm5yaWZgE, 26.12.2026 --> Diese Bewertung stammt von Google Maps und wird hier unverändert wiedergegeben.</p>
     </div>
-    <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Schneiderei%20Sun%2C%20M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar&amp;query_place_id=ChIJ8ZJxzPHhnUcR0iQm5yaWZgE" target="_blank" rel="noopener">Auf Google Maps suchen <span aria-hidden="true">→</span></a>
+    <a class="link-arrow" href="https://www.google.com/maps/place/?q=place_id:ChIJ8ZJxzPHhnUcR0iQm5yaWZgE" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -670,51 +678,23 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
       <p class="lead">Beschreiben Sie kurz, um welches Kleidungsstück es geht und was Sie sich wünschen. Wir melden uns mit einer Einschätzung. Am schnellsten geht es telefonisch.</p>
     </header>
     <div class="consult-grid">
-      <form class="form" id="anfrageForm" novalidate aria-label="Beratungsanfrage per E-Mail">
-        <div class="field">
-          <label for="f-name">Name <span class="req" aria-hidden="true">*</span></label>
-          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
-          <p class="err" id="f-name-err" role="alert" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-contact">E-Mail oder Telefon <span class="req" aria-hidden="true">*</span></label>
-          <input id="f-contact" name="contact" type="text" autocomplete="email" required aria-describedby="f-contact-hint f-contact-err">
-          <p class="hint-small" id="f-contact-hint">Damit wir Ihnen antworten können – am besten E-Mail-Adresse oder Telefonnummer.</p>
-          <p class="err" id="f-contact-err" role="alert" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-topic">Anliegen <span class="req" aria-hidden="true">*</span></label>
-          <select id="f-topic" name="topic" required aria-describedby="f-topic-err">
-            <option value="">Bitte wählen</option>
-            <option value="Änderung">Änderung</option>
-            <option value="Reparatur">Reparatur</option>
-            <option value="Brautkleid">Brautkleid</option>
-            <option value="Anzug">Anzug</option>
-            <option value="Sonstiges">Sonstiges / Frage</option>
-          </select>
-          <p class="err" id="f-topic-err" role="alert" hidden></p>
-        </div>
-        <div class="field">
-          <label for="f-msg">Worum geht es? <span class="req" aria-hidden="true">*</span></label>
-          <textarea id="f-msg" name="message" rows="5" autocomplete="off" required aria-describedby="f-msg-err" placeholder="z. B. Hose kürzen, Reißverschluss erneuern, Kleid enger machen"></textarea>
-          <p class="err" id="f-msg-err" role="alert" hidden></p>
-        </div>
-        <button class="btn btn-ink" type="submit">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>
-          Anfrage im E-Mail-Programm öffnen
-        </button>
-        <p class="form-note">Beim Absenden öffnet sich Ihr E-Mail-Programm mit einer fertigen Nachricht. Es werden keine Daten an einen Server gesendet. Bitte senden Sie die Nachricht dort ab.</p>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-      </form>
+      <div class="phone-card">
+        <p class="kicker">Beratung per Telefon</p>
+        <p>Rufen Sie an und beschreiben Sie kurz, um welches Kleidungsstück es geht und was Sie sich wünschen. Ob eine Änderung möglich ist und was sie kostet, klären wir direkt am Telefon oder beim Ansehen des Stücks.</p>
+        <a class="btn btn-ink btn-call" href="tel:+498920318776">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          Anrufen · 089 20318776
+        </a>
+        <p class="form-note">E-Mail-Adresse: wird ergänzt. Bis dahin erreichen Sie die Schneiderei telefonisch oder direkt im Atelier in der Münchener Straße 26.</p>
+      </div>
       <aside class="consult-aside" aria-labelledby="direkt-title">
         <h3 id="direkt-title">Lieber direkt?</h3>
         <p>Rufen Sie einfach an. Für eine Einschätzung ist es hilfreich, wenn Sie am Telefon kurz sagen, um welches Stück es geht und was geändert werden soll.</p>
         <div class="quick">
           <a href="tel:+498920318776"><span>089 20318776</span><span>Anrufen</span></a>
-          <a href="mailto:schneidereisun@gmail.com"><span>E-Mail schreiben</span><span>Öffnen</span></a>
           <a href="#besuch"><span>Öffnungszeiten &amp; Anfahrt</span><span>Ansehen</span></a>
         </div>
-        <p class="hint-small" style="margin-top:16px">Preise, Dauer und Termine klären wir persönlich – eine Preisliste liegt der Demo nicht vor.</p>
+        <p class="hint-small" style="margin-top:16px">Preise, Dauer und Termine klären wir persönlich. Eine Preisliste liegt uns nicht vor – Sie bekommen den Preis genannt, bevor gearbeitet wird.</p>
       </aside>
     </div>
   </div>
@@ -749,14 +729,14 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
         <p class="kicker">Kontakt</p>
         <p class="addr">Münchener Straße 26<br>85540 Haar</p>
         <a class="v-phone" href="tel:+498920318776">089 20318776</a><br>
-        <a class="v-mail" href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a>
+        <span class="v-mail">E-Mail: wird ergänzt</span>
         <div class="v-actions">
           <a class="btn btn-ink" href="tel:+498920318776">Anrufen</a>
           <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar&amp;destination_place_id=ChIJ8ZJxzPHhnUcR0iQm5yaWZgE" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
             Route in Google Maps
           </a>
-          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Schneiderei%20Sun%2C%20M%C3%BCnchener%20Stra%C3%9Fe%2026%2C%2085540%20Haar&amp;query_place_id=ChIJ8ZJxzPHhnUcR0iQm5yaWZgE" target="_blank" rel="noopener">Auf Google Maps suchen</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/place/?q=place_id:ChIJ8ZJxzPHhnUcR0iQm5yaWZgE" target="_blank" rel="noopener">Bei Google ansehen</a>
         </div>
         <p class="note">Montag bis Donnerstag 9 bis 18 Uhr, Samstag 9 bis 14 Uhr. Freitag und Sonntag bleibt das Atelier geschlossen.</p>
       </div>
@@ -778,7 +758,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
       </details>
       <details class="faq">
         <summary>Wie lange dauert ein Auftrag?</summary>
-        <div class="faq-body">Das lässt sich pauschal nicht sagen und hängt vom Kleidungsstück und der Auslastung ab. Verbindliche Zeiten klären wir beim Ansehen des Stücks. Auf der bisherigen Seite sind keine Bearbeitungszeiten genannt.</div>
+        <div class="faq-body">Das lässt sich pauschal nicht sagen und hängt vom Kleidungsstück und der Auslastung ab. Verbindliche Zeiten klären wir beim Ansehen des Stücks.</div>
       </details>
       <details class="faq">
         <summary>Welche Kleidungsstücke nehmen Sie an?</summary>
@@ -786,40 +766,21 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
       </details>
       <details class="faq">
         <summary>Brauche ich einen Termin?</summary>
-        <div class="faq-body">Ob Sie spontan vorbeikommen können oder lieber einen Termin ausmachen, ist auf der bisherigen Seite nicht geregelt. Bitte rufen Sie kurz durch, damit Sie nicht vor verschlossener Tür stehen.</div>
+        <div class="faq-body">Sie können in den Öffnungszeiten vorbeikommen. Rufen Sie vorher kurz durch, dann wissen wir Bescheid und Sie stehen nicht vor verschlossener Tür.</div>
       </details>
       <details class="faq">
         <summary>Bieten Sie Maßanfertigungen an?</summary>
-        <div class="faq-body">Maßarbeiten sind für die Schneiderei Sun nicht belegt. Wir haben sie deshalb nicht als Leistung aufgeführt. Fragen Sie persönlich an – ob und was möglich ist, klären wir dann.</div>
+        <div class="faq-body">Maßarbeiten führen wir nicht als eigene Leistung auf. Ob und was in Ihrem Fall möglich ist, klären wir persönlich am Stück.</div>
       </details>
       <details class="faq">
         <summary>Kann ich Stoff oder Zubehör mitbringen?</summary>
-        <div class="faq-body">Stoff- und Zubehörfragen klären Sie am besten direkt im Atelier oder telefonisch. Auf der bisherigen Seite stehen dazu keine Angaben.</div>
+        <div class="faq-body">Stoff- und Zubehörfragen klären Sie am besten direkt im Atelier oder telefonisch.</div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- Offene Punkte -->
-<section class="section" aria-labelledby="offen-title" style="padding-top:0">
-  <div class="wrap">
-    <div class="todo-card">
-      <p class="kicker">Für die Veröffentlichung</p>
-      <h2 id="offen-title">Was der Betrieb noch ergänzen muss</h2>
-      <p class="lead">Diese Angaben liegen uns nicht vor. Wir haben sie nicht erfunden, sondern als offene Punkte gesammelt.</p>
-      <ul>
-        <li>Preisliste: Preise für Änderungen, Brautkleider, Anzüge und Reparaturen.</li>
-        <li>Bearbeitungszeiten und Terminregeln: ob eine Abgabe ohne Termin möglich ist und wie lange Aufträge dauern.</li>
-        <li>Ob Maßarbeiten oder Sonderanfertigungen angeboten werden.</li>
-        <li>Eigene Fotos und Vorher-Nachher-Bilder (nur mit Zustimmung der Kundschaft).</li>
-        <li>Firmen-E-Mail-Adresse: <strong>schneidereisun@gmail.com</strong> wirkt privat. Vor der Veröffentlichung klären, ob eine eigene Adresse gewünscht ist.</li>
-        <li>Impressum: Inhaber, Registereintrag, USt-IdNr., Kammer, verantwortliche Person nach § 18 Abs. 2 MStV, Streitbeilegung.</li>
-        <li>Datenschutz: Hoster, Speicherfristen, Aufsichtsbehörde sowie Entscheidung zu Google Fonts.</li>
-        <li>Sonderöffnungszeiten und Betriebsferien – als konfigurierbare Daten in der Seite vorgesehen.</li>
-      </ul>
-    </div>
-  </div>
-</section>
+
 
 <!-- Impressum -->
 <section class="legal" id="impressum" aria-labelledby="impressum-title">
@@ -831,7 +792,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
     <p>Schneiderei Sun<br>Münchener Straße 26<br>85540 Haar</p>
     <p>Inhaber bzw. Geschäftsführung: <span class="todo">vom Betrieb zu ergänzen</span></p>
     <h3>Kontakt</h3>
-    <p>Telefon: <a href="tel:+498920318776">089 20318776</a><br>E-Mail: <a href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a></p>
+    <p>Telefon: <a href="tel:+498920318776">089 20318776</a><br>E-Mail: wird ergänzt</p>
     <dl>
       <dt>Registereintrag und Registernummer</dt>
       <dd><span class="todo">falls vorhanden – vom Betrieb zu ergänzen</span></dd>
@@ -845,7 +806,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
       <dd><span class="todo">Teilnahmebereitschaft – vom Betrieb zu ergänzen</span></dd>
     </dl>
     <h3>Urheberrecht und Haftung</h3>
-    <p>Diese Demo-Website ist ein unverbindlicher Entwurf. Texte und Gestaltung dienen der Vorschau. Die verwendeten Bilder sind Platzhalter („Foto folgt“) und keine Aufnahmen des Betriebs; sie werden durch eigene Fotos ersetzt. Angaben ohne Gewähr. Für die Inhalte verlinkter Seiten sind deren Betreiber verantwortlich.</p>
+    <p>Diese Demo-Website ist ein unverbindlicher Entwurf. Texte und Gestaltung dienen der Vorschau. Die Demo zeigt derzeit Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift). Sie werden vor einer Veröffentlichung durch eigene Fotos des Betriebs ersetzt; eine Nutzungslizenz für diese Fotos wird nicht behauptet. Angaben ohne Gewähr. Für die Inhalte verlinkter Seiten sind deren Betreiber verantwortlich.</p>
   </div>
 </section>
 
@@ -857,7 +818,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
     <p class="legal-intro">Diese Datenschutzerklärung ist ein Entwurf für die Demo. Sie muss vor der Veröffentlichung vom Betrieb geprüft und ergänzt werden.</p>
 
     <h3>Verantwortlicher</h3>
-    <p>Schneiderei Sun, Münchener Straße 26, 85540 Haar.<br>E-Mail: <a href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a>, Telefon: <a href="tel:+498920318776">089 20318776</a>. <span class="todo">Vertretungsberechtigte Person – vom Betrieb zu ergänzen</span></p>
+    <p>Schneiderei Sun, Münchener Straße 26, 85540 Haar.<br>Telefon: <a href="tel:+498920318776">089 20318776</a>. E-Mail: wird ergänzt. <span class="todo">Vertretungsberechtigte Person – vom Betrieb zu ergänzen</span></p>
 
     <h3>Hosting und Server-Logfiles</h3>
     <p>Beim Aufruf dieser Seite verarbeitet der Webhosting-Anbieter technisch notwendige Daten, zum Beispiel Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite, Browsertyp und Betriebssystem. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren Betrieb der Seite. <span class="todo">Hoster und Auftragsverarbeitungsvertrag – vom Betrieb zu ergänzen</span></p>
@@ -866,11 +827,12 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
     <ul>
       <li><strong>Google Fonts:</strong> Die Schriften „Cormorant Garamond“ und „IBM Plex Sans“ werden beim Aufruf der Seite von Servern von Google geladen. Dabei wird Ihre IP-Adresse an Google übertragen. Vor der Veröffentlichung sollten die Schriften lokal eingebunden oder eine Einwilligung eingeholt werden. <span class="todo">Entscheidung – vom Betrieb zu ergänzen</span></li>
       <li><strong>Google Maps:</strong> Karten werden nicht eingebettet. Es gibt nur Links zu Google Maps. Daten an Google werden erst übertragen, wenn Sie einen solchen Link anklicken.</li>
+      <li><strong>Fotos:</strong> Die Vorschaufotos auf dieser Seite stammen aus dem Google-Maps-Eintrag des Betriebs und sind als lokale Dateien eingebunden. Beim Aufruf der Seite werden dafür keine Daten an Google übertragen. Die Fotos werden vor der Veröffentlichung durch eigene Fotos des Betriebs ersetzt.</li>
       <li><strong>Cookies und Tracking:</strong> Diese Seite setzt keine Cookies, kein Tracking und keine Reichweitenmessung ein.</li>
     </ul>
 
     <h3>Kontaktaufnahme</h3>
-    <p>Wenn Sie anrufen oder eine E-Mail schreiben, verarbeiten wir die von Ihnen übermittelten Daten, um Ihre Anfrage zu beantworten. Das Formular auf dieser Seite öffnet nur Ihr E-Mail-Programm. Die Eingaben werden nicht an einen Server gespeichert, sondern erst mit Ihrer E-Mail versendet. <span class="todo">Speicherdauer bzw. Löschfrist – vom Betrieb zu ergänzen</span></p>
+    <p>Wenn Sie anrufen oder eine E-Mail schreiben, verarbeiten wir die von Ihnen übermittelten Daten, um Ihre Anfrage zu beantworten. Diese Seite enthält kein Kontaktformular. Anfragen nehmen wir telefonisch oder direkt im Atelier entgegen. <span class="todo">Speicherdauer bzw. Löschfrist – vom Betrieb zu ergänzen</span></p>
 
     <h3>Ihre Rechte</h3>
     <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. <span class="todo">Zuständige Aufsichtsbehörde – vom Betrieb zu ergänzen</span></p>
@@ -890,7 +852,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
         <div class="foot-meta" style="margin-top:12px">
           <span>Münchener Straße 26, 85540 Haar</span>
           <a href="tel:+498920318776">089 20318776</a>
-          <a href="mailto:schneidereisun@gmail.com">schneidereisun@gmail.com</a>
+          <span>E-Mail: wird ergänzt</span>
         </div>
       </div>
       <nav class="foot-links" aria-label="Rechtliches und Übersicht">
@@ -901,7 +863,7 @@ footer{background:var(--ink);color:var(--on-dark-dim);padding:clamp(34px,4.4vw,5
         <a href="index.html">Demo-Übersicht</a>
       </nav>
     </div>
-    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Platzhalter („Foto folgt“) – werden durch eigene Fotos ersetzt. Angaben ohne Gewähr.</p>
+    <p class="disclaimer">Demo-Website – unverbindlicher Entwurf. Bilder: Vorschau-Fotos von Google Maps (Quelle in der Bildunterschrift) – sie werden durch eigene Fotos des Betriebs ersetzt. Angaben ohne Gewähr.</p>
   </div>
 </footer>
 
@@ -1132,73 +1094,9 @@ BusinessHours.init({
   });
 })();
 
-/* ===== Beratungsanfrage: mailto mit Validierung, keine Server-Speicherung ===== */
-(function () {
-  var form = document.getElementById('anfrageForm');
-  if (!form) return;
-  var status = document.getElementById('formStatus');
-  var fields = {
-    name: { el: document.getElementById('f-name'), err: document.getElementById('f-name-err') },
-    contact: { el: document.getElementById('f-contact'), err: document.getElementById('f-contact-err') },
-    topic: { el: document.getElementById('f-topic'), err: document.getElementById('f-topic-err') },
-    message: { el: document.getElementById('f-msg'), err: document.getElementById('f-msg-err') }
-  };
-  function setError(field, msg) {
-    if (msg) {
-      field.err.textContent = msg;
-      field.err.hidden = false;
-      field.el.setAttribute('aria-invalid', 'true');
-    } else {
-      field.err.textContent = '';
-      field.err.hidden = true;
-      field.el.removeAttribute('aria-invalid');
-    }
-  }
-  function validate() {
-    var first = null;
-    var v = {
-      name: fields.name.el.value.replace(/^\s+|\s+$/g, ''),
-      contact: fields.contact.el.value.replace(/^\s+|\s+$/g, ''),
-      topic: fields.topic.el.value,
-      message: fields.message.el.value.replace(/^\s+|\s+$/g, '')
-    };
-    if (!v.name) { setError(fields.name, 'Bitte geben Sie Ihren Namen an.'); first = first || fields.name.el; }
-    else setError(fields.name, '');
-
-    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.contact);
-    var phoneOk = /^[+0-9][0-9\s\-\/()]{5,}$/.test(v.contact);
-    if (!v.contact) { setError(fields.contact, 'Bitte geben Sie Ihre E-Mail-Adresse oder Telefonnummer an.'); first = first || fields.contact.el; }
-    else if (!emailOk && !phoneOk) { setError(fields.contact, 'Bitte geben Sie eine gültige E-Mail-Adresse oder Telefonnummer an.'); first = first || fields.contact.el; }
-    else setError(fields.contact, '');
-
-    if (!v.topic) { setError(fields.topic, 'Bitte wählen Sie ein Anliegen aus.'); first = first || fields.topic.el; }
-    else setError(fields.topic, '');
-
-    if (v.message.length < 5) { setError(fields.message, 'Bitte beschreiben Sie kurz Ihr Anliegen (mindestens 5 Zeichen).'); first = first || fields.message.el; }
-    else setError(fields.message, '');
-
-    return { ok: !first, first: first, values: v };
-  }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var res = validate();
-    if (!res.ok) {
-      status.textContent = 'Bitte prüfen Sie die markierten Felder.';
-      status.className = 'form-status is-err';
-      if (res.first) res.first.focus();
-      return;
-    }
-    var v = res.values;
-    var subject = 'Beratungsanfrage über die Website – Schneiderei Sun';
-    var body = 'Name: ' + v.name + '\n' +
-      'Kontakt: ' + v.contact + '\n' +
-      'Anliegen: ' + v.topic + '\n\n' +
-      'Nachricht:\n' + v.message + '\n';
-    status.textContent = 'Ihr E-Mail-Programm wird geöffnet. Bitte senden Sie die Nachricht dort ab – erst dann erreicht sie uns.';
-    status.className = 'form-status is-ok';
-    window.location.href = 'mailto:schneidereisun@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  });
-})();
+/* Kontaktformular entfernt: Kontakt läuft telefonisch, E-Mail-Adresse wird ergänzt (Runde 4, 26.12.2026). */
 </script>
+
+<!-- INTERN (nicht anzeigen) – offene Punkte Schneiderei Sun, Stand 26.12.2026: <!— Offene Punkte —> <section class="section" aria-labelledby="offen-title" style="padding-top:0"> <div class="wrap"> <div class="todo-card"> <p class="kicker">Für die Veröffentlichung</p> <h2 id="offen-title">Was der Betrieb noch ergänzen muss</h2> <p class="lead">Diese Angaben liegen uns nicht vor. Wir haben sie nicht erfunden, sondern als offene Punkte gesammelt.</p> <ul> <li>Preisliste: Preise für Änderungen, Brautkleider, Anzüge und Reparaturen.</li> <li>Bearbeitungszeiten und Terminregeln: ob eine Abgabe ohne Termin möglich ist und wie lange Aufträge dauern.</li> <li>Ob Maßarbeiten oder Sonderanfertigungen angeboten werden.</li> <li>Eigene Fotos und Vorher-Nachher-Bilder (nur mit Zustimmung der Kundschaft).</li> <li>E-Mail-Adresse: private Freemail-Adresse entfernt; eigene Firmenadresse ergänzen.</li> <li>Impressum: Inhaber, Registereintrag, USt-IdNr., Kammer, verantwortliche Person nach § 18 Abs. 2 MStV, Streitbeilegung.</li> <li>Datenschutz: Hoster, Speicherfristen, Aufsichtsbehörde sowie Entscheidung zu Google Fonts.</li> <li>Sonderöffnungszeiten und Betriebsferien – als konfigurierbare Daten in der Seite vorgesehen.</li> </ul> </div> </div> </section> -->
 </body>
 </html>
