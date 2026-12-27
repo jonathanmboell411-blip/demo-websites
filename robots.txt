@@ -1,4 +1,4 @@
+# Die Entwürfe sind vorübergehend nicht für Suchmaschinen bestimmt (noindex in allen Seiten).
+# Beim Livegang einer Seite: noindex entfernen und die Seite wieder in die Sitemap aufnehmen.
 User-agent: *
 Allow: /
-
-Sitemap: https://jonathanmboell411-blip.github.io/demo-websites/sitemap.xml

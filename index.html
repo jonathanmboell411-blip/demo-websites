@@ -3,27 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f5f1ea">
-<title>Website-Entwürfe – 20 Seiten für lokale Unternehmen</title>
-<meta name="description" content="Übersicht: 20 überarbeitete Website-Entwürfe für lokale Unternehmen aus Vaterstetten, Haar, Baldham und Umgebung – jede mit eigenem Design und eigener Struktur.">
+<title>Website-Entwürfe für lokale Unternehmen – Jonathan Böll</title>
+<meta name="description" content="20 unverbindliche Website-Entwürfe für lokale Unternehmen aus Vaterstetten und Umgebung. Wer dahintersteht, wie es weitergeht und wie Sie Kontakt aufnehmen.">
 <link rel="canonical" href="https://jonathanmboell411-blip.github.io/demo-websites/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Website-Entwürfe – 20 Seiten für lokale Unternehmen">
-<meta property="og:description" content="20 unverbindliche Entwürfe, jeder mit eigener visueller Identität und eigener Kundenführung.">
+<meta property="og:title" content="Website-Entwürfe für lokale Unternehmen – Jonathan Böll">
+<meta property="og:description" content="20 unverbindliche Website-Entwürfe aus Vaterstetten und Umgebung. Jeder Entwurf ist eine eigene Seite mit eigenem Design.">
 <meta property="og:url" content="https://jonathanmboell411-blip.github.io/demo-websites/">
 <meta property="og:locale" content="de_DE">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1a17'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23e9dcc7'%3E2%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1a17'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23e9dcc7'%3EJ%3C/text%3E%3C/svg%3E">
 <style>
 :root{
   --paper:#f5f1ea;
   --paper-2:#ece5d9;
   --ink:#1c1a17;
-  --muted:#6d6559;
+  --muted:#5f584d;
   --line:rgba(28,26,23,.14);
   --line-2:rgba(28,26,23,.3);
+  --accent:#7e5d35;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:light}
 body{
   font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
   background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden;
@@ -31,15 +33,32 @@ body{
 }
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:3px solid #8c6a3f;outline-offset:3px}
+a,button{touch-action:manipulation}
 .wrap{max-width:940px;margin:0 auto;padding:0 clamp(18px,5vw,44px)}
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:8px;font-weight:600;font-size:.88rem}
+.skip:focus{left:16px;top:12px}
 
 header{padding:clamp(48px,7vw,92px) 0 clamp(26px,3.6vw,44px);border-bottom:1px solid var(--line-2)}
 .kicker{font-size:.68rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
 h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.02;letter-spacing:-.01em;margin-top:16px}
-h1 em{font-style:italic;color:#8c6a3f}
-header p{margin-top:18px;max-width:58ch;color:var(--muted);font-size:1.02rem;line-height:1.8}
+h1 em{font-style:italic;color:var(--accent)}
+header p{margin-top:18px;max-width:60ch;color:var(--muted);font-size:1.02rem;line-height:1.8}
+header p b{color:var(--ink);font-weight:600}
 
-ol.list{list-style:none;border-top:1px solid var(--line)}
+main{padding-bottom:clamp(20px,3vw,36px)}
+h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.15;letter-spacing:-.01em}
+.sec{padding-top:clamp(38px,5vw,60px)}
+.sec-lead{margin-top:10px;color:var(--muted);max-width:62ch;line-height:1.75}
+
+.steps{margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none}
+.steps li{border:1px solid var(--line);border-radius:10px;padding:18px 18px 20px;background:rgba(255,255,255,.35)}
+.steps .num{font-family:Georgia,serif;font-size:1.02rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.steps h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:1.16rem;line-height:1.25;margin-top:6px}
+.steps p{font-size:.9rem;color:var(--muted);line-height:1.65;margin-top:6px}
+
+.list-head{margin-top:clamp(38px,5vw,60px);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+.list-head p{font-size:.85rem;color:var(--muted)}
+ol.list{list-style:none;border-top:1px solid var(--line);margin-top:14px}
 ol.list li{border-bottom:1px solid var(--line)}
 ol.list a{
   display:grid;grid-template-columns:44px minmax(0,1.05fr) minmax(0,.72fr) minmax(0,1.15fr) auto;
@@ -48,20 +67,34 @@ ol.list a{
   transition:background .25s,padding-left .3s cubic-bezier(.22,.68,.2,1);
 }
 ol.list a:hover{background:rgba(28,26,23,.045);padding-left:14px}
-.n{font-family:Georgia,serif;font-size:1.02rem;color:#7e5d35;font-variant-numeric:tabular-nums}
+.n{font-family:Georgia,serif;font-size:1.02rem;color:var(--accent);font-variant-numeric:tabular-nums}
 .name{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.22rem,2.3vw,1.6rem);line-height:1.2}
 .ort{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .stil{font-size:.92rem;color:var(--muted);line-height:1.55}
 .go{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--line-2);padding-bottom:3px;white-space:nowrap;justify-self:end}
 ol.list a:hover .go{border-color:var(--ink)}
 
-.hint{margin-top:clamp(26px,3.4vw,42px);padding:18px 20px;border:1px dashed var(--line-2);border-radius:8px;font-size:.88rem;line-height:1.75;color:var(--muted)}
-.hint b{color:var(--ink);font-weight:600}
+.contact{margin-top:clamp(38px,5vw,60px);border:1px solid var(--line-2);border-radius:12px;padding:clamp(20px,3vw,30px);background:rgba(255,255,255,.4)}
+.contact p{margin-top:10px;line-height:1.8;color:var(--muted);max-width:62ch}
+.contact p b{color:var(--ink)}
+.contact-lines{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:1rem}
+.contact-lines span,.contact-lines a{overflow-wrap:anywhere}
+.contact-lines a{border-bottom:1px solid var(--line-2)}
+.contact-lines a:hover{border-color:var(--ink)}
+
+.legal{margin-top:clamp(38px,5vw,60px);border-top:1px solid var(--line);padding-top:26px;font-size:.85rem;line-height:1.75;color:var(--muted)}
+.legal h2{font-family:inherit;font-weight:700;font-size:.95rem;letter-spacing:.02em;color:var(--ink);margin-top:20px}
+.legal h2:first-child{margin-top:0}
+.legal p{margin-top:6px;max-width:78ch}
+.legal a{border-bottom:1px solid var(--line-2)}
 
 footer{padding:clamp(30px,4vw,48px) 0 clamp(40px,5vw,64px);font-size:.78rem;line-height:1.75;color:var(--muted)}
 footer .rule{height:1px;background:var(--line-2);margin-bottom:18px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
+footer a{border-bottom:1px solid var(--line-2)}
 
 @media (max-width:760px){
+  .steps{grid-template-columns:1fr}
   ol.list a{grid-template-columns:34px minmax(0,1fr) auto;row-gap:4px;align-items:start}
   .n{grid-row:1}
   .name{grid-column:2;grid-row:1}
@@ -77,10 +110,6 @@ footer .rule{height:1px;background:var(--line-2);margin-bottom:18px}
   .stil{font-size:.84rem}
   .go{font-size:.58rem;letter-spacing:.1em}
 }
-html{color-scheme:light}
-a,button,summary,input,select,textarea{touch-action:manipulation}
-.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:8px;font-weight:600;font-size:.88rem}
-.skip:focus{left:16px;top:12px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none !important;transition:none !important}
@@ -91,41 +120,87 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <div class="wrap">
   <header>
-    <span class="kicker">Übersicht · 20 Entwürfe · Stand 26.12.2026</span>
+    <span class="kicker">Jonathan Böll · Vaterstetten · Stand 27.12.2026</span>
     <h1>Website-Entwürfe für <em>lokale Unternehmen.</em></h1>
-    <p>Zwanzig unverbindliche Entwürfe, jeder als eigene Seite gebaut. Jede Seite hat ein eigenes Layout, eigene Farben, eigene Schriften und eine eigene Kundenführung. Zum Öffnen einfach auf den Namen klicken.</p>
+    <p>Ich heiße <b>Jonathan Böll</b>, komme aus Vaterstetten und baue Websites für Geschäfte hier in der Gegend. Zwanzig Entwürfe liegen fertig vor, jeder als eigene Seite mit eigenem Layout, eigenen Farben und eigener Kundenführung.</p>
   </header>
 
   <main id="main">
-  <ol class="list">
-    <li><a href="cafino-trudering.html"><span class="n">01</span><span class="name">Cafino</span><span class="ort">München-Trudering</span><span class="stil">Café-Journal auf Papier, Weinbar als dunkles Kapitel</span><span class="go">Öffnen</span></a></li>
-    <li><a href="haar-cut-haar.html"><span class="n">02</span><span class="name">Haar Cut</span><span class="ort">Haar</span><span class="stil">Plakat und Preistafel, Limette auf Schwarz</span><span class="go">Öffnen</span></a></li>
-    <li><a href="feinkost-caffe-italia.html"><span class="n">03</span><span class="name">Feinkost Caffè Italia</span><span class="ort">München-Trudering</span><span class="stil">Vier Kapitel: Caffè, Feinkost, Pasta, Wein</span><span class="go">Öffnen</span></a></li>
-    <li><a href="neslis-backcafe.html"><span class="n">04</span><span class="name">Nesli's Backcafé</span><span class="ort">Grasbrunn</span><span class="stil">Backstube und eigener Post-Bereich</span><span class="go">Öffnen</span></a></li>
-    <li><a href="schreibwaren-willerer.html"><span class="n">05</span><span class="name">Schreibwaren Willerer</span><span class="ort">Haar</span><span class="stil">Schullisten-Checkliste in Blau und Gelb</span><span class="go">Öffnen</span></a></li>
-    <li><a href="nguyens-bistro.html"><span class="n">06</span><span class="name">Nguyen's Bistro</span><span class="ort">Pliening</span><span class="stil">Speisekarte als Bühne, Schwarz und Gold</span><span class="go">Öffnen</span></a></li>
-    <li><a href="ae-nails-haar.html"><span class="n">07</span><span class="name">A &amp; E Nails</span><span class="ort">Haar</span><span class="stil">Pastell-Servicemenü mit starkem Kontrast</span><span class="go">Öffnen</span></a></li>
-    <li><a href="novohaircut-poing.html"><span class="n">08</span><span class="name">NovoHairCut</span><span class="ort">Poing</span><span class="stil">Booking-first Barber, Anthrazit und Gold</span><span class="go">Öffnen</span></a></li>
-    <li><a href="restaurant-afitos.html"><span class="n">09</span><span class="name">Restaurant Afitos</span><span class="ort">Zorneding</span><span class="stil">Tavernenkarte, Terracotta und Oliv</span><span class="go">Öffnen</span></a></li>
-    <li><a href="blumen-krolo.html"><span class="n">10</span><span class="name">Blumen Krolo</span><span class="ort">München-Trudering</span><span class="stil">Botanisches Saison-Journal, Tannengrün</span><span class="go">Öffnen</span></a></li>
-    <li><a href="mein-sushi-ottobrunn.html"><span class="n">11</span><span class="name">Mein Sushi</span><span class="ort">Ottobrunn</span><span class="stil">Reduzierte Sushikarte, Schwarz und Rot</span><span class="go">Öffnen</span></a></li>
-    <li><a href="forbice-doro.html"><span class="n">12</span><span class="name">Forbice D'Oro</span><span class="ort">Vaterstetten</span><span class="stil">Salon-Lookbook, Schwarz und Gold</span><span class="go">Öffnen</span></a></li>
-    <li><a href="schneiderei-sun.html"><span class="n">13</span><span class="name">Schneiderei Sun</span><span class="ort">Haar</span><span class="stil">Atelier und Werkstatt, Beige und Garnrot</span><span class="go">Öffnen</span></a></li>
-    <li><a href="gaertnerei-seidl.html"><span class="n">14</span><span class="name">Gärtnerei Seidl</span><span class="ort">Haar-Ottendichl</span><span class="stil">Saisonkalender und Beet, Grün und Erde</span><span class="go">Öffnen</span></a></li>
-    <li><a href="inbalance-massagen.html"><span class="n">15</span><span class="name">InBalance Massagen</span><span class="ort">Putzbrunn</span><span class="stil">Ruhiger Behandlungskatalog, Beige und Salbei</span><span class="go">Öffnen</span></a></li>
-    <li><a href="schreibwaren-neukeferloh.html"><span class="n">16</span><span class="name">Schreibwaren Neukeferloh</span><span class="ort">Neukeferloh (Grasbrunn)</span><span class="stil">Papier und Blau, Laufzettel-Typografie</span><span class="go">Öffnen</span></a></li>
-    <li><a href="kugelmann-vaterstetten.html"><span class="n">17</span><span class="name">Martin Kugelmann</span><span class="ort">Vaterstetten</span><span class="stil">Sachlicher Sanitärbetrieb, Blau auf Hell</span><span class="go">Öffnen</span></a></li>
-    <li><a href="elektro-wieser.html"><span class="n">18</span><span class="name">Elektro Maximilian Wieser</span><span class="ort">Baldham</span><span class="stil">Schaltplan-Raster, Nachtblau und Gelb</span><span class="go">Öffnen</span></a></li>
-    <li><a href="rauch-neubiberg.html"><span class="n">19</span><span class="name">Rauch Johann – Söhne GbR</span><span class="ort">Neubiberg</span><span class="stil">Vier Werkstatt-Kapitel, Kupfer und Blech</span><span class="go">Öffnen</span></a></li>
-    <li><a href="diamond-hairstyling.html"><span class="n">20</span><span class="name">Diamond Hairstyling</span><span class="ort">Vaterstetten-Baldham</span><span class="stil">Salonmagazin, Champagner und Schwarz</span><span class="go">Öffnen</span></a></li>
-  </ol>
+  <section class="sec" aria-labelledby="ablauf-title">
+    <h2 id="ablauf-title">So läuft es.</h2>
+    <p class="sec-lead">Unverbindlich, in drei Schritten. Sie entscheiden am Ende, ob daraus Ihre Website wird.</p>
+    <ol class="steps">
+      <li>
+        <span class="num">01</span>
+        <h3>Entwurf ansehen</h3>
+        <p>Öffnen Sie die Seite Ihres Betriebs. Schauen Sie sie in Ruhe an, am besten am Handy.</p>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <h3>Kurz Bescheid sagen</h3>
+        <p>Ein „Ja“ oder „Passt nicht“ reicht. Wenn Sie mögen, sprechen wir zehn Minuten am Telefon.</p>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <h3>Gemeinsam fertig machen</h3>
+        <p>Sie schicken Preisliste, zwei, drei Fotos und die Angaben fürs Impressum. Ich baue die Seite fertig und bringe sie online.</p>
+      </li>
+    </ol>
+  </section>
 
-  <p class="hint"><b>Hinweis:</b> Alle Seiten sind unverbindliche Entwürfe. Jede Seite hat einen eigenen Bereich für Öffnungszeiten mit Feiertagslogik sowie vorbereitete Abschnitte für <b>Impressum</b> und <b>Datenschutz</b>. Offene Angaben sind dort sichtbar als „vom Betrieb zu ergänzen“ markiert. Sechs Seiten zeigen Fotos von den offiziellen Profilen der Betriebe, zehn Seiten zeigen Vorschau-Fotos aus Google Maps (Quelle jeweils in der Bildunterschrift). Wo keine Fotos vorliegen, steht ein ehrlicher Hinweis „Foto folgt“ statt eines Bildes. Bewertungen, Preise, Öffnungszeiten und Buchungslinks sind mit Quelle angegeben (Stand 26.12.2026); was nicht belegbar war, steht als „auf Anfrage“ oder „wird ergänzt“.</p>
+  <section aria-labelledby="entwuerfe-title">
+    <div class="list-head">
+      <h2 id="entwuerfe-title">Die 20 Entwürfe.</h2>
+      <p>Zum Öffnen einfach auf den Namen klicken.</p>
+    </div>
+    <ol class="list">
+      <li><a href="cafino-trudering.html"><span class="n">01</span><span class="name">Cafino</span><span class="ort">München-Trudering</span><span class="stil">Café-Journal auf Papier, Weinbar als dunkles Kapitel</span><span class="go">Öffnen</span></a></li>
+      <li><a href="haar-cut-haar.html"><span class="n">02</span><span class="name">Haar Cut</span><span class="ort">Haar</span><span class="stil">Plakat und Preistafel, Limette auf Schwarz</span><span class="go">Öffnen</span></a></li>
+      <li><a href="feinkost-caffe-italia.html"><span class="n">03</span><span class="name">Feinkost Caffè Italia</span><span class="ort">München-Trudering</span><span class="stil">Vier Kapitel: Caffè, Feinkost, Pasta, Wein</span><span class="go">Öffnen</span></a></li>
+      <li><a href="neslis-backcafe.html"><span class="n">04</span><span class="name">Nesli's Backcafé</span><span class="ort">Grasbrunn</span><span class="stil">Backstube und eigener Post-Bereich</span><span class="go">Öffnen</span></a></li>
+      <li><a href="schreibwaren-willerer.html"><span class="n">05</span><span class="name">Schreibwaren Willerer</span><span class="ort">Haar</span><span class="stil">Schullisten-Checkliste in Blau und Gelb</span><span class="go">Öffnen</span></a></li>
+      <li><a href="nguyens-bistro.html"><span class="n">06</span><span class="name">Nguyen's Bistro</span><span class="ort">Pliening</span><span class="stil">Speisekarte als Bühne, Schwarz und Gold</span><span class="go">Öffnen</span></a></li>
+      <li><a href="ae-nails-haar.html"><span class="n">07</span><span class="name">A &amp; E Nails</span><span class="ort">Haar</span><span class="stil">Pastell-Servicemenü mit starkem Kontrast</span><span class="go">Öffnen</span></a></li>
+      <li><a href="novohaircut-poing.html"><span class="n">08</span><span class="name">NovoHairCut</span><span class="ort">Poing</span><span class="stil">Booking-first Barber, Anthrazit und Gold</span><span class="go">Öffnen</span></a></li>
+      <li><a href="restaurant-afitos.html"><span class="n">09</span><span class="name">Restaurant Afitos</span><span class="ort">Zorneding</span><span class="stil">Tavernenkarte, Terracotta und Oliv</span><span class="go">Öffnen</span></a></li>
+      <li><a href="blumen-krolo.html"><span class="n">10</span><span class="name">Blumen Krolo</span><span class="ort">München-Trudering</span><span class="stil">Botanisches Saison-Journal, Tannengrün</span><span class="go">Öffnen</span></a></li>
+      <li><a href="mein-sushi-ottobrunn.html"><span class="n">11</span><span class="name">Mein Sushi</span><span class="ort">Ottobrunn</span><span class="stil">Reduzierte Sushikarte, Schwarz und Rot</span><span class="go">Öffnen</span></a></li>
+      <li><a href="forbice-doro.html"><span class="n">12</span><span class="name">Forbice D'Oro</span><span class="ort">Vaterstetten</span><span class="stil">Salon-Lookbook, Schwarz und Gold</span><span class="go">Öffnen</span></a></li>
+      <li><a href="schneiderei-sun.html"><span class="n">13</span><span class="name">Schneiderei Sun</span><span class="ort">Haar</span><span class="stil">Atelier und Werkstatt, Beige und Garnrot</span><span class="go">Öffnen</span></a></li>
+      <li><a href="gaertnerei-seidl.html"><span class="n">14</span><span class="name">Gärtnerei Seidl</span><span class="ort">Haar-Ottendichl</span><span class="stil">Saisonkalender und Beet, Grün und Erde</span><span class="go">Öffnen</span></a></li>
+      <li><a href="inbalance-massagen.html"><span class="n">15</span><span class="name">InBalance Massagen</span><span class="ort">Putzbrunn</span><span class="stil">Ruhiger Behandlungskatalog, Beige und Salbei</span><span class="go">Öffnen</span></a></li>
+      <li><a href="schreibwaren-neukeferloh.html"><span class="n">16</span><span class="name">Schreibwaren Neukeferloh</span><span class="ort">Neukeferloh (Grasbrunn)</span><span class="stil">Papier und Blau, Laufzettel-Typografie</span><span class="go">Öffnen</span></a></li>
+      <li><a href="kugelmann-vaterstetten.html"><span class="n">17</span><span class="name">Martin Kugelmann</span><span class="ort">Vaterstetten</span><span class="stil">Sachlicher Sanitärbetrieb, Blau auf Hell</span><span class="go">Öffnen</span></a></li>
+      <li><a href="elektro-wieser.html"><span class="n">18</span><span class="name">Elektro Maximilian Wieser</span><span class="ort">Baldham</span><span class="stil">Schaltplan-Raster, Nachtblau und Gelb</span><span class="go">Öffnen</span></a></li>
+      <li><a href="rauch-neubiberg.html"><span class="n">19</span><span class="name">Rauch Johann – Söhne GbR</span><span class="ort">Neubiberg</span><span class="stil">Vier Werkstatt-Kapitel, Kupfer und Blech</span><span class="go">Öffnen</span></a></li>
+      <li><a href="diamond-hairstyling.html"><span class="n">20</span><span class="name">Diamond Hairstyling</span><span class="ort">Vaterstetten-Baldham</span><span class="stil">Salonmagazin, Champagner und Schwarz</span><span class="go">Öffnen</span></a></li>
+    </ol>
+  </section>
+
+  <section class="contact" aria-labelledby="kontakt-title">
+    <h2 id="kontakt-title">Kontakt.</h2>
+    <p><b>Jonathan Böll</b> · Vaterstetten. Schreiben Sie mir einfach oder rufen Sie an. Ein „Ja“, ein „Passt nicht“ oder eine Frage – alles ist in Ordnung.</p>
+    <div class="contact-lines">
+      <span>Telefon: {{TELEFON}}</span>
+      <span>E-Mail: {{E-MAIL}}</span>
+    </div>
+  </section>
+
+  <section class="legal" aria-label="Impressum und Datenschutz">
+    <h2 id="impressum">Impressum</h2>
+    <p>Angaben gemäß § 5 DDG: Jonathan Böll, {{ADRESSE}} · E-Mail: {{E-MAIL}} · Telefon: {{TELEFON}}. Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Jonathan Böll. Dieser Bereich ist ein Entwurf und wird vor der Veröffentlichung ergänzt.</p>
+    <h2 id="datenschutz">Datenschutz</h2>
+    <p>Diese Seite setzt keine Cookies und kein Tracking. Schriften und Bilder werden lokal geladen; es werden keine externen Dienste aufgerufen. Beim Aufruf verarbeitet der Hoster GitHub Pages (GitHub Inc.) technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit. Wenn Sie per E-Mail oder Telefon Kontakt aufnehmen, verwende ich Ihre Angaben nur zur Beantwortung der Anfrage.</p>
+  </section>
   </main>
 
   <footer>
     <div class="rule"></div>
-    Website-Entwurf – unverbindlich, Stand 26.12.2026. Bilder: Fotos laut Bildunterschrift mit Quelle (Profile der Betriebe oder Vorschau-Fotos von Google Maps) oder ehrlicher Hinweis „Foto folgt“. Angaben ohne Gewähr, Preise laut Quelle (Stand 26.12.2026).
+    Website-Entwürfe – unverbindlich, Stand 27.12.2026. Jede Seite ist ein eigener Entwurf für den jeweiligen Betrieb. Angaben ohne Gewähr.
+    <nav aria-label="Rechtliches">
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+    </nav>
   </footer>
 </div>
 </body>
