@@ -259,13 +259,6 @@ ul,ol{list-style:none}
 .closing-tel:hover{color:#fff;text-decoration-color:#fff}
 .closing-tel svg{width:clamp(22px,2.6vw,32px);height:clamp(22px,2.6vw,32px);flex:none;color:#ff8b95}
 
-/* ---------- Offene Punkte ---------- */
-.open-points{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(44px,5.5vw,72px) 0}
-.open-points h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1.15;margin-top:12px}
-.open-points .lead{font-size:.95rem}
-.op-list{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px;counter-reset:op;font-size:.9rem;color:var(--ink)}
-.op-list li{counter-increment:op;padding-left:28px;position:relative;line-height:1.55}
-.op-list li::before{content:counter(op,decimal-leading-zero);position:absolute;left:0;top:0;font-size:.74rem;font-weight:600;color:var(--red);letter-spacing:.06em}
 
 /* ---------- Recht ---------- */
 .legal{padding:clamp(48px,6vw,84px) 0 clamp(20px,3vw,36px)}
@@ -306,7 +299,6 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
   .karte-head{grid-template-columns:1fr;align-items:start}
   .visit-grid{grid-template-columns:1fr;gap:34px}
   .review-in{grid-template-columns:1fr;gap:14px;justify-items:start}
-  .op-list{grid-template-columns:1fr}
   .legal dl{grid-template-columns:1fr;gap:2px 0}
   .legal dd{margin-bottom:8px}
 }
@@ -353,7 +345,6 @@ footer{background:var(--black);color:var(--on-dark-muted);padding:clamp(34px,4.4
   .hours-row .slot{font-size:.78rem}
   .hours-row .badge{font-size:.52rem;padding:2px 5px}
   .menu-panel{width:min(86vw,280px)}
-  .op-list li{font-size:.86rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -377,7 +368,6 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
       <a href="#einblick">Einblick</a>
       <a href="#bewertung">Bewertung</a>
       <a href="#besuch">Besuch</a>
-      <a href="#offen">Offene Punkte</a>
     </nav>
     <a class="head-tel" href="tel:+498945359280">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -390,7 +380,6 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
         <a href="#einblick">Einblick</a>
         <a href="#bewertung">Bewertung</a>
         <a href="#besuch">Besuch</a>
-        <a href="#offen">Offene Punkte</a>
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
         <a class="mp-tel" href="tel:+498945359280">Anrufen: 089 45359280</a>
