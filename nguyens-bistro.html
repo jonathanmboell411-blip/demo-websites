@@ -97,7 +97,7 @@ ul,ol{list-style:none}
 /* ---------- Typografie ---------- */
 .kicker{
   display:flex;align-items:center;gap:12px;
-  font-size:.7rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);
+  font-size:.78rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);
 }
 .kicker::before{content:"";width:26px;height:1px;background:currentColor;flex:none}
 h2{
@@ -111,6 +111,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .sec-head{max-width:720px}
 .sec-head h2{margin-top:16px}
 .sec-lead{margin-top:18px;color:var(--muted);max-width:58ch;line-height:1.8}
+p{text-wrap:pretty}
 
 /* ---------- Kopfzeile ---------- */
 .site-head{
@@ -123,7 +124,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
   max-width:1240px;margin:0 auto;padding:0 var(--pad);
   position:relative;
 }
-.brand{font-family:var(--display);font-weight:500;font-size:1.5rem;line-height:1;white-space:nowrap;margin-right:auto}
+.brand{font-family:var(--display);font-weight:500;font-size:1.5rem;line-height:1;white-space:nowrap;margin-right:auto;display:inline-flex;align-items:center;min-height:44px}
 .brand i{font-style:italic;font-weight:400;color:var(--gold);margin-left:.18em}
 .desk{display:flex;gap:clamp(16px,2.4vw,34px);font-size:.78rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .desk a{padding:10px 0;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
@@ -158,12 +159,13 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .mnav-panel a.m-link{
   font-family:var(--display);font-size:1.9rem;font-weight:500;line-height:1.2;
   padding:16px 0;border-bottom:1px solid var(--line);min-height:56px;display:flex;align-items:center;justify-content:space-between;
+  transition:color .18s;
 }
-.mnav-panel a.m-link span{font-family:var(--body);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.mnav-panel a.m-link span{font-family:var(--body);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .mnav-panel a.m-link:hover{color:var(--gold-soft)}
 .mnav-foot{margin-top:24px;display:grid;gap:12px;font-size:.92rem;color:var(--muted)}
 .mnav-foot strong{color:var(--ink);font-weight:400}
-.mnav-foot a{color:var(--gold-soft);border-bottom:1px solid var(--line-2);align-self:start;padding:4px 0}
+.mnav-foot a{color:var(--gold-soft);border-bottom:1px solid var(--line-2);align-self:start;display:inline-flex;align-items:center;min-height:44px;padding:0}
 .mnav-close{margin-top:22px;align-self:flex-start;min-height:44px;padding:0 22px;border:1px solid var(--line-2);background:none;color:var(--gold-soft);font-family:var(--body);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:4px}
 
 /* ---------- Hero: Titelseite der Karte ---------- */
@@ -188,13 +190,14 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
   min-height:50px;padding:0 26px;border-radius:4px;
   font-family:var(--body);font-size:.84rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
-  white-space:nowrap;transition:background .2s,color .2s,border-color .2s;
+  white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .18s;
 }
 .btn svg{width:16px;height:16px;flex:none}
 .btn-gold{background:var(--gold);color:#141210;border:1px solid var(--gold)}
 .btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
 .btn-line{background:transparent;color:var(--gold-soft);border:1px solid var(--line-2)}
 .btn-line:hover{background:rgba(201,164,95,.12);color:var(--ink);border-color:var(--gold)}
+.btn:active{transform:translateY(1px)}
 .hero-fig{position:relative;min-width:0}
 .hero-fig .frame{
   border:1px solid var(--line-2);padding:10px;background:var(--panel);
@@ -202,7 +205,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .hero-fig img{width:100%;aspect-ratio:4/4.7;object-fit:cover}
 .hero-fig figcaption{
   display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
-  margin-top:10px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+  margin-top:10px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);
 }
 
 /* ---------- Live-Status ---------- */
@@ -234,7 +237,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
   text-align:center;
 }
 .sheet-title{font-family:var(--display);font-style:italic;font-weight:400;font-size:1.5rem;color:var(--gold-soft)}
-.sheet-sub{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
+.sheet-sub{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--dim)}
 .menu-list li{
   display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:8px 18px;align-items:baseline;
   padding:22px 0;border-bottom:1px solid var(--line);
@@ -259,7 +262,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .tag{
   display:inline-block;margin-right:8px;padding:2px 8px;
   border:1px dashed var(--line-2);border-radius:3px;
-  font-size:.64rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);
+  font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft);
   vertical-align:1px;
 }
 
@@ -270,7 +273,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .looks img{width:100%;object-fit:cover}
 .looks .l1 img{aspect-ratio:4/3}
 .looks .l2 img{aspect-ratio:4/4.4}
-.looks figcaption{margin-top:10px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.looks figcaption{margin-top:10px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 .looks-note{margin-top:18px;font-size:.86rem;color:var(--dim)}
 
 /* ---------- Reservieren ---------- */
@@ -320,6 +323,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
   white-space:nowrap;transition:background .2s,color .2s;
 }
 .rating-link:hover{background:var(--gold);color:#141210}
+.rating-link:active{transform:translateY(1px)}
 
 /* ---------- Zeiten & Kontakt ---------- */
 .visit-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(18px,2.6vw,32px);margin-top:clamp(30px,4vw,48px);align-items:start}
@@ -333,33 +337,25 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 }
 .hday{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;font-family:var(--display);font-weight:500;font-size:1.16rem;color:var(--ink)}
 .htimes{display:flex;flex-wrap:wrap;gap:4px 22px;font-variant-numeric:tabular-nums;font-size:.92rem;color:var(--muted)}
-.htimes em{display:block;font-style:normal;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);line-height:1.6}
+.htimes em{display:block;font-style:normal;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);line-height:1.6}
 .htimes b{font-weight:400;color:var(--ink)}
 .hours-row.closed .hday,.hours-row.closed .htimes b{color:var(--dim)}
 .hours-row.closed .htimes em{color:var(--dim)}
 .hours-row .badge{
-  display:none;padding:2px 8px;border:1px solid var(--gold);border-radius:3px;
-  font-family:var(--body);font-size:.56rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);line-height:1.5;
+  display:none;padding:3px 8px;border:1px solid var(--gold);border-radius:3px;
+  font-family:var(--body);font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);line-height:1.5;
 }
 .hours-row.today{background:rgba(201,164,95,.08);box-shadow:inset 2px 0 0 var(--gold)}
 .hours-row.today .badge{display:inline-block}
 .hours-note{margin-top:16px;font-size:.85rem;line-height:1.7;color:var(--dim)}
 .contact-list{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}
 .contact-list div{padding:14px 0;border-bottom:1px solid rgba(201,164,95,.14)}
-.contact-list dt{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.contact-list dt{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500}
 .contact-list dd{margin-top:3px;font-family:var(--display);font-weight:400;font-size:clamp(1.2rem,1.8vw,1.45rem);line-height:1.35;overflow-wrap:anywhere}
 .contact-list dd a{border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 .contact-list dd a:hover{color:var(--gold);border-color:var(--gold)}
 .contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .contact-actions .btn{min-height:46px;padding:0 20px;font-size:.76rem}
-
-/* ---------- Offene Punkte ---------- */
-.openpoints{background:#0e0e10;border-top:1px solid var(--line)}
-.open-list{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px);border-top:1px solid var(--line)}
-.open-list li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.6;color:var(--muted)}
-.open-list li span{font-family:var(--display);font-style:italic;color:var(--gold)}
-.open-list li strong{display:block;color:var(--ink);font-weight:500}
-.openpoints .sec-lead{font-size:.95rem}
 
 /* ---------- Rechtliches ---------- */
 .legal{background:var(--bg);border-top:1px solid var(--line)}
@@ -371,7 +367,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .legal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,32px);margin-top:30px;align-items:start}
 .legal-card{background:var(--panel);border:1px solid var(--line);padding:clamp(20px,2.8vw,36px);min-width:0}
 .legal-card h3{font-size:1.7rem;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:6px}
-.legal-card h4{font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:20px 0 6px}
+.legal-card h4{font-family:var(--body);font-weight:500;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:20px 0 6px}
 .legal-card p,.legal-card li{font-size:.88rem;line-height:1.75;color:var(--muted)}
 .legal-card p+p{margin-top:8px}
 .legal-card ul{margin-top:4px}
@@ -380,7 +376,7 @@ h3{font-family:var(--display);font-weight:500;font-size:clamp(1.5rem,2.3vw,2rem)
 .open{
   display:inline-block;padding:1px 7px;border:1px dashed var(--line-2);border-radius:3px;
   background:rgba(201,164,95,.1);color:var(--gold-soft);
-  font-size:.72rem;font-weight:500;letter-spacing:.06em;line-height:1.6;
+  font-size:.75rem;font-weight:500;letter-spacing:.04em;line-height:1.6;
 }
 
 /* ---------- Footer ---------- */
@@ -389,9 +385,11 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
 .foot-brand{font-family:var(--display);font-weight:500;font-size:1.6rem;line-height:1.1}
 .foot-brand i{font-style:italic;font-weight:400;color:var(--gold);margin-left:.2em}
 .foot-brand p{font-family:var(--body);font-weight:300;font-size:.84rem;color:var(--dim);margin-top:8px;line-height:1.6}
-.foot-col h2{font-family:var(--body);font-weight:500;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.foot-col a,.foot-col span{display:block;padding:6px 0;font-size:.9rem;color:var(--muted);min-height:32px}
+.foot-col h2{font-family:var(--body);font-weight:500;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.foot-col span{display:block;padding:6px 0;font-size:.9rem;color:var(--muted);min-height:32px}
+.foot-col a{display:flex;align-items:center;padding:0;font-size:.9rem;color:var(--muted);min-height:44px;transition:color .18s}
 .foot-col a:hover{color:var(--ink)}
+.foot-brand p a{display:inline-flex;align-items:center;min-height:44px}
 .disclaimer{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:.78rem;line-height:1.7;color:var(--dim);max-width:82ch}
 
 /* ---------- Responsive ---------- */
@@ -415,7 +413,6 @@ footer{background:#08080a;border-top:1px solid var(--line);padding:clamp(34px,4.
   .looks{grid-template-columns:1fr}
   .looks .l2 img{aspect-ratio:4/3}
   .legal-grid{grid-template-columns:1fr}
-  .open-list{grid-template-columns:1fr}
   .menu-list li{grid-template-columns:40px minmax(0,1fr);row-gap:4px}
   .menu-list .price{grid-column:2;justify-self:start}
 }
@@ -646,7 +643,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
         <span class="bg" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
         <span class="fg" aria-hidden="true"><span class="row"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5 6.1 20.6l1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span></span>
       </span>
-      <p>4,8 von 5 Sternen aus 499 Bewertungen bei Google <!-- Quelle: Google Maps Place-ID ChIJBVtNQfwLnkcRxzScRozLedc, 26.12.2026 -->. Vielen Dank an alle, die sich die Zeit genommen haben.</p>
+      <p>4,8 von 5 Sternen aus 499 Bewertungen bei Google. <!-- Quelle: Google Maps Place-ID ChIJBVtNQfwLnkcRxzScRozLedc, 26.12.2026 --> Vielen Dank an alle, die sich die Zeit genommen haben.</p>
     </div>
     <a class="rating-link" href="https://www.google.com/maps/place/?q=place_id:ChIJBVtNQfwLnkcRxzScRozLedc" target="_blank" rel="noopener">Bei Google ansehen <span aria-hidden="true">↗</span></a>
   </div>

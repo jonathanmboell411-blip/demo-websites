@@ -85,7 +85,7 @@ a{color:inherit}
 ul,ol{list-style:none}
 ::selection{background:var(--yellow);color:var(--ink)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:4px}
-.top :focus-visible,.band :focus-visible,footer :focus-visible{outline-color:var(--yellow)}
+.top :focus-visible,.band :focus-visible,footer :focus-visible,.contact-card :focus-visible{outline-color:var(--yellow)}
 .skip{position:absolute;left:12px;top:-80px;z-index:200;background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px;font-weight:700}
 .skip:focus{top:10px}
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
@@ -112,20 +112,23 @@ h3{font-size:clamp(1.12rem,1.7vw,1.36rem);line-height:1.2}
 .top-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);min-height:64px;display:flex;align-items:center;gap:14px}
 .brand{display:flex;align-items:center;gap:10px;margin-right:auto;padding:8px 0;line-height:1;font-family:var(--display);font-weight:800;font-size:1.28rem;letter-spacing:-.01em;color:#fff}
 .brand svg{width:30px;height:30px;flex:none}
-.brand small{display:block;font-family:var(--body);font-weight:600;font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;color:var(--yellow);margin-top:3px}
+.brand small{display:block;font-family:var(--body);font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-top:2px}
 .top-nav{display:flex;align-items:center}
 .top-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:.9rem;font-weight:600;border-radius:8px;text-decoration:none}
 .top-nav a:hover{background:rgba(255,255,255,.15);text-decoration:underline}
 .top-call{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;background:var(--yellow);color:var(--ink);font-weight:800;border-radius:9px;text-decoration:none;white-space:nowrap;border:2px solid var(--ink)}
+.top-call{transition:background .18s}
 .top-call:hover{background:#fff}
 .top-call svg{width:17px;height:17px;flex:none}
-.menu-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;background:transparent;border:2px solid #fff;border-radius:9px;color:#fff;cursor:pointer;flex:none}
+.menu-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;background:transparent;border:2px solid #fff;border-radius:9px;color:#fff;cursor:pointer;flex:none;transition:background .18s}
+.menu-btn:hover{background:rgba(255,255,255,.14)}
 .menu-btn svg{width:22px;height:22px}
 .mmenu{position:absolute;left:0;right:0;top:100%;background:#fff;color:var(--ink);border-bottom:3px solid var(--ink);box-shadow:0 14px 26px -18px rgba(16,32,63,.55)}
 .mmenu[hidden]{display:none}
 .mmenu ul{max-width:var(--wrap);margin:0 auto;padding:8px var(--pad) 14px}
 .mmenu a{display:flex;align-items:center;min-height:50px;padding:0 6px;border-bottom:1px solid var(--line);font-weight:700;font-size:1.02rem;text-decoration:none}
 .mmenu a:last-child{border-bottom:0}
+.mmenu a{transition:color .18s,background .18s}
 .mmenu a:hover{color:var(--blue)}
 
 /* ---------- Hero ---------- */
@@ -242,16 +245,16 @@ h3{font-size:clamp(1.12rem,1.7vw,1.36rem);line-height:1.2}
 .hours-row .day{display:inline-flex;align-items:center;gap:8px;font-weight:600;white-space:nowrap}
 .hours-row .time{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .hours-row.closed .day,.hours-row.closed .time{color:#5d687d;font-weight:500}
-.hours-row .badge{display:none;background:var(--blue);color:#fff;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px;line-height:1.3}
+.hours-row .badge{display:none;background:var(--blue);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;line-height:1.3}
 .hours-row.today{background:var(--yellow-soft)}
 .hours-row.today .badge{display:inline-block}
 .hours-note{margin-top:14px;font-size:.85rem;color:var(--muted)}
 .contact-card{background:var(--ink);color:#fff;border-color:var(--ink)}
 .contact-card h3{color:#fff}
 .contact-list{margin-top:14px;display:grid;gap:14px}
-.contact-list small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);font-weight:700;margin-bottom:2px}
+.contact-list small{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);font-weight:700;margin-bottom:2px}
 .contact-list p,.contact-list a{font-family:var(--display);font-weight:600;font-size:clamp(1.06rem,1.5vw,1.26rem);line-height:1.35;color:#fff;text-decoration:none;overflow-wrap:anywhere}
-.contact-list a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,210,63,.6)}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,210,63,.6);transition:text-decoration-color .18s}
 .contact-list a:hover{text-decoration-color:var(--yellow)}
 .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .contact-card .btn{background:transparent;color:#fff;border-color:#fff;box-shadow:4px 4px 0 rgba(255,255,255,.35)}
@@ -260,9 +263,6 @@ h3{font-size:clamp(1.12rem,1.7vw,1.36rem);line-height:1.2}
 
 /* ---------- Rechtliches ---------- */
 .legal{background:var(--paper-2);border-top:2px solid var(--ink)}
-.todo-details{margin-top:20px;border:2px dashed var(--ink);border-radius:10px;background:#fff;padding:0 16px}
-.todo-details summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:800;font-family:var(--display);font-size:1rem}
-.todo-details ol{margin:0 0 16px;padding-left:22px;list-style:decimal;display:grid;gap:6px;font-size:.92rem;color:var(--muted)}
 .legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(26px,3.6vw,44px);align-items:start}
 .legal h2{font-size:clamp(1.7rem,3vw,2.3rem)}
 .legal h3{font-size:1.02rem;margin-top:20px}
@@ -277,14 +277,16 @@ h3{font-size:clamp(1.12rem,1.7vw,1.36rem);line-height:1.2}
 footer{background:var(--ink);color:rgba(255,255,255,.82);padding:clamp(36px,5vw,58px) 0 clamp(30px,4vw,44px)}
 .foot-top{display:flex;flex-wrap:wrap;gap:22px 40px;justify-content:space-between;align-items:flex-start}
 .foot-brand{font-family:var(--display);font-weight:800;font-size:1.6rem;color:#fff;line-height:1}
-.foot-brand small{display:block;font-family:var(--body);font-weight:600;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:5px}
+.foot-brand small{display:block;font-family:var(--body);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:5px}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.9rem}
-.foot-links a{display:inline-flex;align-items:center;min-height:36px;text-decoration:none;font-weight:600}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
 .foot-links a:hover{color:var(--yellow);text-decoration:underline}
 .foot-contact{font-size:.9rem;line-height:1.8}
 .foot-contact a{color:#fff;text-decoration:none}
-.foot-contact a:hover{text-decoration:underline}
+.foot-contact a{transition:color .18s}
+.foot-contact a:hover{color:var(--yellow);text-decoration:underline}
 .disclaimer{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:.78rem;line-height:1.7;color:rgba(255,255,255,.62);max-width:780px}
+p,li,dd{text-wrap:pretty}
 
 /* ---------- Responsiv ---------- */
 @media (max-width:900px){
@@ -303,7 +305,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.82);padding:clamp(36px,5vw,
   .top-in{gap:10px;min-height:60px}
   .brand{font-size:1.14rem}
   .brand svg{width:27px;height:27px}
-  .brand small{font-size:.52rem;letter-spacing:.1em}
+  .brand small{font-size:.72rem;letter-spacing:.05em}
   .hero-in{padding-top:22px}
   .hero h1{font-size:clamp(3.1rem,16.5vw,4rem)}
   .hero-lead{font-size:1.04rem;max-width:32ch}
@@ -319,15 +321,16 @@ footer{background:var(--ink);color:rgba(255,255,255,.82);padding:clamp(36px,5vw,
   .form-row{grid-template-columns:1fr;gap:0}
   .rating-in{align-items:flex-start;flex-direction:column}
   .hours-row{font-size:.93rem;padding:10px 6px;gap:8px;margin:0 -6px}
-  .hours-row .badge{font-size:.56rem;padding:3px 7px}
+  .hours-row .badge{font-size:.72rem;padding:3px 8px}
   .contact-actions .btn{flex:1 1 auto}
+  .foot-contact a{display:inline-flex;align-items:center;min-height:44px}
 }
 @media (max-width:380px){
   .wrap,.top-in{padding-left:14px;padding-right:14px}
   .hero h1{font-size:3rem}
   .brand small{display:none}
   .hours-row{font-size:.86rem;gap:6px;padding:10px 4px;margin:0 -4px}
-  .hours-row .badge{font-size:.5rem;padding:2px 5px}
+  .hours-row .badge{font-size:.72rem;padding:2px 5px}
   .hours-row .day{gap:6px}
   .card,.form-card{padding:16px}
   .btn{padding:0 16px;font-size:.92rem}
@@ -525,7 +528,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-            <span>Termin für die Schulranzenberatung: laut Google Maps bitte vorher anrufen: <a href="tel:+4989464431">089 464431</a></span>
+            <span>Termin für die Schulranzenberatung laut Google Maps: bitte vorher anrufen unter <a href="tel:+4989464431">089 464431</a></span>
           </li>
         </ul>
         <div class="cta">
@@ -956,7 +959,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
     });
   }
 
-});
+})();
 </script>
 <!-- INTERN (nicht anzeigen), offene Punkte für den Betrieb:
   - Preise, vollständige Produktliste und geführte Marken (Schreibwaren, Bastelbedarf, Spielwaren).

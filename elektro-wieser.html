@@ -88,7 +88,7 @@ ul,ol{list-style:none}
 /* ---------- Bausteine ---------- */
 .tag{
   display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);
+  font-family:var(--mono);font-size:.75rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);
 }
 .tag::before{content:"//";color:#8296b8;letter-spacing:0;font-weight:700}
 .light .tag{color:#0b4f96}
@@ -100,7 +100,7 @@ ul,ol{list-style:none}
 .h2 em{font-style:normal;color:var(--yellow)}
 .light .h2{color:var(--p-ink)}
 .light .h2 em{color:#0b4f96}
-.lead{margin-top:14px;max-width:58ch;color:var(--muted);font-size:1.03rem;line-height:1.7}
+.lead{margin-top:14px;max-width:58ch;color:var(--muted);font-size:1.03rem;line-height:1.7;text-wrap:pretty}
 .light .lead{color:var(--p-muted)}
 .sec{padding:clamp(56px,7vw,100px) 0}
 .light{background:var(--paper);color:var(--p-ink);--focus:#0b4f96}
@@ -110,9 +110,10 @@ ul,ol{list-style:none}
   display:inline-flex;align-items:center;justify-content:center;gap:9px;
   min-height:50px;padding:0 22px;border:0;border-radius:6px;
   font-family:var(--sans);font-size:.95rem;font-weight:600;letter-spacing:.005em;
-  white-space:nowrap;cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+  white-space:nowrap;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s;
 }
 .btn svg{width:17px;height:17px;flex:none}
+.btn:active{transform:translateY(1px)}
 .btn-y{background:var(--yellow);color:var(--night)}
 .btn-y:hover{background:var(--yellow-2)}
 .btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--line-2)}
@@ -121,19 +122,20 @@ ul,ol{list-style:none}
 /* ---------- Kopfzeile ---------- */
 .site-head{position:relative;z-index:60;background:var(--night);border-bottom:1px solid var(--line)}
 .head-in{position:relative;max-width:var(--max);margin:0 auto;padding:0 var(--pad);min-height:72px;display:flex;align-items:center;gap:clamp(10px,2.4vw,30px)}
-.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;line-height:1.05;flex:none}
+.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;line-height:1.05;flex:none;min-height:44px}
 .brand .bolt{width:36px;height:36px;border-radius:7px;background:var(--yellow);color:var(--night);display:grid;place-items:center;flex:none}
 .brand .bolt svg{width:20px;height:20px}
 .brand b{display:block;font-size:1rem;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
-.brand small{display:block;margin-top:3px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.brand small{display:block;margin-top:3px;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow)}
 .nav{display:flex;gap:clamp(6px,1.8vw,24px)}
-.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;font-size:.9rem;font-weight:500;border-bottom:2px solid transparent}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;font-size:.9rem;font-weight:500;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
 .nav a:hover{color:var(--yellow);border-color:var(--yellow)}
 .head-call{
   display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:6px;
   background:var(--yellow);color:var(--night);font-weight:700;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap;
+  transition:background .2s;
 }
-.head-call:hover{background:var(--yellow-2)}
+.head-call:hover,.head-call:active{background:var(--yellow-2)}
 .head-call svg{width:15px;height:15px;flex:none}
 .head-call .short{display:none}
 .mmenu{display:none}
@@ -164,9 +166,8 @@ ul,ol{list-style:none}
 @media (max-width:920px){
   .mm-panel{max-height:calc(100vh - 62px);max-height:calc(100dvh - 62px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:84px}
 }
-.mm-panel a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--line);font-size:1.04rem;font-weight:500}
+.mm-panel a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--line);font-size:1.04rem;font-weight:500;transition:color .2s}
 .mm-panel a:hover{color:var(--yellow)}
-.mm-panel .m-cta{margin-top:14px;border-bottom:0;color:var(--yellow)}
 .mm-panel .btn{margin-top:12px;border-bottom:0;justify-content:center}
 
 /* ---------- Hero ---------- */
@@ -180,7 +181,7 @@ ul,ol{list-style:none}
 .hero h1{margin-top:16px;font-weight:700;font-size:clamp(2.3rem,5.5vw,4.6rem);line-height:.98;letter-spacing:-.04em}
 .hero h1 span{display:block}
 .hero h1 .l2{color:var(--yellow)}
-.hero-sub{margin-top:16px;max-width:44ch;font-size:1.06rem;line-height:1.65;color:#c9d6ea}
+.hero-sub{margin-top:16px;max-width:44ch;font-size:1.06rem;line-height:1.65;color:#c9d6ea;text-wrap:pretty}
 .hero-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:22px}
 .rating-line{display:inline-flex;align-items:center;flex-wrap:wrap;gap:2px 10px}
 .rating-line strong{font-size:1.5rem;font-weight:700;line-height:1}
@@ -196,7 +197,7 @@ ul,ol{list-style:none}
 .status{
   display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:6px;
   border:1px solid var(--line-2);background:var(--night-2);
-  font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;color:var(--ink);
+  font-family:var(--mono);font-size:.75rem;letter-spacing:.03em;color:var(--ink);
 }
 .status .dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);flex:none}
 .status.is-open .dot{background:#5fd68a}
@@ -205,7 +206,7 @@ ul,ol{list-style:none}
 
 /* Schaltplan-Panel */
 .plan{border:1px solid var(--line-2);border-radius:10px;background:var(--night-2);overflow:hidden}
-.plan-top,.plan-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;padding:10px 14px;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:#93a6c6}
+.plan-top,.plan-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;padding:10px 14px;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#a3b4ce}
 .plan-top{border-bottom:1px solid var(--line)}
 .plan-top b{color:var(--yellow);font-weight:500}
 .plan-body{
@@ -221,12 +222,13 @@ ul,ol{list-style:none}
 .tape{background:var(--yellow);color:var(--night)}
 .tape-in{max-width:var(--max);margin:0 auto;padding:12px var(--pad);display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
 .tape b{font-size:clamp(.98rem,1.5vw,1.14rem);letter-spacing:-.01em}
-.tape .t2{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.tape .t2{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
 .tape a{
   margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:6px;
   background:var(--night);color:var(--yellow);font-weight:600;font-size:.88rem;white-space:nowrap;
+  transition:background .2s;
 }
-.tape a:hover{background:var(--night-3)}
+.tape a:hover,.tape a:active{background:var(--night-3)}
 .tape a svg{width:15px;height:15px;flex:none}
 
 /* ---------- Leistungen ---------- */
@@ -239,12 +241,12 @@ ul,ol{list-style:none}
 .mod{padding:24px 24px 26px;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .mod:last-child{border-right:0}
 .mod-top{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px}
-.mod .no{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--yellow)}
+.mod .no{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--yellow)}
 .mod .ico{width:44px;height:44px;border:1px solid var(--line-2);border-radius:6px;display:grid;place-items:center;color:var(--yellow);background:rgba(255,210,63,.06);flex:none}
 .mod .ico svg{width:24px;height:24px}
 .mod h3{margin-top:22px;font-size:clamp(1.28rem,1.9vw,1.6rem);font-weight:700;line-height:1.15;letter-spacing:-.02em}
-.mod p{margin-top:8px;color:var(--muted);font-size:.97rem;line-height:1.7}
-.mod .code{margin-top:18px;padding-top:12px;border-top:1px dashed var(--line-2);width:100%;font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:#93a6c6}
+.mod p{margin-top:8px;color:var(--muted);font-size:.97rem;line-height:1.7;text-wrap:pretty}
+.mod .code{margin-top:18px;padding-top:12px;border-top:1px dashed var(--line-2);width:100%;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:#a3b4ce}
 .after-note{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 18px;font-size:.9rem;color:var(--muted)}
 .after-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--yellow);border-bottom:1px solid transparent}
 .after-note a:hover{border-color:var(--yellow)}
@@ -254,9 +256,9 @@ ul,ol{list-style:none}
 .nodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,20px);margin-top:clamp(26px,3.4vw,44px)}
 .node{position:relative;border:1px solid var(--line);border-radius:8px;padding:22px 20px 24px;background:var(--night-2);margin-top:10px}
 .node::before{content:"";position:absolute;left:24px;top:-11px;width:20px;height:20px;border-radius:50%;border:2px solid var(--yellow);background:var(--night)}
-.node .lbl{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
+.node .lbl{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow)}
 .node h3{margin-top:18px;font-size:1.24rem;font-weight:700;line-height:1.2}
-.node p{margin-top:7px;color:var(--muted);font-size:.95rem;line-height:1.7}
+.node p{margin-top:7px;color:var(--muted);font-size:.95rem;line-height:1.7;text-wrap:pretty}
 
 /* ---------- Einblicke (hell) ---------- */
 .gal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);margin-top:clamp(26px,3.4vw,44px)}
@@ -264,7 +266,7 @@ ul,ol{list-style:none}
 .gal-grid .ph{border:1px solid var(--p-line);border-radius:8px;overflow:hidden;background:#dde5f0}
 .gal-grid img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .gal-grid figcaption{margin-top:10px;font-size:.86rem;line-height:1.5;color:var(--p-muted)}
-.gal-grid figcaption b{display:block;margin-bottom:3px;font-family:var(--mono);font-size:.62rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#0b4f96}
+.gal-grid figcaption b{display:block;margin-bottom:3px;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#0b4f96}
 .symnote{margin-top:16px;padding-left:12px;border-left:3px solid #0b4f96;font-size:.85rem;line-height:1.65;color:var(--p-muted)}
 .foto-folgt{display:flex;align-items:center;justify-content:center;min-height:180px;padding:22px 18px;text-align:center;border:1px dashed rgba(11,23,48,.32);border-radius:8px;background:rgba(11,23,48,.03);font-size:.92rem;line-height:1.55;color:var(--p-muted)}
 .c-note{display:inline-block;margin-top:12px;font-size:.98rem;font-weight:500;color:var(--muted)}
@@ -277,7 +279,7 @@ ul,ol{list-style:none}
 .faq-list summary{
   display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
   padding:18px 4px;min-height:56px;font-size:1.03rem;font-weight:600;line-height:1.4;
-  cursor:pointer;list-style:none;
+  cursor:pointer;list-style:none;transition:color .2s;
 }
 .faq-list summary::-webkit-details-marker{display:none}
 .faq-list summary:hover{color:var(--yellow)}
@@ -295,7 +297,7 @@ ul,ol{list-style:none}
 .rate-score{display:flex;flex-direction:column;gap:6px;padding-right:clamp(14px,3vw,34px);border-right:1px solid var(--line)}
 .rate-num{font-weight:700;font-size:clamp(3rem,6vw,4.6rem);line-height:.9;letter-spacing:-.05em}
 .rate-score .stars{font-size:19px}
-.rate-score .cnt{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.rate-score .cnt{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .rate-text{flex:1 1 280px;min-width:0}
 .rate-text h2{font-size:clamp(1.2rem,2vw,1.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.25}
 .rate-text p{margin-top:6px;color:var(--muted);font-size:.95rem;line-height:1.65;max-width:54ch}
@@ -306,10 +308,8 @@ ul,ol{list-style:none}
 .contact-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(14px,2vw,22px);margin-top:clamp(26px,3.4vw,42px);align-items:stretch}
 .c-card{border:1px solid var(--line-2);border-radius:8px;padding:clamp(22px,2.8vw,34px);background:var(--night-2);display:flex;flex-direction:column;align-items:flex-start}
 .c-addr{margin-top:12px;font-size:clamp(1.3rem,2vw,1.7rem);font-weight:700;line-height:1.28;letter-spacing:-.02em}
-.c-phone{display:inline-block;margin-top:12px;padding-bottom:2px;font-size:clamp(1.75rem,2.8vw,2.3rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:var(--yellow);border-bottom:2px solid rgba(255,210,63,.35)}
+.c-phone{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding-bottom:2px;font-size:clamp(1.75rem,2.8vw,2.3rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;color:var(--yellow);border-bottom:2px solid rgba(255,210,63,.35);transition:border-color .2s}
 .c-phone:hover{border-color:var(--yellow)}
-.c-mail{display:inline-block;margin-top:12px;font-size:.98rem;font-weight:500;border-bottom:1px solid var(--line-2);overflow-wrap:anywhere}
-.c-mail:hover{color:var(--yellow);border-color:var(--yellow)}
 .c-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .hours-card{
   border:1px solid var(--line-2);border-radius:8px;padding:clamp(22px,2.8vw,34px);background:var(--night-2);
@@ -323,67 +323,25 @@ ul,ol{list-style:none}
 .hours-card .status{margin-top:16px}
 .hours-card .btn{margin-top:18px}
 
-/* ---------- Formular ---------- */
+/* ---------- Kontaktkasten (Anfrage & Rückruf, ohne Formularfelder) ---------- */
 .form-card{margin-top:clamp(16px,2.4vw,24px);border:1px solid var(--line-2);border-radius:8px;background:var(--night-2);padding:clamp(22px,3vw,38px)}
 .form-head{max-width:64ch}
 .form-head h3{margin-top:12px;font-size:clamp(1.5rem,2.4vw,2rem);font-weight:700;letter-spacing:-.025em;line-height:1.14}
-.form-head p{margin-top:10px;color:var(--muted);font-size:.97rem;line-height:1.7}
-.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;margin-top:22px}
-.field{display:flex;flex-direction:column;gap:6px;min-width:0}
-.field.full{grid-column:1/-1}
-.field label{font-size:.86rem;font-weight:600;color:var(--ink);line-height:1.4}
-.field label .opt{font-weight:400;color:var(--muted)}
-.field input[type=text],.field input[type=tel],.field input[type=email],.field select,.field textarea{
-  width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line-2);border-radius:6px;
-  background:var(--night);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.4;
-}
-.field textarea{min-height:120px;resize:vertical}
-.field select option{background:var(--night);color:var(--ink)}
-.field input:focus-visible,.field textarea:focus-visible,.field select:focus-visible{outline:3px solid var(--yellow);outline-offset:1px}
-.field input[aria-invalid="true"],.field textarea[aria-invalid="true"],.field select[aria-invalid="true"]{border-color:#ff9d9d}
-.field .hint{font-size:.8rem;color:#a3b4ce;line-height:1.55}
-.field .err{font-size:.84rem;color:#ffbcbc;line-height:1.5;font-weight:500}
-.field .err::before{content:"! ";font-weight:700}
-.photo-names{display:flex;flex-wrap:wrap;gap:6px}
-.photo-names li{max-width:100%;overflow-wrap:anywhere;padding:4px 8px;border:1px dashed var(--line-2);border-radius:4px;font-family:var(--mono);font-size:.72rem;color:var(--ink)}
-input[type=file]{font-family:var(--sans);font-size:.9rem;color:var(--ink);max-width:100%}
-input[type=file]::file-selector-button{
-  font-family:var(--sans);font-size:.88rem;font-weight:600;padding:10px 14px;margin-right:12px;
-  border:1.5px solid var(--line-2);border-radius:6px;background:var(--night-3);color:var(--ink);cursor:pointer;min-height:44px;
-}
-input[type=file]::file-selector-button:hover{border-color:var(--yellow)}
-.form-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:4px}
-.form-note{grid-column:1/-1;padding-left:12px;border-left:3px solid var(--yellow);font-size:.85rem;line-height:1.65;color:#b3c2da}
-.form-alert{grid-column:1/-1;padding:10px 14px;border:1.5px solid #ff9d9d;border-radius:6px;background:rgba(255,157,157,.1);color:#ffd6d6;font-size:.92rem;font-weight:500}
-.form-status{grid-column:1/-1;padding:10px 14px;border:1.5px solid rgba(95,214,138,.55);border-radius:6px;background:rgba(95,214,138,.08);color:#c3f2d4;font-size:.92rem;line-height:1.65}
-.form-status a{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:underline}
-.noscript{grid-column:1/-1;font-size:.9rem;line-height:1.6;color:#ffd6d6}
-.noscript a{text-decoration:underline;color:#fff}
-
-/* ---------- Offene Punkte (hell) ---------- */
-.open{border-top:1px solid var(--p-line)}
-.open-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 30px;margin-top:24px;counter-reset:op}
-.open-list li{position:relative;padding-left:34px;font-size:.94rem;line-height:1.6;color:#26364e}
-.open-list li::before{
-  counter-increment:op;content:counter(op);position:absolute;left:0;top:1px;width:22px;height:22px;
-  border:1px solid #0b4f96;border-radius:50%;display:grid;place-items:center;
-  font-family:var(--mono);font-size:.64rem;color:#0b4f96;
-}
-.open-list li b{font-weight:600;color:var(--p-ink)}
-.open .lead{max-width:70ch}
+.form-head p{margin-top:10px;color:var(--muted);font-size:.97rem;line-height:1.7;text-wrap:pretty}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:18px}
 
 /* ---------- Recht (hell) ---------- */
 .legal{padding:clamp(46px,6vw,82px) 0;border-top:1px solid var(--p-line)}
 .legal .inner{max-width:880px}
 .legal h2{margin-top:10px;font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:700;letter-spacing:-.03em;line-height:1.08;color:var(--p-ink)}
 .legal h3{margin-top:26px;font-size:1.06rem;font-weight:700;letter-spacing:-.01em;line-height:1.4;color:var(--p-ink)}
-.legal p,.legal li{margin-top:8px;font-size:.95rem;line-height:1.72;color:#26364e}
+.legal p,.legal li{margin-top:8px;font-size:.95rem;line-height:1.72;color:#26364e;text-wrap:pretty}
 .legal ul{list-style:disc;padding-left:20px}
 .legal ul li{margin-top:5px}
 .legal a:not(.btn){color:#0b4f96;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 .legal .lead{color:var(--p-muted);max-width:74ch}
 .todo{display:inline;padding:1px 6px;border-radius:4px;background:var(--mark);color:#3a2a00;font-weight:600;font-size:.9em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.legal-meta{margin-top:20px;padding-top:12px;border-top:1px dashed var(--p-line);font-family:var(--mono);font-size:.7rem;letter-spacing:.05em;color:var(--p-muted)}
+.legal-meta{margin-top:20px;padding-top:12px;border-top:1px dashed var(--p-line);font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;color:var(--p-muted)}
 
 /* ---------- Footer ---------- */
 footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-top:1px solid var(--line)}
@@ -391,7 +349,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
 .foot-brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1rem;color:var(--ink)}
 .foot-brand svg{width:16px;height:16px;flex:none;color:var(--yellow)}
 .foot-links{display:flex;flex-wrap:wrap;gap:2px 22px;font-size:.86rem}
-.foot-links a{display:inline-flex;align-items:center;min-height:44px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;transition:color .2s}
 .foot-links a:hover{color:var(--yellow)}
 .foot-meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:8px;font-family:var(--mono);font-size:.72rem;color:#9db0cb}
 .foot-meta a{overflow-wrap:anywhere}
@@ -438,7 +396,7 @@ footer{background:#050c18;color:#9db0cb;padding:clamp(26px,3.4vw,40px) 0;border-
   .tape a{width:100%;margin-left:0;justify-content:center}
   .form-grid{grid-template-columns:1fr}
   .mod{padding:20px 18px 22px}
-  .plan-top,.plan-foot{font-size:.56rem;letter-spacing:.06em}
+  .plan-top,.plan-foot{font-size:.72rem;letter-spacing:.03em;padding:10px 12px}
   .rate-actions{width:100%}
   .rate-actions .btn{flex:1 1 auto}
   .c-actions .btn{flex:1 1 auto}
@@ -506,7 +464,6 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
         <a href="#anfrage">Anfrage &amp; Rückruf</a>
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
-        <a class="m-cta" href="tel:+491752034280">0175 2034280 anrufen</a>
         <a class="btn btn-y" href="tel:+491752034280">0175 2034280 anrufen</a>
       </nav>
     </details>
@@ -550,7 +507,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
             0175 2034280 anrufen
           </a>
-          <a class="btn btn-o" href="#anfrage">Anfrage schreiben</a>
+          <a class="btn btn-o" href="#anfrage">Kontakt ansehen</a>
         </div>
         <p class="hero-meta">
           <span class="status" data-hours-status><span class="dot" aria-hidden="true"></span><span data-hours-text>Termine nach Absprache</span></span>
@@ -564,8 +521,8 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
       <div class="plan-top"><span>Ablauf <b>in drei Schritten</b></span><span>Baldham</span></div>
       <div class="plan-body">
         <svg aria-hidden="true" viewBox="0 0 480 256" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
-          <text x="18" y="30" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#93a6c6">SO GEHT EIN AUFTRAG</text>
-          <text x="462" y="30" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1.2" fill="#93a6c6">STANDORT BALDHAM</text>
+          <text x="18" y="30" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing="1.2" fill="#93a6c6">SO GEHT EIN AUFTRAG</text>
+          <text x="462" y="30" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing="1.2" fill="#93a6c6">STANDORT BALDHAM</text>
           <g stroke="#63c9f5" stroke-width="2" stroke-linecap="round">
             <path d="M140 107h40"/>
             <path d="M300 107h40"/>
@@ -579,19 +536,19 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
           <rect x="20" y="78" width="120" height="58" rx="6" fill="#10223f" stroke="#ffd23f" stroke-width="1.6"/>
           <rect x="180" y="78" width="120" height="58" rx="6" fill="#10223f" stroke="#63c9f5" stroke-width="1.6" stroke-opacity=".7"/>
           <rect x="340" y="78" width="120" height="58" rx="6" fill="#10223f" stroke="#63c9f5" stroke-width="1.6" stroke-opacity=".7"/>
-          <text x="34" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".4" fill="#ffd23f">01 · ANRUF</text>
-          <text x="34" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">Telefon</text>
-          <text x="194" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".4" fill="#e9effa">02 · TERMIN</text>
-          <text x="194" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">Blick vor Ort</text>
-          <text x="354" y="102" font-family="'JetBrains Mono',monospace" font-size="11" letter-spacing=".3" fill="#e9effa">03 · UMSETZUNG</text>
-          <text x="354" y="121" font-family="'JetBrains Mono',monospace" font-size="10" fill="#aab9d3">sauber erledigt</text>
+          <text x="34" y="102" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing=".4" fill="#ffd23f">01 · ANRUF</text>
+          <text x="34" y="121" font-family="'JetBrains Mono',monospace" font-size="11.5" fill="#aab9d3">Telefon</text>
+          <text x="194" y="102" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing=".4" fill="#e9effa">02 · TERMIN</text>
+          <text x="194" y="121" font-family="'JetBrains Mono',monospace" font-size="11.5" fill="#aab9d3">Blick vor Ort</text>
+          <text x="354" y="102" font-family="'JetBrains Mono',monospace" font-size="11.2" letter-spacing=".15" fill="#e9effa">03 · UMSETZUNG</text>
+          <text x="354" y="121" font-family="'JetBrains Mono',monospace" font-size="11" fill="#aab9d3">sauber erledigt</text>
           <g stroke="#63c9f5" stroke-width="1.4" stroke-opacity=".6">
             <path d="M50 205h380"/>
           </g>
           <g fill="#ffd23f"><circle cx="50" cy="205" r="3.4"/><circle cx="240" cy="205" r="3.4"/><circle cx="430" cy="205" r="3.4"/></g>
-          <text x="50" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1" fill="#e9effa">INSTALLATION</text>
-          <text x="240" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1" fill="#e9effa">GERÄTE-SERVICE</text>
-          <text x="430" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="10.5" letter-spacing="1" fill="#e9effa">REPARATUR</text>
+          <text x="50" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing="1" fill="#e9effa">INSTALLATION</text>
+          <text x="240" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing="1" fill="#e9effa">GERÄTE-SERVICE</text>
+          <text x="430" y="234" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="12" letter-spacing="1" fill="#e9effa">REPARATUR</text>
         </svg>
       </div>
       <div class="plan-foot">
@@ -686,7 +643,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
       <li class="node">
         <span class="lbl">03 · Umsetzung</span>
         <h3>Sauber umgesetzt</h3>
-        <p>Sie bekommen eine klare Auskunft und die Arbeit wird ordentlich erledigt.</p>
+        <p>Sie bekommen eine klare Auskunft, und die Arbeit wird ordentlich erledigt.</p>
       </li>
     </ol>
   </div>
@@ -704,7 +661,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
       <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
       <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
       <p class="foto-folgt">Foto folgt – eigene Aufnahme aus einem Projekt.</p>
-
+    </div>
     <p class="symnote">Eigene Fotos des Betriebs folgen. Bis dahin zeigt die Seite keine fremden Bilder.</p>
   </div>
 </section>
@@ -827,7 +784,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
     <!-- Anfrage & Rückruf -->
     <div class="form-card" id="anfrage">
       <div class="form-head">
-        <span class="tag">Kontakt</span>
+        <span class="tag">Anfrage &amp; Rückruf</span>
         <h3>Rufen Sie an – wir stimmen den Termin mit Ihnen ab.</h3>
         <p>Auf dieser Seite gibt es kein Formular; es werden keine Daten über die Seite gesendet.</p>
       </div>

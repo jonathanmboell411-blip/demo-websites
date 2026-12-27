@@ -72,7 +72,9 @@ img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 ul,ol{list-style:none}
 ::selection{background:var(--blue);color:#fff}
-:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band :focus-visible{outline-color:#fff}
+footer :focus-visible{outline-color:var(--focus)}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 .skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--blue);color:#fff;padding:12px 18px;font-weight:600}
 .skip:focus{left:12px;top:12px}
@@ -80,12 +82,12 @@ ul,ol{list-style:none}
 /* ---------- Kopfzeile ---------- */
 .site-header{position:relative;z-index:60;border-top:6px solid var(--blue);border-bottom:1.5px solid var(--ink);background:var(--paper)}
 .header-in{display:flex;align-items:center;gap:18px;min-height:68px}
-.brand{display:flex;align-items:center;gap:11px;margin-right:auto;min-width:0}
-.brand-mark{flex:none;width:36px;height:36px;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.04em}
-.brand-name{display:flex;flex-direction:column;line-height:1.08;font-weight:600;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.brand{display:flex;align-items:center;gap:11px;min-height:44px;margin-right:auto;min-width:0}
+.brand-mark{flex:none;width:36px;height:36px;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:.76rem;font-weight:700;letter-spacing:.04em}
+.brand-name{display:flex;flex-direction:column;line-height:1.12;font-weight:600;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .brand-name b{font-size:1.12rem;font-weight:700;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
 .top-nav{display:flex;gap:26px;font-size:.88rem;font-weight:500}
-.top-nav a{padding:10px 0;border-bottom:2px solid transparent}
+.top-nav a{padding:10px 0;border-bottom:2px solid transparent;transition:color .18s,border-color .18s}
 .top-nav a:hover{border-bottom-color:var(--blue);color:var(--blue)}
 .top-tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:var(--blue);color:#fff;font-size:.86rem;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
 .top-tel:hover{background:var(--blue-2)}
@@ -93,8 +95,9 @@ ul,ol{list-style:none}
 .mnav{display:none;position:static}
 .mnav summary{
   list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;
-  border:1.5px solid var(--ink);font-size:.84rem;font-weight:600;background:var(--white);
+  border:1.5px solid var(--ink);font-size:.84rem;font-weight:600;background:var(--white);transition:background-color .18s;
 }
+.mnav summary:hover{background:var(--tint)}
 .mnav summary::-webkit-details-marker{display:none}
 .mnav summary::after{content:"+";font-size:1.05rem;line-height:1;font-weight:600}
 .mnav[open] summary::after{content:"×"}
@@ -111,8 +114,9 @@ ul,ol{list-style:none}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;
   font-family:inherit;font-size:.88rem;font-weight:600;letter-spacing:.01em;text-align:center;cursor:pointer;
-  border:1.5px solid var(--ink);background:transparent;color:var(--ink);white-space:nowrap;
+  border:1.5px solid var(--ink);background:transparent;color:var(--ink);white-space:nowrap;transition:background-color .18s,color .18s,border-color .18s,transform .15s;
 }
+.btn:active{transform:translateY(1px)}
 .btn svg{width:16px;height:16px;flex:none}
 .btn-solid{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn-solid:hover{background:var(--blue-2);border-color:var(--blue-2)}
@@ -123,7 +127,7 @@ ul,ol{list-style:none}
 .hero{padding:clamp(26px,4.5vw,58px) 0 clamp(34px,5vw,64px);position:relative}
 .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--line)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
-.kicker{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+.kicker{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
 .hero h1{font-size:clamp(2.6rem,7vw,5.6rem);line-height:.96;letter-spacing:-.04em;font-weight:700;margin-top:20px}
 .hero h1 span{display:block}
 .hero h1 .blue{color:var(--blue)}
@@ -135,7 +139,7 @@ ul,ol{list-style:none}
 
 /* Laufzettel / Statuskarte */
 .slip{background:var(--white);border:1.5px solid var(--ink);box-shadow:8px 8px 0 var(--tint)}
-.slip-head{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--blue);color:#fff;padding:11px 18px;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.slip-head{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--blue);color:#fff;padding:11px 18px;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .slip-head span:last-child{font-weight:500;letter-spacing:.08em}
 .slip-body{padding:16px 18px 18px}
 .status{display:flex;align-items:flex-start;gap:10px;font-size:.95rem;font-weight:600;line-height:1.4;color:var(--ink)}
@@ -146,7 +150,7 @@ ul,ol{list-style:none}
 .slip-hours{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:.88rem;line-height:1.7;color:var(--muted)}
 .slip-hours b{color:var(--ink);font-weight:600}
 .slip-links{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:grid;gap:8px;font-size:.9rem}
-.slip-links a{display:flex;align-items:center;gap:9px;min-height:34px;font-weight:500;overflow-wrap:anywhere}
+.slip-links a{display:flex;align-items:center;gap:9px;min-height:44px;font-weight:500;overflow-wrap:anywhere;transition:color .18s}
 .slip-links a:hover{color:var(--blue)}
 .slip-links svg{width:15px;height:15px;flex:none;color:var(--blue)}
 .slip-links .num{font-weight:600;font-variant-numeric:tabular-nums}
@@ -161,7 +165,7 @@ ul,ol{list-style:none}
 .sec{padding:clamp(52px,7vw,100px) 0;border-top:1.5px solid var(--ink)}
 .sec.tint{background:var(--tint)}
 .sec.white{background:var(--white)}
-.sec-num{font-size:.74rem;font-weight:600;letter-spacing:.16em;color:var(--blue);font-variant-numeric:tabular-nums}
+.sec-num{font-size:.75rem;font-weight:600;letter-spacing:.15em;color:var(--blue);font-variant-numeric:tabular-nums}
 .sec h2{font-size:clamp(1.9rem,4.2vw,3.5rem);line-height:1.02;letter-spacing:-.038em;font-weight:700;margin-top:10px;text-wrap:balance}
 .sec-lead{margin-top:16px;max-width:58ch;color:var(--muted);font-size:1rem;line-height:1.75}
 .sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,60px);align-items:end}
@@ -172,7 +176,8 @@ ul,ol{list-style:none}
 .row-no{font-size:.8rem;font-weight:600;color:var(--blue);letter-spacing:.08em;font-variant-numeric:tabular-nums;padding-top:.55em}
 .row h3{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.1;letter-spacing:-.03em;font-weight:700}
 .row p{margin-top:7px;color:var(--muted);max-width:58ch;line-height:1.7}
-.row .row-note{display:inline-block;margin-top:10px;font-size:.78rem;font-weight:600;color:var(--blue);border-bottom:1px solid var(--blue)}
+.row .row-note{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;font-size:.82rem;font-weight:600;color:var(--blue);border-bottom:1px solid var(--blue);transition:color .18s,border-color .18s}
+.row .row-note:hover{color:var(--blue-2);border-color:var(--blue-2)}
 
 /* Schulliste */
 .schul-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(28px,3.6vw,48px)}
@@ -182,7 +187,7 @@ ul,ol{list-style:none}
 .step h3{font-size:1.2rem;line-height:1.25;letter-spacing:-.02em;font-weight:700}
 .step p{grid-column:2;color:var(--muted);font-size:.95rem;line-height:1.65}
 .submit-box{background:var(--white);border:1.5px solid var(--ink);border-left:8px solid var(--todo);padding:22px 24px}
-.tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
 .submit-box h3{font-size:1.3rem;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .submit-box p{margin-top:10px;font-size:.95rem;line-height:1.7;color:var(--ink)}
 .submit-box p.muted{color:var(--muted)}
@@ -196,10 +201,10 @@ ul,ol{list-style:none}
 .schul-foot a{border-bottom:1px solid var(--blue);color:var(--ink);font-weight:500}
 
 /* Saison / Schulstart */
-.season{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);margin-top:28px}
+.season{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);margin-top:28px}
 .season div{padding:20px 18px;border-right:1px solid var(--line)}
 .season div:last-child{border-right:0}
-.season b{display:block;font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.season b{display:block;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .season span{display:block;margin-top:8px;font-size:.95rem;line-height:1.6}
 .season .dim{color:var(--muted)}
 .season .on{font-weight:600}
@@ -209,7 +214,7 @@ ul,ol{list-style:none}
 .gallery figure{background:var(--white);border:1.5px solid var(--ink)}
 .gallery .ph{aspect-ratio:4/3;overflow:hidden;background:var(--tint);border-bottom:1.5px solid var(--ink)}
 .gallery img{width:100%;height:100%;object-fit:cover}
-.gallery figcaption{padding:11px 14px;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.gallery figcaption{padding:11px 14px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .gallery figcaption span{color:var(--blue)}
 .gallery-note{margin-top:14px;font-size:.8rem;color:var(--muted)}
 
@@ -236,11 +241,12 @@ ul,ol{list-style:none}
 .form-info li{padding-left:20px;position:relative;line-height:1.6}
 .form-info li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--blue)}
 .form-info .direct{margin-top:20px;font-size:.95rem;line-height:1.7}
-.form-info .direct a{border-bottom:1.5px solid var(--blue);font-weight:600}
+.form-info .direct a,.form-info li a{border-bottom:1.5px solid var(--blue);font-weight:600}
+.form-info .direct a:hover,.form-info li a:hover{color:var(--blue)}
 form.anfrage{background:var(--white);border:1.5px solid var(--ink);padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .field{display:flex;flex-direction:column;gap:6px}
 .field.full{grid-column:1 / -1}
-.field label{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.field label{font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 .field label .req{color:var(--blue)}
 .field input,.field select,.field textarea{
   font-family:inherit;font-size:1rem;color:var(--ink);background:var(--paper);
@@ -248,7 +254,8 @@ form.anfrage{background:var(--white);border:1.5px solid var(--ink);padding:clamp
 }
 .field textarea{min-height:130px;resize:vertical;line-height:1.55}
 .field input[aria-invalid="true"],.field select[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:#a11212;background:#fff5f5}
-.err{font-size:.82rem;font-weight:600;color:#a11212;min-height:0}
+.err{font-size:.84rem;font-weight:600;color:#a11212;min-height:0}
+.err-kontakt{grid-column:1 / -1;margin-top:-8px}
 .err:empty{display:none}
 .form-foot{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}
 .form-hint{font-size:.84rem;line-height:1.6;color:var(--muted);max-width:46ch}
@@ -268,33 +275,25 @@ form.anfrage{background:var(--white);border:1.5px solid var(--ink);padding:clamp
 .hours-row .day{display:inline-flex;align-items:center;gap:9px;font-weight:500}
 .hours-row .time{font-variant-numeric:tabular-nums;color:var(--muted)}
 .hours-row.closed .day,.hours-row.closed .time{color:var(--muted)}
-.hours-row .badge{display:none;padding:3px 7px;background:var(--blue);color:#fff;font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;white-space:nowrap}
+.hours-row .badge{display:none;padding:3px 8px;background:var(--blue);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;line-height:1.5;white-space:nowrap}
 .hours-row.today{background:var(--tint);padding-left:10px;padding-right:10px}
 .hours-row.today .day{font-weight:600}
 .hours-row.today .badge{display:inline-block}
 .hours-note{margin-top:14px;font-size:.82rem;line-height:1.65;color:var(--muted)}
 .hours-static{margin-top:10px;font-size:.82rem;line-height:1.65;color:var(--muted)}
 .contact-block{display:grid;gap:16px;margin-top:16px}
-.contact-item small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
+.contact-item small{display:block;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
 .contact-item p,.contact-item a{font-size:1.06rem;line-height:1.5;overflow-wrap:anywhere}
-.contact-item a{font-weight:600}
+.contact-item a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;transition:color .18s}
 .contact-item a:hover{color:var(--blue)}
 .contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-
-/* Offene Punkte */
-.open-box{background:var(--white);border:1.5px solid var(--ink);padding:clamp(18px,2.6vw,30px);margin-top:clamp(24px,3vw,40px)}
-.open-box h3{font-size:1.15rem;font-weight:700;line-height:1.25}
-.open-box p{margin-top:8px;font-size:.9rem;line-height:1.65;color:var(--muted);max-width:70ch}
-.open-list{margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 26px;counter-reset:op}
-.open-list li{counter-increment:op;position:relative;padding-left:30px;font-size:.9rem;line-height:1.6}
-.open-list li::before{content:counter(op);position:absolute;left:0;top:.12em;width:21px;height:21px;display:grid;place-items:center;background:var(--todo);font-size:.68rem;font-weight:700;color:var(--ink);border:1px solid var(--ink)}
 
 /* Recht */
 .legal-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.6vw,52px);margin-top:clamp(24px,3vw,40px);align-items:start}
 .legal-card{background:var(--white);border:1.5px solid var(--ink);padding:clamp(18px,2.8vw,30px)}
 .legal-card h3{font-size:1.3rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
 .legal-card .legal-hint{margin-top:10px;font-size:.84rem;line-height:1.6;color:var(--muted)}
-.legal-card h4{margin-top:20px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.legal-card h4{margin-top:20px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
 .legal-card p,.legal-card address{font-style:normal;margin-top:8px;font-size:.92rem;line-height:1.7;color:var(--ink)}
 .legal-card a{text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 .legal-card ul{margin-top:8px;display:grid;gap:6px}
@@ -307,11 +306,13 @@ form.anfrage{background:var(--white);border:1.5px solid var(--ink);padding:clamp
 footer{background:var(--ink);color:rgba(255,255,255,.8);padding:clamp(34px,5vw,56px) 0 clamp(28px,4vw,44px);border-top:6px solid var(--blue)}
 .foot-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:26px 40px}
 .foot-brand{color:#fff;font-weight:700;font-size:1.3rem;letter-spacing:-.02em}
-.foot-brand span{display:block;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:5px}
-.foot-col h3{font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:10px}
+.foot-brand span{display:block;font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:5px}
+.foot-col h3{font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:10px}
 .foot-col a,.foot-col p{display:block;font-size:.9rem;line-height:1.7;color:rgba(255,255,255,.86)}
+.foot-col a{transition:color .18s}
 .foot-col a:hover{color:#fff;text-decoration:underline}
 .disclaimer{margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-size:.78rem;line-height:1.7;color:rgba(255,255,255,.66);max-width:82ch}
+p,li,dd{text-wrap:pretty}
 
 /* ---------- Responsiv ---------- */
 @media (max-width:980px){
@@ -324,21 +325,22 @@ footer{background:var(--ink);color:rgba(255,255,255,.8);padding:clamp(34px,5vw,5
   .season{grid-template-columns:1fr 1fr}
   .season div:nth-child(2){border-right:0}
   .season div:nth-child(1),.season div:nth-child(2){border-bottom:1px solid var(--line)}
+  .season div:nth-child(3){grid-column:1 / -1;border-right:0}
 }
 @media (max-width:900px){
   .top-nav,.top-tel{display:none}
   .mnav{display:block}
   .header-in{min-height:62px;gap:10px}
-  .brand-mark{width:32px;height:32px;font-size:.64rem}
-  .brand-name{font-size:.62rem;letter-spacing:.1em}
-  .brand-name b{font-size:1rem}
+  .brand-mark{width:32px;height:32px;font-size:.74rem}
+  .brand-name{font-size:.74rem;letter-spacing:.08em}
+  .brand-name b{font-size:1.02rem}
 }
 @media (max-width:640px){
   .hero h1{font-size:clamp(2.05rem,10.6vw,4rem);line-height:1;margin-top:16px}
   .hero-sub{margin-top:16px;font-size:.98rem}
   .hero-actions{margin-top:18px}
   .hero-actions .btn{flex:1 1 auto}
-  .band li{flex:1 1 50%;border-bottom:1px solid rgba(255,255,255,.28);padding:11px 10px;font-size:.66rem;letter-spacing:.1em;white-space:normal}
+  .band li{flex:1 1 50%;border-bottom:1px solid rgba(255,255,255,.28);padding:12px 10px;font-size:.72rem;letter-spacing:.08em;white-space:normal}
   .band li:nth-child(2n){border-right:0}
   .gallery{grid-template-columns:1fr}
   .row{grid-template-columns:44px minmax(0,1fr);padding:18px 0}
@@ -347,18 +349,22 @@ footer{background:var(--ink);color:rgba(255,255,255,.8);padding:clamp(34px,5vw,5
   .form-foot .btn{width:100%}
   .open-list{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
+  .foot-col a{display:flex;align-items:center;min-height:44px}
   .hours-row{font-size:.9rem;gap:8px}
   .season div{padding:16px 12px}
+  .season{grid-template-columns:1fr}
+  .season div{border-right:0;border-bottom:1px solid var(--line)}
+  .season div:nth-child(3){grid-column:auto;border-bottom:0}
 }
 @media (max-width:380px){
   .brand-name b{font-size:.92rem}
   .brand{gap:8px}
-  .brand-mark{width:28px;height:28px;font-size:.58rem}
+  .brand-mark{width:30px;height:30px;font-size:.74rem}
   .mnav summary{padding:0 11px;font-size:.8rem}
   .hero h1{font-size:1.95rem}
   .slip{box-shadow:5px 5px 0 var(--tint)}
   .hours-row{font-size:.84rem}
-  .hours-row .badge{font-size:.52rem;padding:2px 5px}
+  .hours-row .badge{font-size:.72rem;padding:2px 6px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -645,7 +651,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
         <ul>
           <li>Das Formular öffnet nur Ihr E-Mail-Programm – es werden keine Daten an einen Server gesendet.</li>
           <li>Rückmeldung per E-Mail oder Telefon, je nachdem, was Sie angeben.</li>
-          <li>Eilig? Rufen Sie direkt an: 089 468000.</li>
+          <li>Eilig? Rufen Sie direkt an: <a href="tel:+4989468000">089 468000</a>.</li>
         </ul>
         <p class="direct">Lieber direkt schreiben: <a href="mailto:info@schreibwarenneukeferloh.de">info@schreibwarenneukeferloh.de</a></p>
       </div>
@@ -677,7 +683,7 @@ a,button,summary,input,select,textarea{touch-action:manipulation}
           <label for="f-tel">Telefon</label>
           <input id="f-tel" name="telefon" type="tel" autocomplete="tel" aria-describedby="err-kontakt">
         </div>
-        <p class="err" id="err-kontakt" role="alert" style="grid-column:1 / -1;margin-top:-8px"></p>
+        <p class="err err-kontakt" id="err-kontakt" role="alert"></p>
         <div class="field full">
           <label for="f-datum">Wunschtermin (optional)</label>
           <input id="f-datum" name="wunschtermin" type="date">
